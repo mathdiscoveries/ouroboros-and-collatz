@@ -585,6 +585,13 @@
       "reader_sha256": "ebefe4b74d5f42e53208b06a6a57588ba3a5635841d8f109c47c660c8ba6ce0a",
       "reader_lines": 49,
       "summary": "reader checksum note added"
+    },
+    {
+      "path": "CITATION.cff",
+      "source_sha256": "f820719b2fc826d1093e1d2c634038be16be5ce454194ecd4255d9f6e60db471",
+      "source_lines": 9,
+      "reader_sha256": "b7a0cc3ccfa38db23e7250cda8d7cb386e2a1524c24bcc590b367b3c505f4479",
+      "reader_lines": 10
     }
   ]
 }
