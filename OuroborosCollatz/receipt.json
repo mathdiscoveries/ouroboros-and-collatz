@@ -1,0 +1,4801 @@
+{
+  "status": "PASS",
+  "verify_file": "OuroborosCollatz/Verify.lean",
+  "print_axioms_statements": 46,
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge.lean",
+      "line": 173,
+      "kind": "nat_truncating_sub",
+      "declaration": "OuroborosCollatz.InW1",
+      "snippet": "| oddLift {u : Nat} : InW1 u → InW1 (2 * u - 1)",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "nat_truncating_sub",
+      "declaration": "OuroborosCollatz.InW1.below.evenLift",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "nat_truncating_sub",
+      "declaration": "OuroborosCollatz.InW1.below.oddLift",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "nat_truncating_sub",
+      "declaration": "OuroborosCollatz.InW1.below.rec",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "nat_truncating_sub",
+      "declaration": "OuroborosCollatz.InW1.evenLift",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "nat_truncating_sub",
+      "declaration": "OuroborosCollatz.InW1.oddLift",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "nat_truncating_sub",
+      "declaration": "OuroborosCollatz.InW1.rec",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.OddIteratesIn012",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 38,
+      "kind": "division_operator",
+      "declaration": "OuroborosCollatz.T10",
+      "snippet": "if n % 2 = 0 then n / 2 else ((n % 10) * n + 1) / 2",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.T10",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.T10_mod15_eq_mod30",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.T10_mod5_exact_index",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.T10_shift_five_mul_two_pow",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.T10_sibling_parity_flip",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 69,
+      "kind": "division_operator",
+      "declaration": "OuroborosCollatz.T10c",
+      "snippet": "if n % 2 = 0 then n / 2 else ((n % 10) * n + c) / 2",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.T10c",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 76,
+      "kind": "division_operator",
+      "declaration": "OuroborosCollatz.T3c",
+      "snippet": "if n % 2 = 0 then n / 2 else (3 * n + c) / 2",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.T3c",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 83,
+      "kind": "division_operator",
+      "declaration": "OuroborosCollatz.T3m1",
+      "snippet": "if n % 2 = 0 then n / 2 else (3 * n - 1) / 2",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.T3m1",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 83,
+      "kind": "nat_truncating_sub",
+      "declaration": "OuroborosCollatz.T3m1",
+      "snippet": "if n % 2 = 0 then n / 2 else (3 * n - 1) / 2",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.Tc_scale_conjugacy",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.base10_infinite_odd_in_B1",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 290,
+      "kind": "nat_truncating_sub",
+      "declaration": "OuroborosCollatz.base10_infinite_odd_in_B1",
+      "snippet": "(2 ^ (4 * k + 1) - 1) % 2 = 1 ∧",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 159,
+      "kind": "division_operator",
+      "declaration": "OuroborosCollatz.chartReturnF",
+      "snippet": "if w % 2 = 1 then some ((w + 1) / 2)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.chartReturnF",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.chartReturnF_is_T10_first_return",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 321,
+      "kind": "nat_truncating_sub",
+      "declaration": "OuroborosCollatz.chartReturnF_is_T10_first_return",
+      "snippet": "(∀ j : Nat, 1 ≤ j → j < k → inBipartiteSkeleton (T10Iter j (5 * w - 4)) = false) ∧",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.chartReturnF_mod3_sterile",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 31,
+      "kind": "division_operator",
+      "declaration": "OuroborosCollatz.collatzShortcut",
+      "snippet": "if n % 2 = 0 then n / 2 else (3 * n + 1) / 2",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.collatzShortcut",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.cwVec",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 468,
+      "kind": "nat_truncating_sub",
+      "declaration": "OuroborosCollatz.cycle_linear_balance_exact",
+      "snippet": "collatzCycleD k x ≤ 2 ^ k ∧ (2 ^ k - collatzCycleD k x) * x = collatzCycleB k x) ∧",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.decimal_charts_strongly_connected",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.decimal_coding_bijective_mod_5_pow2",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 454,
+      "kind": "nat_truncating_sub",
+      "declaration": "OuroborosCollatz.decimal_gap_ge_7",
+      "snippet": "(hD : balD n3 n7 n9 > 1) (hQ : 2 ^ S - balD n3 n7 n9 > 1) :",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.decimal_two_odd_product_nonunique",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 450,
+      "kind": "nat_truncating_sub",
+      "declaration": "OuroborosCollatz.decimal_unit_gap_classification",
+      "snippet": "(balD n3 n7 n9 < 2 ^ S ∧ 2 ^ S - balD n3 n7 n9 = 1) ↔",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.digit9_landing_and_exit_door_195",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 310,
+      "kind": "nat_truncating_sub",
+      "declaration": "OuroborosCollatz.digit9_landing_and_exit_door_195",
+      "snippet": "T10 (10 * k + 9) = 5 * (9 * (k + 1)) - 4 ∧",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.even_base_uniform_drift_positive",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 24,
+      "kind": "division_operator",
+      "declaration": "OuroborosCollatz.fBase",
+      "snippet": "if n % 2 = 0 then n / 2 else (n % b) * n + 1",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.fBase",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.inBipartiteSkeleton",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.isActiveMod15",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.mod4_single_halving",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.oddDig5",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.odd_base_trapdoor",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 478,
+      "kind": "nat_truncating_sub",
+      "declaration": "OuroborosCollatz.periodic_orbit_gap_dichotomy",
+      "snippet": "(S = 4 ∧ (x = 5 ∨ x = 13 ∨ x = 20 ∨ x = 10) ∧ 2 ^ S - T10CycleD S x = 1) ∨",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.perron_symmetry_exact",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.pi15Num",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.pi5Num",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 108,
+      "kind": "division_operator",
+      "declaration": "OuroborosCollatz.spineT",
+      "snippet": "| j + 1 => (3 * spineT t0 j) / 2",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.stage1H",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.stage1Step",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.stage1Vec",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.stationary_laws_exact",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.syracMod15",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 373,
+      "kind": "nat_truncating_sub",
+      "declaration": "OuroborosCollatz.unified_moment_contraction_certs",
+      "snippet": "(3 * (2 * 1000000) ^ 2 < (8 * 966 * 966 - 4 * 1000000) ^ 2) ∧",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 333,
+      "kind": "division_operator",
+      "declaration": "OuroborosCollatz.unique_minimal_exit_door_195",
+      "snippet": "(39 % 16 = 7 ∧ (5 * 39 + 13) / 16 = 13 ∧ 5 * 39 = 195) ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.unique_minimal_exit_door_195",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.wall1_shared_escaping_spine",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 496,
+      "kind": "nat_truncating_sub",
+      "declaration": "OuroborosCollatz.wall3_fourier_parseval_barrier",
+      "snippet": "q * sumNat q (fun r => ind r * ind r) - sumNat q ind * sumNat q ind =",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.wall4_period86_witness",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 114,
+      "kind": "nat_truncating_sub",
+      "declaration": "OuroborosCollatz.witnessC",
+      "snippet": "19 * (2 ^ 86 - 15 ^ 22)",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 46,
+    "exact_lean_claims": 46,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 46,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "target": "OuroborosCollatz",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "OuroborosCollatz/Sanity.lean",
+  "source_files": 10,
+  "sources_sha256": "283fe7bc36b62cacbbd02ada8997407d57fdd8af9896b208cd66c3c36d54087e",
+  "per_file_sha256": {
+    "OuroborosCollatz.lean": "b41b7e4244440e5ac884867e4c1186e63609a2b6e79ec9997396611376f6ef72",
+    "OuroborosCollatz/Act1Family.lean": "a0043688e27a0f156d0892c73b2a6f229ac185af2432b2d7b03e172d353095d7",
+    "OuroborosCollatz/Act2Basins.lean": "351c8f03e1007d8d1858aeba9187ccd299ff926ea73e8737d1c21abc7ea5efa0",
+    "OuroborosCollatz/Act2DensityZero.lean": "7d7f116f25a2175ff4c2eb1c4de2098fc5ec4f095b5953e3eb70a37319a238f5",
+    "OuroborosCollatz/Act3MarkovCarry.lean": "bfde385e443ca058f1e51d067cbfacc7ad1accc2bd45a7e1604b3fb02a582a76",
+    "OuroborosCollatz/Act5Cycles.lean": "2986bfa6af69f6e3daf6dc3e8824704d9fccd69fee581e4978bb1c5299f61a9c",
+    "OuroborosCollatz/Act6FourWalls.lean": "4c02518b06c4eeaa1e3ade3db75484776e2a6c6865e78880dc5e025de18d89d6",
+    "OuroborosCollatz/Defs.lean": "a8fced75c02c8f2bd24decc01e14cac92305fdb1d1fd77f18ce8b90603a227ae",
+    "OuroborosCollatz/Sanity.lean": "573348cf8336d91c13f3be4755d4358b0161fec74587fb078f58d21038669846",
+    "OuroborosCollatz/Verify.lean": "6536c9ef4fb6d812137a29916bbbfde073e9e5c701f9f18b910249a77eb6c0a8"
+  },
+  "inputs_sha256": {
+    "OuroborosCollatz/Verify.lean": "6536c9ef4fb6d812137a29916bbbfde073e9e5c701f9f18b910249a77eb6c0a8",
+    "OuroborosCollatz.lean": "b41b7e4244440e5ac884867e4c1186e63609a2b6e79ec9997396611376f6ef72",
+    "OuroborosCollatz/Act1Family.lean": "a0043688e27a0f156d0892c73b2a6f229ac185af2432b2d7b03e172d353095d7",
+    "OuroborosCollatz/Act2Basins.lean": "351c8f03e1007d8d1858aeba9187ccd299ff926ea73e8737d1c21abc7ea5efa0",
+    "OuroborosCollatz/Act2DensityZero.lean": "7d7f116f25a2175ff4c2eb1c4de2098fc5ec4f095b5953e3eb70a37319a238f5",
+    "OuroborosCollatz/Act3MarkovCarry.lean": "bfde385e443ca058f1e51d067cbfacc7ad1accc2bd45a7e1604b3fb02a582a76",
+    "OuroborosCollatz/Act5Cycles.lean": "2986bfa6af69f6e3daf6dc3e8824704d9fccd69fee581e4978bb1c5299f61a9c",
+    "OuroborosCollatz/Act6FourWalls.lean": "4c02518b06c4eeaa1e3ade3db75484776e2a6c6865e78880dc5e025de18d89d6",
+    "OuroborosCollatz/Defs.lean": "a8fced75c02c8f2bd24decc01e14cac92305fdb1d1fd77f18ce8b90603a227ae",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "9dbf9853d2c852bdc0a6385954bd0fc8c1afdf15229aaa15fda0111d857247ba"
+  },
+  "per_file_code_signatures": {
+    "OuroborosCollatz.lean": {
+      "code_sha256": "f6c66fef4950f89349fbffc2f8601c203f3d9700edf880b7616b3ceee675b1ad",
+      "code_lines": 8,
+      "doc_slots": [
+        [
+          8,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "OuroborosCollatz/Act1Family.lean": {
+      "code_sha256": "c3f879477669c4197af9a90a2d84b2cfe04de2a68cf53809c02126663bda5e00",
+      "code_lines": 448,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ],
+        [
+          86,
+          false,
+          "decl_doc"
+        ],
+        [
+          123,
+          false,
+          "decl_doc"
+        ],
+        [
+          151,
+          false,
+          "decl_doc"
+        ],
+        [
+          222,
+          false,
+          "decl_doc"
+        ],
+        [
+          241,
+          false,
+          "decl_doc"
+        ],
+        [
+          401,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "OuroborosCollatz/Act2Basins.lean": {
+      "code_sha256": "3419337b6f8114b569df15a7bafc52409f06c2750a01ad396fc91c93846e8f1a",
+      "code_lines": 501,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ],
+        [
+          78,
+          false,
+          "decl_doc"
+        ],
+        [
+          88,
+          false,
+          "decl_doc"
+        ],
+        [
+          93,
+          false,
+          "decl_doc"
+        ],
+        [
+          101,
+          false,
+          "decl_doc"
+        ],
+        [
+          171,
+          false,
+          "decl_doc"
+        ],
+        [
+          196,
+          false,
+          "decl_doc"
+        ],
+        [
+          218,
+          false,
+          "decl_doc"
+        ],
+        [
+          294,
+          false,
+          "decl_doc"
+        ],
+        [
+          395,
+          false,
+          "decl_doc"
+        ],
+        [
+          398,
+          false,
+          "decl_doc"
+        ],
+        [
+          489,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "OuroborosCollatz/Act2DensityZero.lean": {
+      "code_sha256": "2a78ca42eda57e6f41519525c8e81954721a41e3bc7b78ac9503b097574e706d",
+      "code_lines": 752,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ],
+        [
+          748,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "OuroborosCollatz/Act3MarkovCarry.lean": {
+      "code_sha256": "e1c769906e783274ec6c2c0608a43b4a9ba04a77cb11cd245b6418c2a1594642",
+      "code_lines": 575,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ],
+        [
+          80,
+          false,
+          "decl_doc"
+        ],
+        [
+          87,
+          false,
+          "decl_doc"
+        ],
+        [
+          94,
+          false,
+          "decl_doc"
+        ],
+        [
+          97,
+          false,
+          "decl_doc"
+        ],
+        [
+          100,
+          false,
+          "decl_doc"
+        ],
+        [
+          177,
+          false,
+          "decl_doc"
+        ],
+        [
+          197,
+          false,
+          "decl_doc"
+        ],
+        [
+          227,
+          false,
+          "decl_doc"
+        ],
+        [
+          348,
+          false,
+          "decl_doc"
+        ],
+        [
+          357,
+          false,
+          "decl_doc"
+        ],
+        [
+          365,
+          false,
+          "decl_doc"
+        ],
+        [
+          367,
+          false,
+          "decl_doc"
+        ],
+        [
+          372,
+          false,
+          "decl_doc"
+        ],
+        [
+          412,
+          false,
+          "decl_doc"
+        ],
+        [
+          445,
+          false,
+          "decl_doc"
+        ],
+        [
+          456,
+          false,
+          "decl_doc"
+        ],
+        [
+          564,
+          false,
+          "decl_doc"
+        ],
+        [
+          570,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "OuroborosCollatz/Act5Cycles.lean": {
+      "code_sha256": "1e1b93703a27984097ad68b2279933edcb54c8791619dc159abe3478d5ff5629",
+      "code_lines": 972,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "decl_doc"
+        ],
+        [
+          85,
+          false,
+          "decl_doc"
+        ],
+        [
+          88,
+          false,
+          "decl_doc"
+        ],
+        [
+          247,
+          false,
+          "decl_doc"
+        ],
+        [
+          407,
+          false,
+          "decl_doc"
+        ],
+        [
+          510,
+          false,
+          "decl_doc"
+        ],
+        [
+          608,
+          false,
+          "decl_doc"
+        ],
+        [
+          744,
+          false,
+          "decl_doc"
+        ],
+        [
+          919,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "OuroborosCollatz/Act6FourWalls.lean": {
+      "code_sha256": "f298039db2e2078cfbf4bf8015452a26370b5eb95c8cf412b21cffa4f6626faf",
+      "code_lines": 389,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ],
+        [
+          140,
+          false,
+          "decl_doc"
+        ],
+        [
+          202,
+          false,
+          "decl_doc"
+        ],
+        [
+          263,
+          false,
+          "decl_doc"
+        ],
+        [
+          271,
+          false,
+          "decl_doc"
+        ],
+        [
+          284,
+          false,
+          "decl_doc"
+        ],
+        [
+          306,
+          false,
+          "decl_doc"
+        ],
+        [
+          344,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "OuroborosCollatz/Defs.lean": {
+      "code_sha256": "16df4c24849f561059fd4b6809d854044b4b37968ee75d7527d77b6cd4409f1a",
+      "code_lines": 117,
+      "doc_slots": [
+        [
+          1,
+          false,
+          "mod_doc"
+        ],
+        [
+          3,
+          false,
+          "decl_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          47,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "decl_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ],
+        [
+          64,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ],
+        [
+          71,
+          false,
+          "decl_doc"
+        ],
+        [
+          73,
+          false,
+          "decl_doc"
+        ],
+        [
+          75,
+          false,
+          "decl_doc"
+        ],
+        [
+          78,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ],
+        [
+          83,
+          false,
+          "decl_doc"
+        ],
+        [
+          86,
+          false,
+          "decl_doc"
+        ],
+        [
+          89,
+          false,
+          "decl_doc"
+        ],
+        [
+          91,
+          false,
+          "decl_doc"
+        ],
+        [
+          94,
+          false,
+          "decl_doc"
+        ],
+        [
+          96,
+          false,
+          "decl_doc"
+        ],
+        [
+          98,
+          false,
+          "decl_doc"
+        ],
+        [
+          101,
+          false,
+          "decl_doc"
+        ],
+        [
+          106,
+          false,
+          "decl_doc"
+        ],
+        [
+          112,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "OuroborosCollatz/Sanity.lean": {
+      "code_sha256": "0f00223c3960aa056b35920eeb27e075309221b976c9d9b951f8870d8a2fb7bf",
+      "code_lines": 347,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          70,
+          false,
+          "mod_doc"
+        ],
+        [
+          231,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "OuroborosCollatz/Verify.lean": {
+      "code_sha256": "6c25163e1bc88af01d996b06269939ed5844c47da36541974697552ff5ab42f5",
+      "code_lines": 48,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "9dbf9853d2c852bdc0a6385954bd0fc8c1afdf15229aaa15fda0111d857247ba",
+    "lakefile.toml": "54fde837eda2e8f9e7be14b9690a4143b9c419f5a67d682fc043c70b7ee02d87"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "OuroborosCollatz.Sanity.neg_chartReturnF",
+      "OuroborosCollatz.Sanity.pos_collatzCycleB",
+      "OuroborosCollatz.Sanity.inst_cycle_linear_balance",
+      "OuroborosCollatz.Sanity.pos_ReachesOneT10",
+      "OuroborosCollatz.Sanity.decimal_unit_gap_classification_nonvacuous",
+      "OuroborosCollatz.Sanity.pos_T10CycleD",
+      "OuroborosCollatz.Sanity.neg_sumInt",
+      "OuroborosCollatz.Sanity.inst_wall4_period86",
+      "OuroborosCollatz.Sanity.pos_fBase",
+      "OuroborosCollatz.Sanity.neg_T10cIter",
+      "OuroborosCollatz.Sanity.pos_syracRow15",
+      "OuroborosCollatz.Sanity.chartReturnF_mod3_sterile_nonvacuous",
+      "OuroborosCollatz.Sanity.pos_prodRange",
+      "OuroborosCollatz.Sanity.pos_HasCountAtLeast",
+      "OuroborosCollatz.Sanity.collatz_wielandt_inactive_spectral_radius_lt_56_100_nonvacuous",
+      "OuroborosCollatz.Sanity.neg_T10CycleD",
+      "OuroborosCollatz.Sanity.pos_T10Iter",
+      "OuroborosCollatz.Sanity.inst_periodic_K5",
+      "OuroborosCollatz.Sanity.inst_density_zero_p1",
+      "OuroborosCollatz.Sanity.neg_T10c",
+      "OuroborosCollatz.Sanity.pos_chartReturnF",
+      "OuroborosCollatz.Sanity.pos_ConfinedMod15",
+      "OuroborosCollatz.Sanity.pos_T3cIter",
+      "OuroborosCollatz.Sanity.neg_stage1Vec",
+      "OuroborosCollatz.Sanity.neg_collatzIter",
+      "OuroborosCollatz.Sanity.inst_exit_door_195",
+      "OuroborosCollatz.Sanity.pos_inBipartiteSkeleton",
+      "OuroborosCollatz.Sanity.neg_oddProd",
+      "OuroborosCollatz.Sanity.pos_collatzCycleD",
+      "OuroborosCollatz.Sanity.inst_periodic_gap_dichotomy",
+      "OuroborosCollatz.Sanity.neg_pi5Num",
+      "OuroborosCollatz.Sanity.neg_witnessC",
+      "OuroborosCollatz.Sanity.pos_oddProd",
+      "OuroborosCollatz.Sanity.neg_collatzCycleD",
+      "OuroborosCollatz.Sanity.active_never_reaches_one_nonvacuous",
+      "OuroborosCollatz.Sanity.inst_ouroboros_conjecture_iff",
+      "OuroborosCollatz.Sanity.decimal_gap_ge_7_nonvacuous",
+      "OuroborosCollatz.Sanity.pos_pi5Num",
+      "OuroborosCollatz.Sanity.neg_pi15Num",
+      "OuroborosCollatz.Sanity.pos_cwVec",
+      "OuroborosCollatz.Sanity.pos_OddIteratesIn012",
+      "OuroborosCollatz.Sanity.inst_cw_inactive_56",
+      "OuroborosCollatz.Sanity.wall1_shared_escaping_spine_nonvacuous",
+      "OuroborosCollatz.Sanity.T10_active_invariant_nonvacuous",
+      "OuroborosCollatz.Sanity.pos_InW1",
+      "OuroborosCollatz.Sanity.inst_moment_certs",
+      "OuroborosCollatz.Sanity.inst_base4_iter",
+      "OuroborosCollatz.Sanity.inst_perron_sym",
+      "OuroborosCollatz.Sanity.pos_stage1Iter",
+      "OuroborosCollatz.Sanity.neg_orbitDigitCount",
+      "OuroborosCollatz.Sanity.pos_fBaseIter",
+      "OuroborosCollatz.Sanity.inst_wall1_spine",
+      "OuroborosCollatz.Sanity.base2_universal_nonvacuous",
+      "OuroborosCollatz.Sanity.pos_T10",
+      "OuroborosCollatz.Sanity.neg_inBipartiteSkeleton",
+      "OuroborosCollatz.Sanity.neg_oddDig5",
+      "OuroborosCollatz.Sanity.neg_HasCountAtLeast",
+      "OuroborosCollatz.Sanity.neg_fBaseIter",
+      "OuroborosCollatz.Sanity.neg_T10CycleB",
+      "OuroborosCollatz.Sanity.inst_digit9_landing",
+      "OuroborosCollatz.Sanity.pos_isActiveMod15",
+      "OuroborosCollatz.Sanity.inW1_iff_reaches_one_nonvacuous",
+      "OuroborosCollatz.Sanity.pos_syracMod15",
+      "OuroborosCollatz.Sanity.pos_chartReturnFIter",
+      "OuroborosCollatz.Sanity.pos_spineS",
+      "OuroborosCollatz.Sanity.odd_base_trapdoor_nonvacuous",
+      "OuroborosCollatz.Sanity.neg_HasDensityZero",
+      "OuroborosCollatz.Sanity.pos_sumInt",
+      "OuroborosCollatz.Sanity.base10_infinite_odd_in_B1_nonvacuous",
+      "OuroborosCollatz.Sanity.inst_charts_strongly_connected",
+      "OuroborosCollatz.Sanity.neg_prodRange",
+      "OuroborosCollatz.Sanity.neg_collatzCycleB",
+      "OuroborosCollatz.Sanity.neg_stage1Iter",
+      "OuroborosCollatz.Sanity.pos_T10CycleB",
+      "OuroborosCollatz.Sanity.base4_no_odd_gt1_reaches_one_nonvacuous",
+      "OuroborosCollatz.Sanity.inst_T10_mod5_exact_index",
+      "OuroborosCollatz.Sanity.inst_sibling_parity_flip",
+      "OuroborosCollatz.Sanity.neg_spineS",
+      "OuroborosCollatz.Sanity.neg_bucketCount",
+      "OuroborosCollatz.Sanity.neg_T3cIter",
+      "OuroborosCollatz.Sanity.inst_bipartite_entry",
+      "OuroborosCollatz.Sanity.pos_bucketCount",
+      "OuroborosCollatz.Sanity.neg_T3m1",
+      "OuroborosCollatz.Sanity.neg_InW1",
+      "OuroborosCollatz.Sanity.pos_stage1Step",
+      "OuroborosCollatz.Sanity.neg_isActiveMod15",
+      "OuroborosCollatz.Sanity.neg_OddIteratesIn012",
+      "OuroborosCollatz.Sanity.pos_witnessX0",
+      "OuroborosCollatz.Sanity.neg_fBase",
+      "OuroborosCollatz.Sanity.mod4_single_halving_nonvacuous",
+      "OuroborosCollatz.Sanity.pos_T10cIter",
+      "OuroborosCollatz.Sanity.pos_T3m1Iter",
+      "OuroborosCollatz.Sanity.neg_T3c",
+      "OuroborosCollatz.Sanity.pos_balD",
+      "OuroborosCollatz.Sanity.pos_stage1H",
+      "OuroborosCollatz.Sanity.neg_collatzShortcut",
+      "OuroborosCollatz.Sanity.neg_sumNat",
+      "OuroborosCollatz.Sanity.pos_pi15Num",
+      "OuroborosCollatz.Sanity.pos_witnessU0",
+      "OuroborosCollatz.Sanity.periodic_K5_eq_nonvacuous",
+      "OuroborosCollatz.Sanity.neg_balD",
+      "OuroborosCollatz.Sanity.pos_oddDig5",
+      "OuroborosCollatz.Sanity.pos_HasDensityZero",
+      "OuroborosCollatz.Sanity.pos_collatzIter",
+      "OuroborosCollatz.Sanity.inst_unit_gap",
+      "OuroborosCollatz.Sanity.inst_shift_five_two_pow",
+      "OuroborosCollatz.Sanity.confinedMod15_iff_oddIteratesIn012_nonvacuous",
+      "OuroborosCollatz.Sanity.neg_stage1Step",
+      "OuroborosCollatz.Sanity.pos_witnessC",
+      "OuroborosCollatz.Sanity.inst_decimal_coding_bijective",
+      "OuroborosCollatz.Sanity.neg_chartReturnFIter",
+      "OuroborosCollatz.Sanity.pos_T3m1",
+      "OuroborosCollatz.Sanity.inst_chartReturnF_first_return",
+      "OuroborosCollatz.Sanity.inst_base10_infinite_odd",
+      "OuroborosCollatz.Sanity.Tc_scale_conjugacy_nonvacuous",
+      "OuroborosCollatz.Sanity.pos_sumNat",
+      "OuroborosCollatz.Sanity.inst_two_odd_nonunique",
+      "OuroborosCollatz.Sanity.pos_collatzShortcut",
+      "OuroborosCollatz.Sanity.periodic_orbit_gap_dichotomy_nonvacuous",
+      "OuroborosCollatz.Sanity.neg_syracRow15",
+      "OuroborosCollatz.Sanity.neg_syracMod15",
+      "OuroborosCollatz.Sanity.base5_universal_nonvacuous",
+      "OuroborosCollatz.Sanity.neg_ReachesOneT10",
+      "OuroborosCollatz.Sanity.neg_T10",
+      "OuroborosCollatz.Sanity.inst_even_base_uniform_drift",
+      "OuroborosCollatz.Sanity.wall3_fourier_parseval_barrier_nonvacuous",
+      "OuroborosCollatz.Sanity.neg_witnessU0",
+      "OuroborosCollatz.Sanity.pos_T10c",
+      "OuroborosCollatz.Sanity.pos_orbitDigitCount",
+      "OuroborosCollatz.Sanity.neg_stage1H",
+      "OuroborosCollatz.Sanity.pos_T3c",
+      "OuroborosCollatz.Sanity.pos_stage1Vec",
+      "OuroborosCollatz.Sanity.neg_cwVec",
+      "OuroborosCollatz.Sanity.neg_spineT",
+      "OuroborosCollatz.Sanity.neg_T10Iter",
+      "OuroborosCollatz.Sanity.wall4_padic_blindness_nonvacuous",
+      "OuroborosCollatz.Sanity.perron_symmetry_exact_nonvacuous",
+      "OuroborosCollatz.Sanity.neg_ConfinedMod15",
+      "OuroborosCollatz.Sanity.pos_spineT",
+      "OuroborosCollatz.Sanity.neg_T3m1Iter",
+      "OuroborosCollatz.Sanity.neg_witnessX0",
+      "OuroborosCollatz.Sanity.T10Iter_active_invariant_nonvacuous"
+    ],
+    "nonvacuous_witnesses": 22,
+    "positive_tests": 71,
+    "negative_tests": 49,
+    "errors": []
+  },
+  "declarations_verified": 46,
+  "axioms_stdout_sha256": "cad3f9a43999a750894528544bc443687e902217732f46017be56d2b0586cc61",
+  "axioms_out": "OuroborosCollatz/axioms.out",
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "OuroborosCollatz.loops_close_exact": "And (Eq (OuroborosCollatz.fBaseIter 4 2 1) 1)   (And (Eq (OuroborosCollatz.fBaseIter 4 4 3) 3)     (And (Eq (OuroborosCollatz.fBaseIter 10 2 1) 1)       (And (Eq (OuroborosCollatz.fBaseIter 10 6 5) 5)         (And (Eq (OuroborosCollatz.T10Iter 1 1) 1) (Eq (OuroborosCollatz.T10Iter 4 5) 5)))))",
+      "OuroborosCollatz.stationary_laws_exact": "And (Eq (OuroborosCollatz.sumNat 5 OuroborosCollatz.pi5Num) 15)   (And (Eq (OuroborosCollatz.sumNat 15 OuroborosCollatz.pi15Num) 120)     (And       (∀ (s' : Fin 5),         Eq (instHMul.hMul 2 (OuroborosCollatz.pi5Num s'.val))           (List.foldl             (fun acc s =>               have w := OuroborosCollatz.pi5Num s;               have e1 := ite (Eq (instHMod.hMod (instHMul.hMul s 3) 5) s'.val) w 0;               have e2 :=                 ite                   (Eq                     (instHMod.hMod (instHMul.hMul (instHAdd.hAdd (instHMul.hMul (OuroborosCollatz.oddDig5 s) s) 1) 3) 5)                     s'.val)                   w 0;               instHAdd.hAdd (instHAdd.hAdd acc e1) e2)             0 (List.range 5)))       (∀ (r' : Fin 15),         Eq (instHMul.hMul 2 (OuroborosCollatz.pi15Num r'.val))           (List.foldl             (fun acc r =>               have w := OuroborosCollatz.pi15Num r;               have e1 := ite (Eq (instHMod.hMod (instHMul.hMul r 8) 15) r'.val) w 0;               have e2 :=                 ite                   (Eq                     (instHMod.hMod (instHMul.hMul (instHAdd.hAdd (instHMul.hMul (OuroborosCollatz.oddDig5 r) r) 1) 8)                       15)                     r'.val)                   w 0;               instHAdd.hAdd (instHAdd.hAdd acc e1) e2)             0 (List.range 15)))))",
+      "OuroborosCollatz.collatz_wielandt_inactive_spectral_radius_lt_56_100": "∀ (r : Fin 15),   Eq (OuroborosCollatz.isActiveMod15 r.val) Bool.false →     instLTNat.lt (instHMul.hMul 100 (OuroborosCollatz.syracRow15 r.val))       (instHMul.hMul (instHMul.hMul 56 15) (OuroborosCollatz.cwVec r.val))",
+      "OuroborosCollatz.decimal_two_odd_product_nonunique": "And (Eq (instHMod.hMod 10 5) 0)   (And (Eq (instHMod.hMod 55 5) 0)     (And       (And (Eq (instHMod.hMod (OuroborosCollatz.T10Iter 0 10) 2) 0)         (And (Eq (instHMod.hMod (OuroborosCollatz.T10Iter 1 10) 2) 1)           (Eq (instHMod.hMod (OuroborosCollatz.T10Iter 2 10) 2) 1)))       (And         (And (Eq (instHMod.hMod (OuroborosCollatz.T10Iter 0 55) 2) 1)           (And (Eq (instHMod.hMod (OuroborosCollatz.T10Iter 1 55) 2) 0)             (Eq (instHMod.hMod (OuroborosCollatz.T10Iter 2 55) 2) 1)))         (And (Eq (OuroborosCollatz.T10CycleD 3 10) 15)           (And (Eq (OuroborosCollatz.T10CycleD 3 55) 45)             (Ne (OuroborosCollatz.T10CycleD 3 10) (OuroborosCollatz.T10CycleD 3 55)))))))",
+      "OuroborosCollatz.base4_iter_eq_collatz": "∀ (k y : Nat),   Eq (OuroborosCollatz.fBaseIter 4 (instHMul.hMul 2 k) (instHAdd.hAdd (instHMul.hMul 2 y) 1))     (instHAdd.hAdd (instHMul.hMul 2 (OuroborosCollatz.collatzIter k y)) 1)",
+      "OuroborosCollatz.base4_no_odd_gt1_reaches_one": "∀ (k y : Nat), GE.ge y 1 → Ne (OuroborosCollatz.fBaseIter 4 k (instHAdd.hAdd (instHMul.hMul 2 y) 1)) 1",
+      "OuroborosCollatz.base4_attracts_1_3_iff_collatz": "Iff OuroborosCollatz.Base4AttractionConjecture OuroborosCollatz.CollatzConjecture",
+      "OuroborosCollatz.base2_universal": "∀ (n : Nat), GE.ge n 1 → Exists fun k => Eq (OuroborosCollatz.fBaseIter 2 k n) 1",
+      "OuroborosCollatz.base5_universal": "∀ (n : Nat), GE.ge n 1 → Exists fun k => Eq (OuroborosCollatz.fBaseIter 5 k n) 1",
+      "OuroborosCollatz.mod4_single_halving": "∀ (b n : Nat), Eq (instHMod.hMod b 4) 0 → Eq (instHMod.hMod n 2) 1 → Eq (instHMod.hMod (OuroborosCollatz.fBase b n) 4) 2",
+      "OuroborosCollatz.odd_base_trapdoor": "∀ (b m : Nat), Eq (instHMod.hMod b 2) 1 → Eq (instHMod.hMod m 2) 1 → Eq (OuroborosCollatz.fBase b (instHMul.hMul b m)) 1",
+      "OuroborosCollatz.even_base_uniform_drift_positive": "∀ (k : Nat),   And     (GE.ge k 2 →       And (GT.gt (OuroborosCollatz.oddProd (instHMul.hMul 2 k)) (instHPow.hPow 2 (instHMul.hMul 2 k)))         (∀ (x : Nat → Nat),           (∀ (j : Nat),               instLTNat.lt j (instHMul.hMul 2 k) →                 And (GE.ge (x j) 1)                   (Eq (instHMod.hMod (x j) (instHMul.hMul 4 k)) (instHAdd.hAdd (instHMul.hMul 2 j) 1))) →             GT.gt               (OuroborosCollatz.prodRange (instHMul.hMul 2 k) fun j =>                 OuroborosCollatz.fBaseIter (instHMul.hMul 4 k) 2 (x j))               (OuroborosCollatz.prodRange (instHMul.hMul 2 k) x)))     (GE.ge k 3 →       And         (GT.gt (OuroborosCollatz.oddProd (instHAdd.hAdd (instHMul.hMul 2 k) 1))           (instHPow.hPow 4 (instHAdd.hAdd (instHMul.hMul 2 k) 1)))         (∀ (x : Nat → Nat),           (∀ (j : Nat),               instLTNat.lt j (instHAdd.hAdd (instHMul.hMul 2 k) 1) →                 And (GE.ge (x j) 1)                   (Eq (instHMod.hMod (x j) (instHAdd.hAdd (instHMul.hMul 4 k) 2))                     (instHAdd.hAdd (instHMul.hMul 2 j) 1))) →             GT.gt               (OuroborosCollatz.prodRange (instHAdd.hAdd (instHMul.hMul 2 k) 1) fun j =>                 OuroborosCollatz.fBase (instHAdd.hAdd (instHMul.hMul 4 k) 2) (x j))               (instHMul.hMul (instHPow.hPow 4 (instHAdd.hAdd (instHMul.hMul 2 k) 1))                 (OuroborosCollatz.prodRange (instHAdd.hAdd (instHMul.hMul 2 k) 1) x))))",
+      "OuroborosCollatz.base10_infinite_odd_in_B1": "∀ (k : Nat),   GE.ge k 1 →     And (Eq (instHMod.hMod (instHSub.hSub (instHPow.hPow 2 (instHAdd.hAdd (instHMul.hMul 4 k) 1)) 1) 2) 1)       (And (GT.gt (instHSub.hSub (instHPow.hPow 2 (instHAdd.hAdd (instHMul.hMul 4 k) 1)) 1) 1)         (Eq           (OuroborosCollatz.fBaseIter 10 (instHAdd.hAdd (instHMul.hMul 4 k) 2)             (instHSub.hSub (instHPow.hPow 2 (instHAdd.hAdd (instHMul.hMul 4 k) 1)) 1))           1))",
+      "OuroborosCollatz.T10_mod15_eq_mod30": "∀ (x : Nat),   Eq (instHMod.hMod (OuroborosCollatz.T10 x) 15) (instHMod.hMod (OuroborosCollatz.T10 (instHMod.hMod x 30)) 15)",
+      "OuroborosCollatz.T10_active_invariant": "∀ (x : Nat),   Eq (OuroborosCollatz.isActiveMod15 x) Bool.true →     Eq (OuroborosCollatz.isActiveMod15 (OuroborosCollatz.T10 x)) Bool.true",
+      "OuroborosCollatz.T10Iter_active_invariant": "∀ (k x : Nat),   Eq (OuroborosCollatz.isActiveMod15 x) Bool.true →     Eq (OuroborosCollatz.isActiveMod15 (OuroborosCollatz.T10Iter k x)) Bool.true",
+      "OuroborosCollatz.active_never_reaches_one": "∀ (k x : Nat), Eq (OuroborosCollatz.T10Iter k x) 1 → Eq (OuroborosCollatz.isActiveMod15 x) Bool.false",
+      "OuroborosCollatz.bipartite_entry_le3": "∀ (x : Nat),   Exists fun k =>     And (instLENat.le k 3) (Eq (OuroborosCollatz.inBipartiteSkeleton (OuroborosCollatz.T10Iter k x)) Bool.true)",
+      "OuroborosCollatz.digit9_landing_and_exit_door_195": "∀ (k : Nat),   And     (Eq (OuroborosCollatz.T10 (instHAdd.hAdd (instHMul.hMul 10 k) 9))       (instHSub.hSub (instHMul.hMul 5 (instHMul.hMul 9 (instHAdd.hAdd k 1))) 4))     (And (Eq (instHMod.hMod 195 5) 0) (Eq (OuroborosCollatz.T10Iter 10 195) 1))",
+      "OuroborosCollatz.chartReturnF_mod3_sterile": "∀ (k w : Nat), Ne (instHMod.hMod w 3) 1 → Ne (OuroborosCollatz.chartReturnFIter k w) (Option.some 1)",
+      "OuroborosCollatz.chartReturnF_is_T10_first_return": "∀ (w : Nat),   instLENat.le 1 w →     OuroborosCollatz.chartReturnF_is_T10_first_return.match_1 (fun x => Prop) (OuroborosCollatz.chartReturnF w)       (fun w' =>         Exists fun k =>           And (instLENat.le 1 k)             (And (instLENat.le k 4)               (And                 (∀ (j : Nat),                   instLENat.le 1 j →                     instLTNat.lt j k →                       Eq                         (OuroborosCollatz.inBipartiteSkeleton                           (OuroborosCollatz.T10Iter j (instHSub.hSub (instHMul.hMul 5 w) 4)))                         Bool.false)                 (Eq (OuroborosCollatz.T10Iter k (instHSub.hSub (instHMul.hMul 5 w) 4))                   (instHSub.hSub (instHMul.hMul 5 w') 4)))))       fun _ =>       Exists fun k =>         And (instLENat.le 1 k)           (And (instLENat.le k 4)             (And               (∀ (j : Nat),                 instLENat.le 1 j →                   instLTNat.lt j k →                     Eq                       (OuroborosCollatz.inBipartiteSkeleton                         (OuroborosCollatz.T10Iter j (instHSub.hSub (instHMul.hMul 5 w) 4)))                       Bool.false)               (Eq (instHMod.hMod (OuroborosCollatz.T10Iter k (instHSub.hSub (instHMul.hMul 5 w) 4)) 5) 0)))",
+      "OuroborosCollatz.inW1_iff_reaches_one": "∀ (w : Nat),   instLENat.le 1 w →     Iff (OuroborosCollatz.InW1 w) (Exists fun k => Eq (OuroborosCollatz.chartReturnFIter k w) (Option.some 1))",
+      "OuroborosCollatz.unique_minimal_exit_door_195": "And (OuroborosCollatz.InW1 13)   (And     (And (Eq (instHMod.hMod 39 16) 7)       (And (Eq (instHDiv.hDiv (instHAdd.hAdd (instHMul.hMul 5 39) 13) 16) 13) (Eq (instHMul.hMul 5 39) 195)))     (And (And (Eq (OuroborosCollatz.T10Iter 4 195) 61) (Eq (OuroborosCollatz.T10Iter 10 195) 1))       (And (∀ (w : Nat), OuroborosCollatz.InW1 w → Eq (instHMod.hMod w 5) 3 → instLENat.le 13 w)         (∀ (m : Nat),           Eq (instHMod.hMod m 16) 7 →             OuroborosCollatz.InW1 (instHDiv.hDiv (instHAdd.hAdd (instHMul.hMul 5 m) 13) 16) →               And (instLENat.le 39 m) (instLENat.le 195 (instHMul.hMul 5 m))))))",
+      "OuroborosCollatz.ouroboros_conjecture_iff_T10_attracts_1_5": "Iff OuroborosCollatz.OuroborosConjecture   (∀ (n : Nat),     GE.ge n 1 → Exists fun k => Or (Eq (OuroborosCollatz.T10Iter k n) 1) (Eq (OuroborosCollatz.T10Iter k n) 5))",
+      "OuroborosCollatz.confinedMod15_iff_oddIteratesIn012": "∀ (x : Nat), instLTNat.lt 0 x → Iff (OuroborosCollatz.ConfinedMod15 x) (OuroborosCollatz.OddIteratesIn012 x)",
+      "OuroborosCollatz.decimal_density_zero_P1_and_confined": "And (OuroborosCollatz.HasDensityZero OuroborosCollatz.ConfinedMod15)   (OuroborosCollatz.HasDensityZero OuroborosCollatz.ReachesOneT10)",
+      "OuroborosCollatz.T10_mod5_exact_index": "∀ (n : Nat),   And     (Eq (instHMod.hMod n 2) 0 →       Eq (instHMod.hMod (OuroborosCollatz.T10 n) 5) (instHMod.hMod (instHMul.hMul (instHMod.hMod n 5) 3) 5))     (Eq (instHMod.hMod n 2) 1 →       And (Eq (instHMod.hMod n 10) (OuroborosCollatz.oddDig5 (instHMod.hMod n 5)))         (Eq (instHMod.hMod (OuroborosCollatz.T10 n) 5)           (instHMod.hMod             (instHMul.hMul               (instHAdd.hAdd (instHMul.hMul (OuroborosCollatz.oddDig5 (instHMod.hMod n 5)) (instHMod.hMod n 5)) 1) 3)             5)))",
+      "OuroborosCollatz.unified_moment_contraction_certs": "And (instLTNat.lt (instHMul.hMul 4 1000000) (instHMul.hMul (instHMul.hMul 8 966) 966))   (And     (instLTNat.lt (instHMul.hMul 3 (instHPow.hPow (instHMul.hMul 2 1000000) 2))       (instHPow.hPow (instHSub.hSub (instHMul.hMul (instHMul.hMul 8 966) 966) (instHMul.hMul 4 1000000)) 2))     (And       (instLTNat.lt (instHMul.hMul (instHMul.hMul (instHMul.hMul 2 (instHPow.hPow 3 8)) (instHPow.hPow 5 5)) 7)         (instHPow.hPow 2 30))       (And         (instLTNat.lt (instHPow.hPow (instHMul.hMul (instHMul.hMul (instHPow.hPow 3 8) (instHPow.hPow 5 5)) 7) 20)           (instHPow.hPow 2 543))         (And           (∀ (s : Fin 5),             instLENat.le               (instHMul.hMul (instHPow.hPow (instHPow.hPow 10 8) 100)                 (instHPow.hPow (OuroborosCollatz.oddDig5 s.val) 11))               (instHMul.hMul (instHPow.hPow 2 11) (instHPow.hPow (OuroborosCollatz.stage1H s.val) 100)))           (And             (∀ (s : Fin 5),               instLTNat.lt                 (instHMul.hMul (OuroborosCollatz.stage1Step (fun i => OuroborosCollatz.stage1Vec i.val) s) 1000000)                 (instHMul.hMul (instHMul.hMul (instHMul.hMul 2 100000000) 996423) (OuroborosCollatz.stage1Vec s.val)))             (And               (∀ (k : Nat) (s : Fin 5),                 instLENat.le                   (instHMul.hMul (OuroborosCollatz.stage1Iter k (fun i => OuroborosCollatz.stage1Vec i.val) s)                     (instHPow.hPow 1000000 k))                   (instHMul.hMul (instHPow.hPow (instHMul.hMul (instHMul.hMul 2 100000000) 996423) k)                     (OuroborosCollatz.stage1Vec s.val)))               (∀ (k : Nat) (s : Fin 5),                 instLENat.le                   (instHMul.hMul (instHMul.hMul 837748 (OuroborosCollatz.stage1Iter k (fun x => 1) s))                     (instHPow.hPow 1000000 k))                   (instHMul.hMul (instHPow.hPow (instHMul.hMul (instHMul.hMul 2 100000000) 996423) k)                     (OuroborosCollatz.stage1Vec s.val)))))))))",
+      "OuroborosCollatz.perron_symmetry_exact": "∀ (v0 v1 v3 rho wEven wOdd0 : Int),   Eq (instHAdd.hAdd (instHMul.hMul wEven v0) (instHMul.hMul wOdd0 v3)) (instHMul.hMul rho v0) →     Eq (instHAdd.hAdd (instHMul.hMul wEven v3) (instHMul.hMul wEven v1)) (instHMul.hMul rho v1) →       And         (∀ (m : Nat),           And (Eq (instHMod.hMod (OuroborosCollatz.T10 (instHMul.hMul 10 m)) 5) 0)             (And (Eq (instHMod.hMod (OuroborosCollatz.T10 (instHAdd.hAdd (instHMul.hMul 10 m) 5)) 5) 3)               (And (Eq (instHMod.hMod (OuroborosCollatz.T10 (instHAdd.hAdd (instHMul.hMul 10 m) 6)) 5) 3)                 (And (Eq (instHMod.hMod (OuroborosCollatz.T10 (instHAdd.hAdd (instHMul.hMul 10 m) 1)) 5) 1)                   (And (Eq (instHMod.hMod (OuroborosCollatz.T10 (instHAdd.hAdd (instHMul.hMul 10 m) 2)) 5) 1)                     (And (Eq (instHMod.hMod (OuroborosCollatz.T10 (instHAdd.hAdd (instHMul.hMul 10 m) 7)) 5) 0)                       (And (Eq (instHMod.hMod (OuroborosCollatz.T10 (instHAdd.hAdd (instHMul.hMul 10 m) 8)) 5) 4)                         (And (Eq (instHMod.hMod (OuroborosCollatz.T10 (instHAdd.hAdd (instHMul.hMul 10 m) 3)) 5) 0)                           (And (Eq (instHMod.hMod (OuroborosCollatz.T10 (instHAdd.hAdd (instHMul.hMul 10 m) 4)) 5) 2)                             (And (Eq (instHMod.hMod (OuroborosCollatz.T10 (instHAdd.hAdd (instHMul.hMul 10 m) 9)) 5) 1)                               (Eq (OuroborosCollatz.oddDig5 1) 1)))))))))))         (And           (∀ (c n k : Nat),             Eq (instHMod.hMod c 10) 1 →               Eq (OuroborosCollatz.T10cIter c k (instHMul.hMul c n)) (instHMul.hMul c (OuroborosCollatz.T10Iter k n)))           (And (Eq (instHMul.hMul (instHMul.hMul wOdd0 v3) v1) (instHMul.hMul (instHMul.hMul wEven v3) v0))             (Ne v3 0 → Eq (instHMul.hMul wOdd0 v1) (instHMul.hMul wEven v0))))",
+      "OuroborosCollatz.Tc_scale_conjugacy": "∀ (c n : Nat),   Eq (instHMod.hMod c 10) 1 →     Eq (OuroborosCollatz.T10c c (instHMul.hMul c n)) (instHMul.hMul c (OuroborosCollatz.T10 n))",
+      "OuroborosCollatz.Tc_extra_cycles": "And   (And (Eq (OuroborosCollatz.T10cIter 21 6 1) 1)     (∀ (k : Nat), instLTNat.lt 0 k → instLTNat.lt k 6 → Ne (OuroborosCollatz.T10cIter 21 k 1) 1))   (And     (And (Eq (OuroborosCollatz.T10cIter 21 4 9) 9)       (∀ (k : Nat), instLTNat.lt 0 k → instLTNat.lt k 4 → Ne (OuroborosCollatz.T10cIter 21 k 9) 9))     (And       (And (Eq (OuroborosCollatz.T10cIter 31 5 1) 1)         (∀ (k : Nat), instLTNat.lt 0 k → instLTNat.lt k 5 → Ne (OuroborosCollatz.T10cIter 31 k 1) 1))       (And (Eq (OuroborosCollatz.T10cIter 31 7 5) 5)         (∀ (k : Nat), instLTNat.lt 0 k → instLTNat.lt k 7 → Ne (OuroborosCollatz.T10cIter 31 k 5) 5))))",
+      "OuroborosCollatz.T10_shift_five_mul_two_pow": "∀ (k n q : Nat),   And     (Eq (OuroborosCollatz.T10Iter k (instHAdd.hAdd n (instHMul.hMul (instHMul.hMul 5 (instHPow.hPow 2 k)) q)))       (instHAdd.hAdd (OuroborosCollatz.T10Iter k n)         (instHMul.hMul (instHMul.hMul 5 (OuroborosCollatz.T10CycleD k n)) q)))     (∀ (j : Nat),       instLTNat.lt j k →         Eq           (instHMod.hMod             (OuroborosCollatz.T10Iter j (instHAdd.hAdd n (instHMul.hMul (instHMul.hMul 5 (instHPow.hPow 2 k)) q))) 2)           (instHMod.hMod (OuroborosCollatz.T10Iter j n) 2))",
+      "OuroborosCollatz.T10_sibling_parity_flip": "∀ (j n : Nat),   And     (Eq (OuroborosCollatz.T10Iter j (instHAdd.hAdd n (instHMul.hMul 5 (instHPow.hPow 2 j))))       (instHAdd.hAdd (OuroborosCollatz.T10Iter j n) (instHMul.hMul 5 (OuroborosCollatz.T10CycleD j n))))     (And       (∀ (i : Nat),         instLTNat.lt i j →           Eq (instHMod.hMod (OuroborosCollatz.T10Iter i (instHAdd.hAdd n (instHMul.hMul 5 (instHPow.hPow 2 j)))) 2)             (instHMod.hMod (OuroborosCollatz.T10Iter i n) 2))       (Ne (instHMod.hMod (OuroborosCollatz.T10Iter j (instHAdd.hAdd n (instHMul.hMul 5 (instHPow.hPow 2 j)))) 2)         (instHMod.hMod (OuroborosCollatz.T10Iter j n) 2)))",
+      "OuroborosCollatz.decimal_coding_bijective_mod_5_pow2": "∀ (k : Nat),   And     (∀ (n1 n2 : Nat),       Eq (instHMod.hMod n1 5) (instHMod.hMod n2 5) →         (∀ (j : Nat),             instLTNat.lt j k →               Eq (instHMod.hMod (OuroborosCollatz.T10Iter j n1) 2) (instHMod.hMod (OuroborosCollatz.T10Iter j n2) 2)) →           Eq (instHMod.hMod n1 (instHMul.hMul 5 (instHPow.hPow 2 k)))             (instHMod.hMod n2 (instHMul.hMul 5 (instHPow.hPow 2 k))))     (∀ (c : Nat),       instLTNat.lt c 5 →         ∀ (w : Nat → Bool),           Exists fun n =>             And (instLTNat.lt n (instHMul.hMul 5 (instHPow.hPow 2 k)))               (And (Eq (instHMod.hMod n 5) c)                 (∀ (j : Nat),                   instLTNat.lt j k →                     Eq (instBEqOfDecidableEq.beq (instHMod.hMod (OuroborosCollatz.T10Iter j n) 2) 1) (w j))))",
+      "OuroborosCollatz.decimal_charts_strongly_connected": "∀ (c1 c2 : Fin 5),   Exists fun n =>     And (Eq (instHMod.hMod n.val 5) c1.val)       (Exists fun k => Eq (instHMod.hMod (OuroborosCollatz.T10Iter k.val n.val) 5) c2.val)",
+      "OuroborosCollatz.decimal_unit_gap_classification": "∀ (S n3 n7 n9 : Nat),   GE.ge S 1 →     Iff       (And (instLTNat.lt (OuroborosCollatz.balD n3 n7 n9) (instHPow.hPow 2 S))         (Eq (instHSub.hSub (instHPow.hPow 2 S) (OuroborosCollatz.balD n3 n7 n9)) 1))       (Or (And (Eq S 1) (And (Eq n3 0) (And (Eq n7 0) (Eq n9 0))))         (And (Eq S 4) (And (Eq n3 1) (And (Eq n7 0) (Eq n9 0)))))",
+      "OuroborosCollatz.decimal_gap_ge_7": "∀ (S n3 n7 n9 : Nat),   GT.gt (OuroborosCollatz.balD n3 n7 n9) 1 →     GT.gt (instHSub.hSub (instHPow.hPow 2 S) (OuroborosCollatz.balD n3 n7 n9)) 1 →       GE.ge (instHSub.hSub (instHPow.hPow 2 S) (OuroborosCollatz.balD n3 n7 n9)) 7",
+      "OuroborosCollatz.five_test_a_controls": "And   (And (Eq (OuroborosCollatz.T3m1Iter 3 5) 5)     (∀ (k : Nat), instLTNat.lt 0 k → instLTNat.lt k 3 → Ne (OuroborosCollatz.T3m1Iter k 5) 5))   (And     (And (Eq (OuroborosCollatz.T3cIter 5 5 23) 23)       (∀ (k : Nat), instLTNat.lt 0 k → instLTNat.lt k 5 → Ne (OuroborosCollatz.T3cIter 5 k 23) 23))     (And       (And (Eq (OuroborosCollatz.T10cIter 391 5 119) 119)         (∀ (k : Nat), instLTNat.lt 0 k → instLTNat.lt k 5 → Ne (OuroborosCollatz.T10cIter 391 k 119) 119))       (And         (And (Eq (OuroborosCollatz.T10cIter 11 17 95) 95)           (∀ (k : Nat), instLTNat.lt 0 k → instLTNat.lt k 17 → Ne (OuroborosCollatz.T10cIter 11 k 95) 95))         (And (Eq (OuroborosCollatz.T10cIter 161 11 5299) 5299)           (∀ (k : Nat), instLTNat.lt 0 k → instLTNat.lt k 11 → Ne (OuroborosCollatz.T10cIter 161 k 5299) 5299)))))",
+      "OuroborosCollatz.cycle_linear_balance_exact": "And   (∀ (k x : Nat),     Eq (instHMul.hMul (instHPow.hPow 2 k) (OuroborosCollatz.collatzIter k x))       (instHAdd.hAdd (instHMul.hMul (OuroborosCollatz.collatzCycleD k x) x) (OuroborosCollatz.collatzCycleB k x)))   (And     (∀ (k x : Nat),       Eq (instHMul.hMul (instHPow.hPow 2 k) (OuroborosCollatz.T10Iter k x))         (instHAdd.hAdd (instHMul.hMul (OuroborosCollatz.T10CycleD k x) x) (OuroborosCollatz.T10CycleB k x)))     (And       (∀ (k x : Nat),         GE.ge x 1 →           Eq (OuroborosCollatz.collatzIter k x) x →             And (instLENat.le (OuroborosCollatz.collatzCycleD k x) (instHPow.hPow 2 k))               (Eq (instHMul.hMul (instHSub.hSub (instHPow.hPow 2 k) (OuroborosCollatz.collatzCycleD k x)) x)                 (OuroborosCollatz.collatzCycleB k x)))       (∀ (k x : Nat),         GE.ge x 1 →           Eq (OuroborosCollatz.T10Iter k x) x →             And (instLENat.le (OuroborosCollatz.T10CycleD k x) (instHPow.hPow 2 k))               (Eq (instHMul.hMul (instHSub.hSub (instHPow.hPow 2 k) (OuroborosCollatz.T10CycleD k x)) x)                 (OuroborosCollatz.T10CycleB k x)))))",
+      "OuroborosCollatz.periodic_K5_eq": "∀ (x S : Nat),   Eq (OuroborosCollatz.T10Iter S x) x →     And       (Eq (OuroborosCollatz.orbitDigitCount 5 S x)         (instHAdd.hAdd (OuroborosCollatz.orbitDigitCount 3 S x) (OuroborosCollatz.orbitDigitCount 7 S x)))       (Eq (OuroborosCollatz.T10CycleD S x)         (OuroborosCollatz.balD (OuroborosCollatz.orbitDigitCount 3 S x) (OuroborosCollatz.orbitDigitCount 7 S x)           (OuroborosCollatz.orbitDigitCount 9 S x)))",
+      "OuroborosCollatz.periodic_orbit_gap_dichotomy": "∀ (x S : Nat),   instLENat.le 2 x →     instLENat.le 1 S →       Eq (OuroborosCollatz.T10Iter S x) x →         Or           (And (Eq S 4)             (And (Or (Eq x 5) (Or (Eq x 13) (Or (Eq x 20) (Eq x 10))))               (Eq (instHSub.hSub (instHPow.hPow 2 S) (OuroborosCollatz.T10CycleD S x)) 1)))           (And (instLTNat.lt (OuroborosCollatz.T10CycleD S x) (instHPow.hPow 2 S))             (instLENat.le 7 (instHSub.hSub (instHPow.hPow 2 S) (OuroborosCollatz.T10CycleD S x))))",
+      "OuroborosCollatz.wall1_shared_escaping_spine": "∀ (t0 j : Nat),   GE.ge t0 2 →     And (Eq (instHMod.hMod (OuroborosCollatz.spineS t0 j) 105) 0)       (And         (∀ (n : Nat),           Eq (instHMod.hMod n 2) 1 →             And (Ne (OuroborosCollatz.collatzShortcut n) (OuroborosCollatz.spineS t0 j))               (Ne (OuroborosCollatz.T10 n) (OuroborosCollatz.spineS t0 j)))         (instLENat.le (instHMul.hMul 6 (OuroborosCollatz.spineS t0 j))           (instHMul.hMul 5 (OuroborosCollatz.spineS t0 (instHAdd.hAdd j 1)))))",
+      "OuroborosCollatz.wall2_self_collision_floor": "∀ (B : Nat) (c : Nat → Nat),   And     (instLENat.le (instHMul.hMul (OuroborosCollatz.sumNat B c) (OuroborosCollatz.sumNat B c))       (instHMul.hMul B (OuroborosCollatz.sumNat B fun i => instHMul.hMul (c i) (c i))))     (∀ (N : Nat) (g : Nat → Nat),       (∀ (x : Nat), instLTNat.lt x N → instLTNat.lt (g x) B) →         And (Eq (OuroborosCollatz.sumNat B (OuroborosCollatz.bucketCount N g)) N)           (instLENat.le (instHMul.hMul N N)             (instHMul.hMul B               (OuroborosCollatz.sumNat B fun b =>                 instHMul.hMul (OuroborosCollatz.bucketCount N g b) (OuroborosCollatz.bucketCount N g b)))))",
+      "OuroborosCollatz.wall3_fourier_parseval_barrier": "∀ (q : Nat) (ind : Nat → Nat),   (∀ (r : Nat), instLTNat.lt r q → Or (Eq (ind r) 0) (Eq (ind r) 1)) →     instLTNat.lt 0 (OuroborosCollatz.sumNat q ind) →       instLTNat.lt (OuroborosCollatz.sumNat q ind) q →         And (Eq (OuroborosCollatz.sumNat q fun r => instHMul.hMul (ind r) (ind r)) (OuroborosCollatz.sumNat q ind))           (And             (Eq               (instHSub.hSub (instHMul.hMul q (OuroborosCollatz.sumNat q fun r => instHMul.hMul (ind r) (ind r)))                 (instHMul.hMul (OuroborosCollatz.sumNat q ind) (OuroborosCollatz.sumNat q ind)))               (instHMul.hMul (OuroborosCollatz.sumNat q ind) (instHSub.hSub q (OuroborosCollatz.sumNat q ind))))             (And               (instLTNat.lt 0                 (instHMul.hMul (OuroborosCollatz.sumNat q ind) (instHSub.hSub q (OuroborosCollatz.sumNat q ind))))               (And                 (Eq                   (OuroborosCollatz.sumInt q fun r =>                     instHMul.hMul                       (instHSub.hSub (instHMul.hMul q.cast (ind r).cast) (OuroborosCollatz.sumNat q ind).cast)                       (instHSub.hSub (instHMul.hMul q.cast (ind r).cast) (OuroborosCollatz.sumNat q ind).cast))                   (instHMul.hMul (instHMul.hMul q.cast (OuroborosCollatz.sumNat q ind).cast)                     (instHSub.hSub q.cast (OuroborosCollatz.sumNat q ind).cast)))                 (Int.instLTInt.lt 0                   (OuroborosCollatz.sumInt q fun r =>                     instHMul.hMul                       (instHSub.hSub (instHMul.hMul q.cast (ind r).cast) (OuroborosCollatz.sumNat q ind).cast)                       (instHSub.hSub (instHMul.hMul q.cast (ind r).cast) (OuroborosCollatz.sumNat q ind).cast))))))",
+      "OuroborosCollatz.wall4_padic_blindness": "∀ (c p k C : Nat),   c.Coprime p → Iff (Nat.instDvd.dvd (instHPow.hPow p k) (instHMul.hMul c C)) (Nat.instDvd.dvd (instHPow.hPow p k) C)",
+      "OuroborosCollatz.wall4_period86_witness": "And (instLTNat.lt 0 OuroborosCollatz.witnessC)   (And (Eq (instHMod.hMod OuroborosCollatz.witnessC 10) 1)     (And (OuroborosCollatz.witnessC.Coprime 30)       (And         (∀ (k n : Nat),           Eq (OuroborosCollatz.T10cIter OuroborosCollatz.witnessC k (instHMul.hMul OuroborosCollatz.witnessC n))             (instHMul.hMul OuroborosCollatz.witnessC (OuroborosCollatz.T10Iter k n)))         (And           (∀ (p e k n : Nat),             OuroborosCollatz.witnessC.Coprime p →               Iff                 (Nat.instDvd.dvd (instHPow.hPow p e)                   (OuroborosCollatz.T10cIter OuroborosCollatz.witnessC k (instHMul.hMul OuroborosCollatz.witnessC n)))                 (Nat.instDvd.dvd (instHPow.hPow p e) (OuroborosCollatz.T10Iter k n)))           (And (Eq OuroborosCollatz.witnessX0 5928721731147894631481128205)             (And               (Eq (OuroborosCollatz.T10cIter OuroborosCollatz.witnessC 86 OuroborosCollatz.witnessX0)                 OuroborosCollatz.witnessX0)               (∀ (k : Nat),                 instLTNat.lt 0 k →                   instLTNat.lt k 86 →                     Ne (OuroborosCollatz.T10cIter OuroborosCollatz.witnessC k OuroborosCollatz.witnessX0)                       OuroborosCollatz.witnessX0)))))))"
+    },
+    "verify_axiom_queries_count": 46,
+    "trusted_definition_surface": [
+      "OuroborosCollatz.Base4AttractionConjecture (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.CollatzConjecture (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.ConfinedMod15 (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.HasCountAtLeast (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.HasDensityZero (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.InW1 (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.OddIteratesIn012 (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.OuroborosConjecture (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.ReachesOneT10 (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.T10 (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.T10CycleB (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.T10CycleB._f (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.T10CycleD (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.T10CycleD._f (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.T10Iter (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.T10Iter._f (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.T10c (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.T10cIter (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.T10cIter._f (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.T3c (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.T3cIter (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.T3cIter._f (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.T3m1 (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.T3m1Iter (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.T3m1Iter._f (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.balD (OuroborosCollatz.Act5Cycles)",
+      "OuroborosCollatz.bucketCount (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.chartReturnF (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.chartReturnFIter (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.chartReturnFIter._f (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.chartReturnFIter.match_1 (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.chartReturnF_is_T10_first_return.match_1 (OuroborosCollatz.Act2Basins)",
+      "OuroborosCollatz.collatzCycleB (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.collatzCycleB._f (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.collatzCycleD (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.collatzCycleD._f (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.collatzIter (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.collatzIter._f (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.collatzShortcut (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.cwVec (OuroborosCollatz.Act3MarkovCarry)",
+      "OuroborosCollatz.cwVec.match_1 (OuroborosCollatz.Act3MarkovCarry)",
+      "OuroborosCollatz.fBase (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.fBaseIter (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.fBaseIter._f (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.fBaseIter.match_1 (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.inBipartiteSkeleton (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.isActiveMod15 (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.isActiveMod15.match_1 (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.oddDig5 (OuroborosCollatz.Act3MarkovCarry)",
+      "OuroborosCollatz.oddDig5.match_1 (OuroborosCollatz.Act3MarkovCarry)",
+      "OuroborosCollatz.oddProd (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.oddProd._f (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.orbitDigitCount (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.orbitDigitCount._f (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.pi15Num (OuroborosCollatz.Act3MarkovCarry)",
+      "OuroborosCollatz.pi5Num (OuroborosCollatz.Act3MarkovCarry)",
+      "OuroborosCollatz.prodRange (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.prodRange._f (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.spineS (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.spineT (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.spineT._f (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.spineT.match_1 (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.stage1H (OuroborosCollatz.Act3MarkovCarry)",
+      "OuroborosCollatz.stage1Iter (OuroborosCollatz.Act3MarkovCarry)",
+      "OuroborosCollatz.stage1Iter._f (OuroborosCollatz.Act3MarkovCarry)",
+      "OuroborosCollatz.stage1Iter.match_1 (OuroborosCollatz.Act3MarkovCarry)",
+      "OuroborosCollatz.stage1Step (OuroborosCollatz.Act3MarkovCarry)",
+      "OuroborosCollatz.stage1Step._proof_1 (OuroborosCollatz.Act3MarkovCarry)",
+      "OuroborosCollatz.stage1Step._proof_2 (OuroborosCollatz.Act3MarkovCarry)",
+      "OuroborosCollatz.stage1Vec (OuroborosCollatz.Act3MarkovCarry)",
+      "OuroborosCollatz.sumInt (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.sumInt._f (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.sumInt.match_1 (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.sumNat (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.sumNat._f (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.sumNat.match_1 (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.syracMod15 (OuroborosCollatz.Act3MarkovCarry)",
+      "OuroborosCollatz.syracRow15 (OuroborosCollatz.Act3MarkovCarry)",
+      "OuroborosCollatz.witnessC (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.witnessU0 (OuroborosCollatz.Defs)",
+      "OuroborosCollatz.witnessX0 (OuroborosCollatz.Defs)"
+    ],
+    "custom_definition_count": 81,
+    "spec_comparator_checked": 128,
+    "spec_comparator_theorems_checked": 46,
+    "spec_comparator_definitions_checked": 82,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "OuroborosCollatz.base4_iter_eq_collatz": "∀ (k y : Nat), OuroborosCollatz.fBaseIter 4 (2 * k) (2 * y + 1) = 2 * OuroborosCollatz.collatzIter k y + 1",
+      "OuroborosCollatz.base4_no_odd_gt1_reaches_one": "∀ (k y : Nat), y ≥ 1 → OuroborosCollatz.fBaseIter 4 k (2 * y + 1) ≠ 1",
+      "OuroborosCollatz.base4_attracts_1_3_iff_collatz": "OuroborosCollatz.Base4AttractionConjecture ↔ OuroborosCollatz.CollatzConjecture",
+      "OuroborosCollatz.base2_universal": "∀ (n : Nat), n ≥ 1 → ∃ (k : Nat), OuroborosCollatz.fBaseIter 2 k n = 1",
+      "OuroborosCollatz.base5_universal": "∀ (n : Nat), n ≥ 1 → ∃ (k : Nat), OuroborosCollatz.fBaseIter 5 k n = 1",
+      "OuroborosCollatz.mod4_single_halving": "∀ (b n : Nat), b % 4 = 0 → n % 2 = 1 → OuroborosCollatz.fBase b n % 4 = 2",
+      "OuroborosCollatz.odd_base_trapdoor": "∀ (b m : Nat), b % 2 = 1 → m % 2 = 1 → OuroborosCollatz.fBase b (b * m) = 1",
+      "OuroborosCollatz.even_base_uniform_drift_positive": "∀ (k : Nat), (k ≥ 2 → OuroborosCollatz.oddProd (2 * k) > 2 ^ (2 * k) ∧ ∀ (x : Nat → Nat), (∀ (j : Nat), j < 2 * k → x j ≥ 1 ∧ x j % (4 * k) = 2 * j + 1) → (OuroborosCollatz.prodRange (2 * k) fun (j : Nat) => OuroborosCollatz.fBaseIter (4 * k) 2 (x j)) > OuroborosCollatz.prodRange (2 * k) x) ∧ (k ≥ 3 → OuroborosCollatz.oddProd (2 * k + 1) > 4 ^ (2 * k + 1) ∧ ∀ (x : Nat → Nat), (∀ (j : Nat), j < 2 * k + 1 → x j ≥ 1 ∧ x j % (4 * k + 2) = 2 * j + 1) → (OuroborosCollatz.prodRange (2 * k + 1) fun (j : Nat) => OuroborosCollatz.fBase (4 * k + 2) (x j)) > 4 ^ (2 * k + 1) * OuroborosCollatz.prodRange (2 * k + 1) x)",
+      "OuroborosCollatz.loops_close_exact": "OuroborosCollatz.fBaseIter 4 2 1 = 1 ∧ OuroborosCollatz.fBaseIter 4 4 3 = 3 ∧ OuroborosCollatz.fBaseIter 10 2 1 = 1 ∧ OuroborosCollatz.fBaseIter 10 6 5 = 5 ∧ OuroborosCollatz.T10Iter 1 1 = 1 ∧ OuroborosCollatz.T10Iter 4 5 = 5",
+      "OuroborosCollatz.base10_infinite_odd_in_B1": "∀ (k : Nat), k ≥ 1 → (2 ^ (4 * k + 1) - 1) % 2 = 1 ∧ 2 ^ (4 * k + 1) - 1 > 1 ∧ OuroborosCollatz.fBaseIter 10 (4 * k + 2) (2 ^ (4 * k + 1) - 1) = 1",
+      "OuroborosCollatz.T10_mod15_eq_mod30": "∀ (x : Nat), OuroborosCollatz.T10 x % 15 = OuroborosCollatz.T10 (x % 30) % 15",
+      "OuroborosCollatz.T10_active_invariant": "∀ (x : Nat), OuroborosCollatz.isActiveMod15 x = true → OuroborosCollatz.isActiveMod15 (OuroborosCollatz.T10 x) = true",
+      "OuroborosCollatz.T10Iter_active_invariant": "∀ (k x : Nat), OuroborosCollatz.isActiveMod15 x = true → OuroborosCollatz.isActiveMod15 (OuroborosCollatz.T10Iter k x) = true",
+      "OuroborosCollatz.active_never_reaches_one": "∀ (k x : Nat), OuroborosCollatz.T10Iter k x = 1 → OuroborosCollatz.isActiveMod15 x = false",
+      "OuroborosCollatz.bipartite_entry_le3": "∀ (x : Nat), ∃ (k : Nat), k ≤ 3 ∧ OuroborosCollatz.inBipartiteSkeleton (OuroborosCollatz.T10Iter k x) = true",
+      "OuroborosCollatz.digit9_landing_and_exit_door_195": "∀ (k : Nat), OuroborosCollatz.T10 (10 * k + 9) = 5 * (9 * (k + 1)) - 4 ∧ 195 % 5 = 0 ∧ OuroborosCollatz.T10Iter 10 195 = 1",
+      "OuroborosCollatz.chartReturnF_mod3_sterile": "∀ (k w : Nat), w % 3 ≠ 1 → OuroborosCollatz.chartReturnFIter k w ≠ some 1",
+      "OuroborosCollatz.chartReturnF_is_T10_first_return": "∀ (w : Nat),\n  1 ≤ w →\n    match OuroborosCollatz.chartReturnF w with\n    | some w' => ∃ (k : Nat), 1 ≤ k ∧ k ≤ 4 ∧ (∀ (j : Nat), 1 ≤ j → j < k → OuroborosCollatz.inBipartiteSkeleton (OuroborosCollatz.T10Iter j (5 * w - 4)) = false) ∧ OuroborosCollatz.T10Iter k (5 * w - 4) = 5 * w' - 4\n    | none => ∃ (k : Nat), 1 ≤ k ∧ k ≤ 4 ∧ (∀ (j : Nat), 1 ≤ j → j < k → OuroborosCollatz.inBipartiteSkeleton (OuroborosCollatz.T10Iter j (5 * w - 4)) = false) ∧ OuroborosCollatz.T10Iter k (5 * w - 4) % 5 = 0",
+      "OuroborosCollatz.inW1_iff_reaches_one": "∀ (w : Nat), 1 ≤ w → (OuroborosCollatz.InW1 w ↔ ∃ (k : Nat), OuroborosCollatz.chartReturnFIter k w = some 1)",
+      "OuroborosCollatz.unique_minimal_exit_door_195": "OuroborosCollatz.InW1 13 ∧ (39 % 16 = 7 ∧ (5 * 39 + 13) / 16 = 13 ∧ 5 * 39 = 195) ∧ (OuroborosCollatz.T10Iter 4 195 = 61 ∧ OuroborosCollatz.T10Iter 10 195 = 1) ∧ (∀ (w : Nat), OuroborosCollatz.InW1 w → w % 5 = 3 → 13 ≤ w) ∧ ∀ (m : Nat), m % 16 = 7 → OuroborosCollatz.InW1 ((5 * m + 13) / 16) → 39 ≤ m ∧ 195 ≤ 5 * m",
+      "OuroborosCollatz.ouroboros_conjecture_iff_T10_attracts_1_5": "OuroborosCollatz.OuroborosConjecture ↔ ∀ (n : Nat), n ≥ 1 → ∃ (k : Nat), OuroborosCollatz.T10Iter k n = 1 ∨ OuroborosCollatz.T10Iter k n = 5",
+      "OuroborosCollatz.confinedMod15_iff_oddIteratesIn012": "∀ (x : Nat), 0 < x → (OuroborosCollatz.ConfinedMod15 x ↔ OuroborosCollatz.OddIteratesIn012 x)",
+      "OuroborosCollatz.decimal_density_zero_P1_and_confined": "OuroborosCollatz.HasDensityZero OuroborosCollatz.ConfinedMod15 ∧ OuroborosCollatz.HasDensityZero OuroborosCollatz.ReachesOneT10",
+      "OuroborosCollatz.T10_mod5_exact_index": "∀ (n : Nat), (n % 2 = 0 → OuroborosCollatz.T10 n % 5 = n % 5 * 3 % 5) ∧ (n % 2 = 1 → n % 10 = OuroborosCollatz.oddDig5 (n % 5) ∧ OuroborosCollatz.T10 n % 5 = (OuroborosCollatz.oddDig5 (n % 5) * (n % 5) + 1) * 3 % 5)",
+      "OuroborosCollatz.stationary_laws_exact": "OuroborosCollatz.sumNat 5 OuroborosCollatz.pi5Num = 15 ∧\n  OuroborosCollatz.sumNat 15 OuroborosCollatz.pi15Num = 120 ∧\n    (∀ (s' : Fin 5),\n        2 * OuroborosCollatz.pi5Num ↑s' =\n          List.foldl\n            (fun (acc s : Nat) =>\n              have w := OuroborosCollatz.pi5Num s;\n              have e1 := if s * 3 % 5 = ↑s' then w else 0;\n              have e2 := if (OuroborosCollatz.oddDig5 s * s + 1) * 3 % 5 = ↑s' then w else 0;\n              acc + e1 + e2)\n            0 (List.range 5)) ∧\n      ∀ (r' : Fin 15),\n        2 * OuroborosCollatz.pi15Num ↑r' =\n          List.foldl\n            (fun (acc r : Nat) =>\n              have w := OuroborosCollatz.pi15Num r;\n              have e1 := if r * 8 % 15 = ↑r' then w else 0;\n              have e2 := if (OuroborosCollatz.oddDig5 r * r + 1) * 8 % 15 = ↑r' then w else 0;\n              acc + e1 + e2)\n            0 (List.range 15)",
+      "OuroborosCollatz.unified_moment_contraction_certs": "4 * 1000000 < 8 * 966 * 966 ∧ 3 * (2 * 1000000) ^ 2 < (8 * 966 * 966 - 4 * 1000000) ^ 2 ∧ 2 * 3 ^ 8 * 5 ^ 5 * 7 < 2 ^ 30 ∧ (3 ^ 8 * 5 ^ 5 * 7) ^ 20 < 2 ^ 543 ∧ (∀ (s : Fin 5), (10 ^ 8) ^ 100 * OuroborosCollatz.oddDig5 ↑s ^ 11 ≤ 2 ^ 11 * OuroborosCollatz.stage1H ↑s ^ 100) ∧ (∀ (s : Fin 5), OuroborosCollatz.stage1Step (fun (i : Fin 5) => OuroborosCollatz.stage1Vec ↑i) s * 1000000 < 2 * 100000000 * 996423 * OuroborosCollatz.stage1Vec ↑s) ∧ (∀ (k : Nat) (s : Fin 5), OuroborosCollatz.stage1Iter k (fun (i : Fin 5) => OuroborosCollatz.stage1Vec ↑i) s * 1000000 ^ k ≤ (2 * 100000000 * 996423) ^ k * OuroborosCollatz.stage1Vec ↑s) ∧ ∀ (k : Nat) (s : Fin 5), 837748 * OuroborosCollatz.stage1Iter k (fun (x : Fin 5) => 1) s * 1000000 ^ k ≤ (2 * 100000000 * 996423) ^ k * OuroborosCollatz.stage1Vec ↑s",
+      "OuroborosCollatz.perron_symmetry_exact": "∀ (v0 v1 v3 rho wEven wOdd0 : Int), wEven * v0 + wOdd0 * v3 = rho * v0 → wEven * v3 + wEven * v1 = rho * v1 → (∀ (m : Nat), OuroborosCollatz.T10 (10 * m) % 5 = 0 ∧ OuroborosCollatz.T10 (10 * m + 5) % 5 = 3 ∧ OuroborosCollatz.T10 (10 * m + 6) % 5 = 3 ∧ OuroborosCollatz.T10 (10 * m + 1) % 5 = 1 ∧ OuroborosCollatz.T10 (10 * m + 2) % 5 = 1 ∧ OuroborosCollatz.T10 (10 * m + 7) % 5 = 0 ∧ OuroborosCollatz.T10 (10 * m + 8) % 5 = 4 ∧ OuroborosCollatz.T10 (10 * m + 3) % 5 = 0 ∧ OuroborosCollatz.T10 (10 * m + 4) % 5 = 2 ∧ OuroborosCollatz.T10 (10 * m + 9) % 5 = 1 ∧ OuroborosCollatz.oddDig5 1 = 1) ∧ (∀ (c n k : Nat), c % 10 = 1 → OuroborosCollatz.T10cIter c k (c * n) = c * OuroborosCollatz.T10Iter k n) ∧ wOdd0 * v3 * v1 = wEven * v3 * v0 ∧ (v3 ≠ 0 → wOdd0 * v1 = wEven * v0)",
+      "OuroborosCollatz.Tc_scale_conjugacy": "∀ (c n : Nat), c % 10 = 1 → OuroborosCollatz.T10c c (c * n) = c * OuroborosCollatz.T10 n",
+      "OuroborosCollatz.Tc_extra_cycles": "(OuroborosCollatz.T10cIter 21 6 1 = 1 ∧ ∀ (k : Nat), 0 < k → k < 6 → OuroborosCollatz.T10cIter 21 k 1 ≠ 1) ∧ (OuroborosCollatz.T10cIter 21 4 9 = 9 ∧ ∀ (k : Nat), 0 < k → k < 4 → OuroborosCollatz.T10cIter 21 k 9 ≠ 9) ∧ (OuroborosCollatz.T10cIter 31 5 1 = 1 ∧ ∀ (k : Nat), 0 < k → k < 5 → OuroborosCollatz.T10cIter 31 k 1 ≠ 1) ∧ OuroborosCollatz.T10cIter 31 7 5 = 5 ∧ ∀ (k : Nat), 0 < k → k < 7 → OuroborosCollatz.T10cIter 31 k 5 ≠ 5",
+      "OuroborosCollatz.collatz_wielandt_inactive_spectral_radius_lt_56_100": "∀ (r : Fin 15), OuroborosCollatz.isActiveMod15 ↑r = false → 100 * OuroborosCollatz.syracRow15 ↑r < 56 * 15 * OuroborosCollatz.cwVec ↑r",
+      "OuroborosCollatz.T10_shift_five_mul_two_pow": "∀ (k n q : Nat), OuroborosCollatz.T10Iter k (n + 5 * 2 ^ k * q) = OuroborosCollatz.T10Iter k n + 5 * OuroborosCollatz.T10CycleD k n * q ∧ ∀ (j : Nat), j < k → OuroborosCollatz.T10Iter j (n + 5 * 2 ^ k * q) % 2 = OuroborosCollatz.T10Iter j n % 2",
+      "OuroborosCollatz.T10_sibling_parity_flip": "∀ (j n : Nat), OuroborosCollatz.T10Iter j (n + 5 * 2 ^ j) = OuroborosCollatz.T10Iter j n + 5 * OuroborosCollatz.T10CycleD j n ∧ (∀ (i : Nat), i < j → OuroborosCollatz.T10Iter i (n + 5 * 2 ^ j) % 2 = OuroborosCollatz.T10Iter i n % 2) ∧ OuroborosCollatz.T10Iter j (n + 5 * 2 ^ j) % 2 ≠ OuroborosCollatz.T10Iter j n % 2",
+      "OuroborosCollatz.decimal_coding_bijective_mod_5_pow2": "∀ (k : Nat), (∀ (n1 n2 : Nat), n1 % 5 = n2 % 5 → (∀ (j : Nat), j < k → OuroborosCollatz.T10Iter j n1 % 2 = OuroborosCollatz.T10Iter j n2 % 2) → n1 % (5 * 2 ^ k) = n2 % (5 * 2 ^ k)) ∧ ∀ (c : Nat), c < 5 → ∀ (w : Nat → Bool), ∃ (n : Nat), n < 5 * 2 ^ k ∧ n % 5 = c ∧ ∀ (j : Nat), j < k → (OuroborosCollatz.T10Iter j n % 2 == 1) = w j",
+      "OuroborosCollatz.decimal_two_odd_product_nonunique": "10 % 5 = 0 ∧ 55 % 5 = 0 ∧ (OuroborosCollatz.T10Iter 0 10 % 2 = 0 ∧ OuroborosCollatz.T10Iter 1 10 % 2 = 1 ∧ OuroborosCollatz.T10Iter 2 10 % 2 = 1) ∧ (OuroborosCollatz.T10Iter 0 55 % 2 = 1 ∧ OuroborosCollatz.T10Iter 1 55 % 2 = 0 ∧ OuroborosCollatz.T10Iter 2 55 % 2 = 1) ∧ OuroborosCollatz.T10CycleD 3 10 = 15 ∧ OuroborosCollatz.T10CycleD 3 55 = 45 ∧ OuroborosCollatz.T10CycleD 3 10 ≠ OuroborosCollatz.T10CycleD 3 55",
+      "OuroborosCollatz.decimal_charts_strongly_connected": "∀ (c1 c2 : Fin 5), ∃ (n : Fin 40), ↑n % 5 = ↑c1 ∧ ∃ (k : Fin 4), OuroborosCollatz.T10Iter ↑k ↑n % 5 = ↑c2",
+      "OuroborosCollatz.decimal_unit_gap_classification": "∀ (S n3 n7 n9 : Nat), S ≥ 1 → (OuroborosCollatz.balD n3 n7 n9 < 2 ^ S ∧ 2 ^ S - OuroborosCollatz.balD n3 n7 n9 = 1 ↔ S = 1 ∧ n3 = 0 ∧ n7 = 0 ∧ n9 = 0 ∨ S = 4 ∧ n3 = 1 ∧ n7 = 0 ∧ n9 = 0)",
+      "OuroborosCollatz.decimal_gap_ge_7": "∀ (S n3 n7 n9 : Nat), OuroborosCollatz.balD n3 n7 n9 > 1 → 2 ^ S - OuroborosCollatz.balD n3 n7 n9 > 1 → 2 ^ S - OuroborosCollatz.balD n3 n7 n9 ≥ 7",
+      "OuroborosCollatz.five_test_a_controls": "(OuroborosCollatz.T3m1Iter 3 5 = 5 ∧ ∀ (k : Nat), 0 < k → k < 3 → OuroborosCollatz.T3m1Iter k 5 ≠ 5) ∧ (OuroborosCollatz.T3cIter 5 5 23 = 23 ∧ ∀ (k : Nat), 0 < k → k < 5 → OuroborosCollatz.T3cIter 5 k 23 ≠ 23) ∧ (OuroborosCollatz.T10cIter 391 5 119 = 119 ∧ ∀ (k : Nat), 0 < k → k < 5 → OuroborosCollatz.T10cIter 391 k 119 ≠ 119) ∧ (OuroborosCollatz.T10cIter 11 17 95 = 95 ∧ ∀ (k : Nat), 0 < k → k < 17 → OuroborosCollatz.T10cIter 11 k 95 ≠ 95) ∧ OuroborosCollatz.T10cIter 161 11 5299 = 5299 ∧ ∀ (k : Nat), 0 < k → k < 11 → OuroborosCollatz.T10cIter 161 k 5299 ≠ 5299",
+      "OuroborosCollatz.cycle_linear_balance_exact": "(∀ (k x : Nat), 2 ^ k * OuroborosCollatz.collatzIter k x = OuroborosCollatz.collatzCycleD k x * x + OuroborosCollatz.collatzCycleB k x) ∧ (∀ (k x : Nat), 2 ^ k * OuroborosCollatz.T10Iter k x = OuroborosCollatz.T10CycleD k x * x + OuroborosCollatz.T10CycleB k x) ∧ (∀ (k x : Nat), x ≥ 1 → OuroborosCollatz.collatzIter k x = x → OuroborosCollatz.collatzCycleD k x ≤ 2 ^ k ∧ (2 ^ k - OuroborosCollatz.collatzCycleD k x) * x = OuroborosCollatz.collatzCycleB k x) ∧ ∀ (k x : Nat), x ≥ 1 → OuroborosCollatz.T10Iter k x = x → OuroborosCollatz.T10CycleD k x ≤ 2 ^ k ∧ (2 ^ k - OuroborosCollatz.T10CycleD k x) * x = OuroborosCollatz.T10CycleB k x",
+      "OuroborosCollatz.periodic_K5_eq": "∀ (x S : Nat), OuroborosCollatz.T10Iter S x = x → OuroborosCollatz.orbitDigitCount 5 S x = OuroborosCollatz.orbitDigitCount 3 S x + OuroborosCollatz.orbitDigitCount 7 S x ∧ OuroborosCollatz.T10CycleD S x = OuroborosCollatz.balD (OuroborosCollatz.orbitDigitCount 3 S x) (OuroborosCollatz.orbitDigitCount 7 S x) (OuroborosCollatz.orbitDigitCount 9 S x)",
+      "OuroborosCollatz.periodic_orbit_gap_dichotomy": "∀ (x S : Nat), 2 ≤ x → 1 ≤ S → OuroborosCollatz.T10Iter S x = x → S = 4 ∧ (x = 5 ∨ x = 13 ∨ x = 20 ∨ x = 10) ∧ 2 ^ S - OuroborosCollatz.T10CycleD S x = 1 ∨ OuroborosCollatz.T10CycleD S x < 2 ^ S ∧ 7 ≤ 2 ^ S - OuroborosCollatz.T10CycleD S x",
+      "OuroborosCollatz.wall1_shared_escaping_spine": "∀ (t0 j : Nat), t0 ≥ 2 → OuroborosCollatz.spineS t0 j % 105 = 0 ∧ (∀ (n : Nat), n % 2 = 1 → OuroborosCollatz.collatzShortcut n ≠ OuroborosCollatz.spineS t0 j ∧ OuroborosCollatz.T10 n ≠ OuroborosCollatz.spineS t0 j) ∧ 6 * OuroborosCollatz.spineS t0 j ≤ 5 * OuroborosCollatz.spineS t0 (j + 1)",
+      "OuroborosCollatz.wall2_self_collision_floor": "∀ (B : Nat) (c : Nat → Nat), (OuroborosCollatz.sumNat B c * OuroborosCollatz.sumNat B c ≤ B * OuroborosCollatz.sumNat B fun (i : Nat) => c i * c i) ∧ ∀ (N : Nat) (g : Nat → Nat), (∀ (x : Nat), x < N → g x < B) → OuroborosCollatz.sumNat B (OuroborosCollatz.bucketCount N g) = N ∧ N * N ≤ B * OuroborosCollatz.sumNat B fun (b : Nat) => OuroborosCollatz.bucketCount N g b * OuroborosCollatz.bucketCount N g b",
+      "OuroborosCollatz.wall3_fourier_parseval_barrier": "∀ (q : Nat) (ind : Nat → Nat), (∀ (r : Nat), r < q → ind r = 0 ∨ ind r = 1) → 0 < OuroborosCollatz.sumNat q ind → OuroborosCollatz.sumNat q ind < q → (OuroborosCollatz.sumNat q fun (r : Nat) => ind r * ind r) = OuroborosCollatz.sumNat q ind ∧ (q * OuroborosCollatz.sumNat q fun (r : Nat) => ind r * ind r) - OuroborosCollatz.sumNat q ind * OuroborosCollatz.sumNat q ind = OuroborosCollatz.sumNat q ind * (q - OuroborosCollatz.sumNat q ind) ∧ 0 < OuroborosCollatz.sumNat q ind * (q - OuroborosCollatz.sumNat q ind) ∧ (OuroborosCollatz.sumInt q fun (r : Nat) => (↑q * ↑(ind r) - ↑(OuroborosCollatz.sumNat q ind)) * (↑q * ↑(ind r) - ↑(OuroborosCollatz.sumNat q ind))) = ↑q * ↑(OuroborosCollatz.sumNat q ind) * (↑q - ↑(OuroborosCollatz.sumNat q ind)) ∧ 0 < OuroborosCollatz.sumInt q fun (r : Nat) => (↑q * ↑(ind r) - ↑(OuroborosCollatz.sumNat q ind)) * (↑q * ↑(ind r) - ↑(OuroborosCollatz.sumNat q ind))",
+      "OuroborosCollatz.wall4_padic_blindness": "∀ (c p k C : Nat), c.Coprime p → (p ^ k ∣ c * C ↔ p ^ k ∣ C)",
+      "OuroborosCollatz.wall4_period86_witness": "0 < OuroborosCollatz.witnessC ∧ OuroborosCollatz.witnessC % 10 = 1 ∧ OuroborosCollatz.witnessC.Coprime 30 ∧ (∀ (k n : Nat), OuroborosCollatz.T10cIter OuroborosCollatz.witnessC k (OuroborosCollatz.witnessC * n) = OuroborosCollatz.witnessC * OuroborosCollatz.T10Iter k n) ∧ (∀ (p e k n : Nat), OuroborosCollatz.witnessC.Coprime p → (p ^ e ∣ OuroborosCollatz.T10cIter OuroborosCollatz.witnessC k (OuroborosCollatz.witnessC * n) ↔ p ^ e ∣ OuroborosCollatz.T10Iter k n)) ∧ OuroborosCollatz.witnessX0 = 5928721731147894631481128205 ∧ OuroborosCollatz.T10cIter OuroborosCollatz.witnessC 86 OuroborosCollatz.witnessX0 = OuroborosCollatz.witnessX0 ∧ ∀ (k : Nat), 0 < k → k < 86 → OuroborosCollatz.T10cIter OuroborosCollatz.witnessC k OuroborosCollatz.witnessX0 ≠ OuroborosCollatz.witnessX0"
+    },
+    "statement_sha256": {
+      "OuroborosCollatz.base4_iter_eq_collatz": "c63ba794a1b7d3caeeac879dfd95ed676782cc8bda573d69c5a3263c0827cc58",
+      "OuroborosCollatz.base4_no_odd_gt1_reaches_one": "1fb8bc7eadefd3ee06bca1ea7fa49b274dce7518117df89c8654cbe6d41fe6fc",
+      "OuroborosCollatz.base4_attracts_1_3_iff_collatz": "9782222618a1eebb7336ce5448d1c9429ff0b2ff47bc258fbbc5f88ce4f6f38e",
+      "OuroborosCollatz.base2_universal": "794b727ebd335b7fba04ba74a83cdbb3097696187ee27643873d91a0b1f586d1",
+      "OuroborosCollatz.base5_universal": "6e9551d70a24ae0d2d7e062404d6649395121b22929b77351703c02ff17f8ead",
+      "OuroborosCollatz.mod4_single_halving": "c4f86ddd894aa64e34ad933ab1e5aa0c852099fa9e94125bd5a3899f0c40a7d1",
+      "OuroborosCollatz.odd_base_trapdoor": "6eb573f130ffc503da9b739b8dda4b2b0658f9f0b1d6b157f50adf472d69deaa",
+      "OuroborosCollatz.even_base_uniform_drift_positive": "3df055268145450b3a8ae749fac63ec93bf9d40dda8361eb6adb960ca03c5136",
+      "OuroborosCollatz.loops_close_exact": "7683294e320ed35551492e6b0893baa83ac64d6c03f86f726f9e5d3a5430e438",
+      "OuroborosCollatz.base10_infinite_odd_in_B1": "17f6cfbd7dcfd460a6692b6e80e70fb8a12898005e8cd17d302745ee053b6fc1",
+      "OuroborosCollatz.T10_mod15_eq_mod30": "dcbf48fb9850a4cbe8dfd51102f7f93b8d2e26145566916adb6297a21f286906",
+      "OuroborosCollatz.T10_active_invariant": "d8cd29aecccad3f80dc46142eb1268d7041967cc961675df1a74913455050f03",
+      "OuroborosCollatz.T10Iter_active_invariant": "b055a3066625c5ca75054c171ef2ed6f4bd6a9909c594235ff4de81ce01267cd",
+      "OuroborosCollatz.active_never_reaches_one": "f8ee66fb89e2a4866615ef25c18ce42dd61fb1d5c0f8c393d0e9f8b96fd8708b",
+      "OuroborosCollatz.bipartite_entry_le3": "d747727db6b0bcf5c9ffb930982644113db7194af58b2ad2ab1bfeb2dc0060a1",
+      "OuroborosCollatz.digit9_landing_and_exit_door_195": "81343b0c0e9bb4b8523682295bdf21d8129fe2d02a74d9989c2de9d594fd5b41",
+      "OuroborosCollatz.chartReturnF_mod3_sterile": "3a780f8bfb69f6fa39670a1424f9ff8354e366754ade1a21a9f0dc9b913ce0ee",
+      "OuroborosCollatz.chartReturnF_is_T10_first_return": "b0cc3ad0d6bbbbcac4a1e318fa3e750f908a86d8b869f0db6faea63f282d6454",
+      "OuroborosCollatz.inW1_iff_reaches_one": "4ea2982c60dd6baa7ee9b6068078bfc4eca91a497cc3379b6cfa2fca7fdd22b6",
+      "OuroborosCollatz.unique_minimal_exit_door_195": "51ff1ac5254879f444fb7453cc3a78286ea8b3b047e1dec1df61b4ff121d0bd1",
+      "OuroborosCollatz.ouroboros_conjecture_iff_T10_attracts_1_5": "277ac92e8ca8d7dbca7b492f687554853f9cfa8464057ee47dad597935cc864a",
+      "OuroborosCollatz.confinedMod15_iff_oddIteratesIn012": "c06d6d788f6fcf20e7ae3b3bf33b23b3c2d219f2752bfc79e29b32bc90444787",
+      "OuroborosCollatz.decimal_density_zero_P1_and_confined": "b50008f5da02326770f263110257010c34a5e14747e81e6c3ab12d606314e144",
+      "OuroborosCollatz.T10_mod5_exact_index": "d25ca234ae79c349834fde3b6eee69aa9153f90f1aa8502778b724b650ff4147",
+      "OuroborosCollatz.stationary_laws_exact": "8a2e1df6d38f424564cc78edb811af5dd726edd1035133a3a27a895e2bb11f36",
+      "OuroborosCollatz.unified_moment_contraction_certs": "54356f9844d1b3bc978fdb8c36c1cab2ddf2496a6798db239bd0bc7dce16c3c9",
+      "OuroborosCollatz.perron_symmetry_exact": "1bb77878c7d01f5703dc8876cebb764e7a691986c6695ed7dc7a270ef20dd243",
+      "OuroborosCollatz.Tc_scale_conjugacy": "d11f01c16d13d818788d09298ef450933299b8daf9004939882ee6adfcf939b2",
+      "OuroborosCollatz.Tc_extra_cycles": "b652278a9efc9f025d39c64a47ccf0aa4cbc9c1e233153836e50107b4c8b75ac",
+      "OuroborosCollatz.collatz_wielandt_inactive_spectral_radius_lt_56_100": "87960d2063b934ebc502eff2da7a2a4afe9a43a8464bf719725575e165977ead",
+      "OuroborosCollatz.T10_shift_five_mul_two_pow": "4de16233e19394fd461cf737e02487389cafa426079bf2505f18400b0bb35b86",
+      "OuroborosCollatz.T10_sibling_parity_flip": "9f6fd4c257f120d89897e945e84409f81454a6af5389e21465f1626bcb6b7029",
+      "OuroborosCollatz.decimal_coding_bijective_mod_5_pow2": "f350c45adf7ab79f968af9b40120000638c23f1aa8cde06f1fe29a573fad1805",
+      "OuroborosCollatz.decimal_two_odd_product_nonunique": "07353f1018d686fb4ba2254d41e7125bf293fb91f10a974db903fb63a19ef3ec",
+      "OuroborosCollatz.decimal_charts_strongly_connected": "e357f3a6604ff2b51a3bb5d669c43f367b6181d7985ee394fa72791a5debac86",
+      "OuroborosCollatz.decimal_unit_gap_classification": "f0f5341984da371c1d4e70fd9faeb5e801fc95f9c0319208863e82426950bb6f",
+      "OuroborosCollatz.decimal_gap_ge_7": "c9f60b9ec31a926fbbe1a531aa7dedf246e80928b243576fc42f2fb33ce95f03",
+      "OuroborosCollatz.five_test_a_controls": "54e5584eb6f0336288bb1c597586bbe2003fe0eb80a849e74984fbc3539672bd",
+      "OuroborosCollatz.cycle_linear_balance_exact": "ca76ec408f59b2c2f783ed991b47c7f33e4b258c64a938d8c687f9aa13fbcc74",
+      "OuroborosCollatz.periodic_K5_eq": "be3a71b8037eba93574925e51aaa11a242b7182e8a886d252b625f3599183344",
+      "OuroborosCollatz.periodic_orbit_gap_dichotomy": "5cb73c8aed827b781d656e198e07b663a8bf3e0a7d10949f5253e5d69c43f1fd",
+      "OuroborosCollatz.wall1_shared_escaping_spine": "d8376ef2e898f8d247653cec0c3c7c6121d7585e995fc7ebfff8e29101c92b86",
+      "OuroborosCollatz.wall2_self_collision_floor": "21e21490c2781f6e10a756186c75726f9c3fe14c9d4092c43153b07719275c4f",
+      "OuroborosCollatz.wall3_fourier_parseval_barrier": "d9da772dd0cbe4457011c117b950b5be7ec811df618faccb7900e7afd2c20f73",
+      "OuroborosCollatz.wall4_padic_blindness": "18c83f0ca83e7fd1ed893277820662cc61924da83404cb69d2cd1b31dba22751",
+      "OuroborosCollatz.wall4_period86_witness": "c00d6bf9869d078d5c57d8fc1f98d97a44ae4ffbd4de121c77a28040ca77c344"
+    },
+    "binders": {
+      "OuroborosCollatz.base4_iter_eq_collatz": 2,
+      "OuroborosCollatz.base4_no_odd_gt1_reaches_one": 3,
+      "OuroborosCollatz.base4_attracts_1_3_iff_collatz": 0,
+      "OuroborosCollatz.base2_universal": 2,
+      "OuroborosCollatz.base5_universal": 2,
+      "OuroborosCollatz.mod4_single_halving": 4,
+      "OuroborosCollatz.odd_base_trapdoor": 4,
+      "OuroborosCollatz.even_base_uniform_drift_positive": 1,
+      "OuroborosCollatz.loops_close_exact": 0,
+      "OuroborosCollatz.base10_infinite_odd_in_B1": 2,
+      "OuroborosCollatz.T10_mod15_eq_mod30": 1,
+      "OuroborosCollatz.T10_active_invariant": 2,
+      "OuroborosCollatz.T10Iter_active_invariant": 3,
+      "OuroborosCollatz.active_never_reaches_one": 3,
+      "OuroborosCollatz.bipartite_entry_le3": 1,
+      "OuroborosCollatz.digit9_landing_and_exit_door_195": 1,
+      "OuroborosCollatz.chartReturnF_mod3_sterile": 3,
+      "OuroborosCollatz.chartReturnF_is_T10_first_return": 2,
+      "OuroborosCollatz.inW1_iff_reaches_one": 2,
+      "OuroborosCollatz.unique_minimal_exit_door_195": 0,
+      "OuroborosCollatz.ouroboros_conjecture_iff_T10_attracts_1_5": 0,
+      "OuroborosCollatz.confinedMod15_iff_oddIteratesIn012": 2,
+      "OuroborosCollatz.decimal_density_zero_P1_and_confined": 0,
+      "OuroborosCollatz.T10_mod5_exact_index": 1,
+      "OuroborosCollatz.stationary_laws_exact": 0,
+      "OuroborosCollatz.unified_moment_contraction_certs": 0,
+      "OuroborosCollatz.perron_symmetry_exact": 8,
+      "OuroborosCollatz.Tc_scale_conjugacy": 3,
+      "OuroborosCollatz.Tc_extra_cycles": 0,
+      "OuroborosCollatz.collatz_wielandt_inactive_spectral_radius_lt_56_100": 2,
+      "OuroborosCollatz.T10_shift_five_mul_two_pow": 3,
+      "OuroborosCollatz.T10_sibling_parity_flip": 2,
+      "OuroborosCollatz.decimal_coding_bijective_mod_5_pow2": 1,
+      "OuroborosCollatz.decimal_two_odd_product_nonunique": 0,
+      "OuroborosCollatz.decimal_charts_strongly_connected": 2,
+      "OuroborosCollatz.decimal_unit_gap_classification": 5,
+      "OuroborosCollatz.decimal_gap_ge_7": 6,
+      "OuroborosCollatz.five_test_a_controls": 0,
+      "OuroborosCollatz.cycle_linear_balance_exact": 0,
+      "OuroborosCollatz.periodic_K5_eq": 3,
+      "OuroborosCollatz.periodic_orbit_gap_dichotomy": 5,
+      "OuroborosCollatz.wall1_shared_escaping_spine": 3,
+      "OuroborosCollatz.wall2_self_collision_floor": 2,
+      "OuroborosCollatz.wall3_fourier_parseval_barrier": 5,
+      "OuroborosCollatz.wall4_padic_blindness": 5,
+      "OuroborosCollatz.wall4_period86_witness": 0
+    },
+    "witness_coverage": {
+      "OuroborosCollatz.base4_iter_eq_collatz": "inapplicable",
+      "OuroborosCollatz.base4_no_odd_gt1_reaches_one": "required",
+      "OuroborosCollatz.base4_attracts_1_3_iff_collatz": "inapplicable",
+      "OuroborosCollatz.base2_universal": "required",
+      "OuroborosCollatz.base5_universal": "required",
+      "OuroborosCollatz.mod4_single_halving": "required",
+      "OuroborosCollatz.odd_base_trapdoor": "required",
+      "OuroborosCollatz.even_base_uniform_drift_positive": "inapplicable",
+      "OuroborosCollatz.loops_close_exact": "inapplicable",
+      "OuroborosCollatz.base10_infinite_odd_in_B1": "required",
+      "OuroborosCollatz.T10_mod15_eq_mod30": "inapplicable",
+      "OuroborosCollatz.T10_active_invariant": "required",
+      "OuroborosCollatz.T10Iter_active_invariant": "required",
+      "OuroborosCollatz.active_never_reaches_one": "required",
+      "OuroborosCollatz.bipartite_entry_le3": "inapplicable",
+      "OuroborosCollatz.digit9_landing_and_exit_door_195": "inapplicable",
+      "OuroborosCollatz.chartReturnF_mod3_sterile": "required",
+      "OuroborosCollatz.chartReturnF_is_T10_first_return": "required",
+      "OuroborosCollatz.inW1_iff_reaches_one": "required",
+      "OuroborosCollatz.unique_minimal_exit_door_195": "inapplicable",
+      "OuroborosCollatz.ouroboros_conjecture_iff_T10_attracts_1_5": "inapplicable",
+      "OuroborosCollatz.confinedMod15_iff_oddIteratesIn012": "required",
+      "OuroborosCollatz.decimal_density_zero_P1_and_confined": "inapplicable",
+      "OuroborosCollatz.T10_mod5_exact_index": "inapplicable",
+      "OuroborosCollatz.stationary_laws_exact": "inapplicable",
+      "OuroborosCollatz.unified_moment_contraction_certs": "inapplicable",
+      "OuroborosCollatz.perron_symmetry_exact": "required",
+      "OuroborosCollatz.Tc_scale_conjugacy": "required",
+      "OuroborosCollatz.Tc_extra_cycles": "inapplicable",
+      "OuroborosCollatz.collatz_wielandt_inactive_spectral_radius_lt_56_100": "required",
+      "OuroborosCollatz.T10_shift_five_mul_two_pow": "inapplicable",
+      "OuroborosCollatz.T10_sibling_parity_flip": "inapplicable",
+      "OuroborosCollatz.decimal_coding_bijective_mod_5_pow2": "inapplicable",
+      "OuroborosCollatz.decimal_two_odd_product_nonunique": "inapplicable",
+      "OuroborosCollatz.decimal_charts_strongly_connected": "inapplicable",
+      "OuroborosCollatz.decimal_unit_gap_classification": "required",
+      "OuroborosCollatz.decimal_gap_ge_7": "required",
+      "OuroborosCollatz.five_test_a_controls": "inapplicable",
+      "OuroborosCollatz.cycle_linear_balance_exact": "inapplicable",
+      "OuroborosCollatz.periodic_K5_eq": "required",
+      "OuroborosCollatz.periodic_orbit_gap_dichotomy": "required",
+      "OuroborosCollatz.wall1_shared_escaping_spine": "required",
+      "OuroborosCollatz.wall2_self_collision_floor": "inapplicable",
+      "OuroborosCollatz.wall3_fourier_parseval_barrier": "required",
+      "OuroborosCollatz.wall4_padic_blindness": "required",
+      "OuroborosCollatz.wall4_period86_witness": "inapplicable"
+    },
+    "nonvacuity": {
+      "OuroborosCollatz.base4_iter_eq_collatz": "∃ (k : Nat), ∃ (y : Nat), True",
+      "OuroborosCollatz.base4_no_odd_gt1_reaches_one": "∃ (k : Nat), ∃ (y : Nat), ∃ (hy : y ≥ 1), True",
+      "OuroborosCollatz.base4_attracts_1_3_iff_collatz": "True",
+      "OuroborosCollatz.base2_universal": "∃ (n : Nat), ∃ (a : n ≥ 1), True",
+      "OuroborosCollatz.base5_universal": "∃ (n : Nat), ∃ (a : n ≥ 1), True",
+      "OuroborosCollatz.mod4_single_halving": "∃ (b : Nat), ∃ (n : Nat), ∃ (hb : b % 4 = 0), ∃ (hn : n % 2 = 1), True",
+      "OuroborosCollatz.odd_base_trapdoor": "∃ (b : Nat), ∃ (m : Nat), ∃ (hb : b % 2 = 1), ∃ (hm : m % 2 = 1), True",
+      "OuroborosCollatz.even_base_uniform_drift_positive": "∃ (k : Nat), True",
+      "OuroborosCollatz.loops_close_exact": "True",
+      "OuroborosCollatz.base10_infinite_odd_in_B1": "∃ (k : Nat), ∃ (hk : k ≥ 1), True",
+      "OuroborosCollatz.T10_mod15_eq_mod30": "∃ (x : Nat), True",
+      "OuroborosCollatz.T10_active_invariant": "∃ (x : Nat), ∃ (h : OuroborosCollatz.isActiveMod15 x = true), True",
+      "OuroborosCollatz.T10Iter_active_invariant": "∃ (k : Nat), ∃ (x : Nat), ∃ (h : OuroborosCollatz.isActiveMod15 x = true), True",
+      "OuroborosCollatz.active_never_reaches_one": "∃ (k : Nat), ∃ (x : Nat), ∃ (h : OuroborosCollatz.T10Iter k x = 1), True",
+      "OuroborosCollatz.bipartite_entry_le3": "∃ (x : Nat), True",
+      "OuroborosCollatz.digit9_landing_and_exit_door_195": "∃ (k : Nat), True",
+      "OuroborosCollatz.chartReturnF_mod3_sterile": "∃ (k : Nat), ∃ (w : Nat), ∃ (hmod : w % 3 ≠ 1), True",
+      "OuroborosCollatz.chartReturnF_is_T10_first_return": "∃ (w : Nat), ∃ (hw : 1 ≤ w), True",
+      "OuroborosCollatz.inW1_iff_reaches_one": "∃ (w : Nat), ∃ (hw : 1 ≤ w), True",
+      "OuroborosCollatz.unique_minimal_exit_door_195": "True",
+      "OuroborosCollatz.ouroboros_conjecture_iff_T10_attracts_1_5": "True",
+      "OuroborosCollatz.confinedMod15_iff_oddIteratesIn012": "∃ (x : Nat), ∃ (hx : 0 < x), True",
+      "OuroborosCollatz.decimal_density_zero_P1_and_confined": "True",
+      "OuroborosCollatz.T10_mod5_exact_index": "∃ (n : Nat), True",
+      "OuroborosCollatz.stationary_laws_exact": "True",
+      "OuroborosCollatz.unified_moment_contraction_certs": "True",
+      "OuroborosCollatz.perron_symmetry_exact": "∃ (v0 : Int), ∃ (v1 : Int), ∃ (v3 : Int), ∃ (rho : Int), ∃ (wEven : Int), ∃ (wOdd0 : Int), ∃ (hrow0 : wEven * v0 + wOdd0 * v3 = rho * v0), ∃ (hrow1 : wEven * v3 + wEven * v1 = rho * v1), True",
+      "OuroborosCollatz.Tc_scale_conjugacy": "∃ (c : Nat), ∃ (n : Nat), ∃ (hc : c % 10 = 1), True",
+      "OuroborosCollatz.Tc_extra_cycles": "True",
+      "OuroborosCollatz.collatz_wielandt_inactive_spectral_radius_lt_56_100": "∃ (r : Fin 15), ∃ (a : OuroborosCollatz.isActiveMod15 ↑r = false), True",
+      "OuroborosCollatz.T10_shift_five_mul_two_pow": "∃ (k : Nat), ∃ (n : Nat), ∃ (q : Nat), True",
+      "OuroborosCollatz.T10_sibling_parity_flip": "∃ (j : Nat), ∃ (n : Nat), True",
+      "OuroborosCollatz.decimal_coding_bijective_mod_5_pow2": "∃ (k : Nat), True",
+      "OuroborosCollatz.decimal_two_odd_product_nonunique": "True",
+      "OuroborosCollatz.decimal_charts_strongly_connected": "∃ (c1 : Fin 5), ∃ (c2 : Fin 5), True",
+      "OuroborosCollatz.decimal_unit_gap_classification": "∃ (S : Nat), ∃ (n3 : Nat), ∃ (n7 : Nat), ∃ (n9 : Nat), ∃ (hS : S ≥ 1), True",
+      "OuroborosCollatz.decimal_gap_ge_7": "∃ (S : Nat), ∃ (n3 : Nat), ∃ (n7 : Nat), ∃ (n9 : Nat), ∃ (hD : OuroborosCollatz.balD n3 n7 n9 > 1), ∃ (hQ : 2 ^ S - OuroborosCollatz.balD n3 n7 n9 > 1), True",
+      "OuroborosCollatz.five_test_a_controls": "True",
+      "OuroborosCollatz.cycle_linear_balance_exact": "True",
+      "OuroborosCollatz.periodic_K5_eq": "∃ (x : Nat), ∃ (S : Nat), ∃ (hper : OuroborosCollatz.T10Iter S x = x), True",
+      "OuroborosCollatz.periodic_orbit_gap_dichotomy": "∃ (x : Nat), ∃ (S : Nat), ∃ (hx : 2 ≤ x), ∃ (hS : 1 ≤ S), ∃ (hper : OuroborosCollatz.T10Iter S x = x), True",
+      "OuroborosCollatz.wall1_shared_escaping_spine": "∃ (t0 : Nat), ∃ (j : Nat), ∃ (ht : t0 ≥ 2), True",
+      "OuroborosCollatz.wall2_self_collision_floor": "∃ (B : Nat), ∃ (c : Nat → Nat), True",
+      "OuroborosCollatz.wall3_fourier_parseval_barrier": "∃ (q : Nat), ∃ (ind : Nat → Nat), ∃ (hind : ∀ (r : Nat), r < q → ind r = 0 ∨ ind r = 1), ∃ (hw_pos : 0 < OuroborosCollatz.sumNat q ind), ∃ (hw_lt : OuroborosCollatz.sumNat q ind < q), True",
+      "OuroborosCollatz.wall4_padic_blindness": "∃ (c : Nat), ∃ (p : Nat), ∃ (k : Nat), ∃ (C : Nat), ∃ (hcop : c.Coprime p), True",
+      "OuroborosCollatz.wall4_period86_witness": "True"
+    },
+    "witnesses": {
+      "OuroborosCollatz.T10Iter_active_invariant": [
+        "OuroborosCollatz.Sanity.T10Iter_active_invariant_nonvacuous"
+      ],
+      "OuroborosCollatz.T10_active_invariant": [
+        "OuroborosCollatz.Sanity.T10_active_invariant_nonvacuous"
+      ],
+      "OuroborosCollatz.T10_mod15_eq_mod30": [],
+      "OuroborosCollatz.T10_mod5_exact_index": [],
+      "OuroborosCollatz.T10_shift_five_mul_two_pow": [],
+      "OuroborosCollatz.T10_sibling_parity_flip": [],
+      "OuroborosCollatz.Tc_extra_cycles": [],
+      "OuroborosCollatz.Tc_scale_conjugacy": [
+        "OuroborosCollatz.Sanity.Tc_scale_conjugacy_nonvacuous"
+      ],
+      "OuroborosCollatz.active_never_reaches_one": [
+        "OuroborosCollatz.Sanity.active_never_reaches_one_nonvacuous"
+      ],
+      "OuroborosCollatz.base10_infinite_odd_in_B1": [
+        "OuroborosCollatz.Sanity.base10_infinite_odd_in_B1_nonvacuous",
+        "OuroborosCollatz.Sanity.base2_universal_nonvacuous",
+        "OuroborosCollatz.Sanity.base5_universal_nonvacuous",
+        "OuroborosCollatz.Sanity.confinedMod15_iff_oddIteratesIn012_nonvacuous",
+        "OuroborosCollatz.Sanity.inW1_iff_reaches_one_nonvacuous"
+      ],
+      "OuroborosCollatz.base2_universal": [
+        "OuroborosCollatz.Sanity.base10_infinite_odd_in_B1_nonvacuous",
+        "OuroborosCollatz.Sanity.base2_universal_nonvacuous",
+        "OuroborosCollatz.Sanity.base5_universal_nonvacuous",
+        "OuroborosCollatz.Sanity.confinedMod15_iff_oddIteratesIn012_nonvacuous",
+        "OuroborosCollatz.Sanity.inW1_iff_reaches_one_nonvacuous"
+      ],
+      "OuroborosCollatz.base4_attracts_1_3_iff_collatz": [],
+      "OuroborosCollatz.base4_iter_eq_collatz": [],
+      "OuroborosCollatz.base4_no_odd_gt1_reaches_one": [
+        "OuroborosCollatz.Sanity.base4_no_odd_gt1_reaches_one_nonvacuous"
+      ],
+      "OuroborosCollatz.base5_universal": [
+        "OuroborosCollatz.Sanity.base10_infinite_odd_in_B1_nonvacuous",
+        "OuroborosCollatz.Sanity.base2_universal_nonvacuous",
+        "OuroborosCollatz.Sanity.base5_universal_nonvacuous",
+        "OuroborosCollatz.Sanity.confinedMod15_iff_oddIteratesIn012_nonvacuous",
+        "OuroborosCollatz.Sanity.inW1_iff_reaches_one_nonvacuous"
+      ],
+      "OuroborosCollatz.bipartite_entry_le3": [],
+      "OuroborosCollatz.chartReturnF_is_T10_first_return": [
+        "OuroborosCollatz.Sanity.base10_infinite_odd_in_B1_nonvacuous",
+        "OuroborosCollatz.Sanity.base2_universal_nonvacuous",
+        "OuroborosCollatz.Sanity.base5_universal_nonvacuous",
+        "OuroborosCollatz.Sanity.confinedMod15_iff_oddIteratesIn012_nonvacuous",
+        "OuroborosCollatz.Sanity.inW1_iff_reaches_one_nonvacuous"
+      ],
+      "OuroborosCollatz.chartReturnF_mod3_sterile": [
+        "OuroborosCollatz.Sanity.chartReturnF_mod3_sterile_nonvacuous"
+      ],
+      "OuroborosCollatz.collatz_wielandt_inactive_spectral_radius_lt_56_100": [
+        "OuroborosCollatz.Sanity.collatz_wielandt_inactive_spectral_radius_lt_56_100_nonvacuous"
+      ],
+      "OuroborosCollatz.confinedMod15_iff_oddIteratesIn012": [
+        "OuroborosCollatz.Sanity.base10_infinite_odd_in_B1_nonvacuous",
+        "OuroborosCollatz.Sanity.base2_universal_nonvacuous",
+        "OuroborosCollatz.Sanity.base5_universal_nonvacuous",
+        "OuroborosCollatz.Sanity.confinedMod15_iff_oddIteratesIn012_nonvacuous",
+        "OuroborosCollatz.Sanity.inW1_iff_reaches_one_nonvacuous"
+      ],
+      "OuroborosCollatz.cycle_linear_balance_exact": [],
+      "OuroborosCollatz.decimal_charts_strongly_connected": [],
+      "OuroborosCollatz.decimal_coding_bijective_mod_5_pow2": [],
+      "OuroborosCollatz.decimal_density_zero_P1_and_confined": [],
+      "OuroborosCollatz.decimal_gap_ge_7": [
+        "OuroborosCollatz.Sanity.decimal_gap_ge_7_nonvacuous"
+      ],
+      "OuroborosCollatz.decimal_two_odd_product_nonunique": [],
+      "OuroborosCollatz.decimal_unit_gap_classification": [
+        "OuroborosCollatz.Sanity.decimal_unit_gap_classification_nonvacuous"
+      ],
+      "OuroborosCollatz.digit9_landing_and_exit_door_195": [],
+      "OuroborosCollatz.even_base_uniform_drift_positive": [],
+      "OuroborosCollatz.five_test_a_controls": [],
+      "OuroborosCollatz.inW1_iff_reaches_one": [
+        "OuroborosCollatz.Sanity.base10_infinite_odd_in_B1_nonvacuous",
+        "OuroborosCollatz.Sanity.base2_universal_nonvacuous",
+        "OuroborosCollatz.Sanity.base5_universal_nonvacuous",
+        "OuroborosCollatz.Sanity.confinedMod15_iff_oddIteratesIn012_nonvacuous",
+        "OuroborosCollatz.Sanity.inW1_iff_reaches_one_nonvacuous"
+      ],
+      "OuroborosCollatz.loops_close_exact": [],
+      "OuroborosCollatz.mod4_single_halving": [
+        "OuroborosCollatz.Sanity.mod4_single_halving_nonvacuous"
+      ],
+      "OuroborosCollatz.odd_base_trapdoor": [
+        "OuroborosCollatz.Sanity.odd_base_trapdoor_nonvacuous"
+      ],
+      "OuroborosCollatz.ouroboros_conjecture_iff_T10_attracts_1_5": [],
+      "OuroborosCollatz.periodic_K5_eq": [
+        "OuroborosCollatz.Sanity.periodic_K5_eq_nonvacuous"
+      ],
+      "OuroborosCollatz.periodic_orbit_gap_dichotomy": [
+        "OuroborosCollatz.Sanity.periodic_orbit_gap_dichotomy_nonvacuous"
+      ],
+      "OuroborosCollatz.perron_symmetry_exact": [
+        "OuroborosCollatz.Sanity.perron_symmetry_exact_nonvacuous"
+      ],
+      "OuroborosCollatz.stationary_laws_exact": [],
+      "OuroborosCollatz.unified_moment_contraction_certs": [],
+      "OuroborosCollatz.unique_minimal_exit_door_195": [],
+      "OuroborosCollatz.wall1_shared_escaping_spine": [
+        "OuroborosCollatz.Sanity.wall1_shared_escaping_spine_nonvacuous"
+      ],
+      "OuroborosCollatz.wall2_self_collision_floor": [],
+      "OuroborosCollatz.wall3_fourier_parseval_barrier": [
+        "OuroborosCollatz.Sanity.wall3_fourier_parseval_barrier_nonvacuous"
+      ],
+      "OuroborosCollatz.wall4_padic_blindness": [
+        "OuroborosCollatz.Sanity.wall4_padic_blindness_nonvacuous"
+      ],
+      "OuroborosCollatz.wall4_period86_witness": []
+    },
+    "surface": [
+      "OuroborosCollatz.collatzIter",
+      "OuroborosCollatz.collatzShortcut",
+      "OuroborosCollatz.fBaseIter",
+      "OuroborosCollatz.fBase",
+      "OuroborosCollatz.CollatzConjecture",
+      "OuroborosCollatz.Base4AttractionConjecture",
+      "OuroborosCollatz.prodRange",
+      "OuroborosCollatz.oddProd",
+      "OuroborosCollatz.T10Iter",
+      "OuroborosCollatz.T10",
+      "OuroborosCollatz.isActiveMod15",
+      "OuroborosCollatz.inBipartiteSkeleton",
+      "OuroborosCollatz.chartReturnFIter",
+      "OuroborosCollatz.chartReturnF",
+      "OuroborosCollatz.InW1",
+      "OuroborosCollatz.InW1.evenLift",
+      "OuroborosCollatz.InW1.oddLift",
+      "OuroborosCollatz.InW1.one",
+      "OuroborosCollatz.OuroborosConjecture",
+      "OuroborosCollatz.OddIteratesIn012",
+      "OuroborosCollatz.ConfinedMod15",
+      "OuroborosCollatz.ReachesOneT10",
+      "OuroborosCollatz.HasDensityZero",
+      "OuroborosCollatz.HasCountAtLeast",
+      "OuroborosCollatz.oddDig5",
+      "OuroborosCollatz.pi15Num",
+      "OuroborosCollatz.pi5Num",
+      "OuroborosCollatz.sumNat",
+      "OuroborosCollatz.stage1Iter",
+      "OuroborosCollatz.stage1Step",
+      "OuroborosCollatz.stage1H",
+      "OuroborosCollatz.stage1Vec",
+      "OuroborosCollatz.T10cIter",
+      "OuroborosCollatz.T10c",
+      "OuroborosCollatz.cwVec",
+      "OuroborosCollatz.syracRow15",
+      "OuroborosCollatz.syracMod15",
+      "OuroborosCollatz.T10CycleD",
+      "OuroborosCollatz.balD",
+      "OuroborosCollatz.T3cIter",
+      "OuroborosCollatz.T3c",
+      "OuroborosCollatz.T3m1Iter",
+      "OuroborosCollatz.T3m1",
+      "OuroborosCollatz.T10CycleB",
+      "OuroborosCollatz.collatzCycleB",
+      "OuroborosCollatz.collatzCycleD",
+      "OuroborosCollatz.orbitDigitCount",
+      "OuroborosCollatz.spineS",
+      "OuroborosCollatz.spineT",
+      "OuroborosCollatz.bucketCount",
+      "OuroborosCollatz.sumInt",
+      "OuroborosCollatz.witnessX0",
+      "OuroborosCollatz.witnessC",
+      "OuroborosCollatz.witnessU0"
+    ],
+    "domain_model_surface": [
+      "OuroborosCollatz.collatzIter",
+      "OuroborosCollatz.collatzShortcut",
+      "OuroborosCollatz.fBaseIter",
+      "OuroborosCollatz.fBase",
+      "OuroborosCollatz.CollatzConjecture",
+      "OuroborosCollatz.Base4AttractionConjecture",
+      "OuroborosCollatz.prodRange",
+      "OuroborosCollatz.oddProd",
+      "OuroborosCollatz.T10Iter",
+      "OuroborosCollatz.T10",
+      "OuroborosCollatz.isActiveMod15",
+      "OuroborosCollatz.inBipartiteSkeleton",
+      "OuroborosCollatz.chartReturnFIter",
+      "OuroborosCollatz.chartReturnF",
+      "OuroborosCollatz.InW1",
+      "OuroborosCollatz.OuroborosConjecture",
+      "OuroborosCollatz.OddIteratesIn012",
+      "OuroborosCollatz.ConfinedMod15",
+      "OuroborosCollatz.ReachesOneT10",
+      "OuroborosCollatz.HasDensityZero",
+      "OuroborosCollatz.HasCountAtLeast",
+      "OuroborosCollatz.oddDig5",
+      "OuroborosCollatz.pi15Num",
+      "OuroborosCollatz.pi5Num",
+      "OuroborosCollatz.sumNat",
+      "OuroborosCollatz.stage1Iter",
+      "OuroborosCollatz.stage1Step",
+      "OuroborosCollatz.stage1H",
+      "OuroborosCollatz.stage1Vec",
+      "OuroborosCollatz.T10cIter",
+      "OuroborosCollatz.T10c",
+      "OuroborosCollatz.cwVec",
+      "OuroborosCollatz.syracRow15",
+      "OuroborosCollatz.syracMod15",
+      "OuroborosCollatz.T10CycleD",
+      "OuroborosCollatz.balD",
+      "OuroborosCollatz.T3cIter",
+      "OuroborosCollatz.T3c",
+      "OuroborosCollatz.T3m1Iter",
+      "OuroborosCollatz.T3m1",
+      "OuroborosCollatz.T10CycleB",
+      "OuroborosCollatz.collatzCycleB",
+      "OuroborosCollatz.collatzCycleD",
+      "OuroborosCollatz.orbitDigitCount",
+      "OuroborosCollatz.spineS",
+      "OuroborosCollatz.spineT",
+      "OuroborosCollatz.bucketCount",
+      "OuroborosCollatz.sumInt",
+      "OuroborosCollatz.witnessX0",
+      "OuroborosCollatz.witnessC",
+      "OuroborosCollatz.witnessU0"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "OuroborosCollatz.InW1.below.evenLift",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "OuroborosCollatz.InW1.below.oddLift",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "OuroborosCollatz.InW1.below.rec",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "OuroborosCollatz.InW1.evenLift",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "OuroborosCollatz.InW1.oddLift",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "OuroborosCollatz.InW1.rec",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "OuroborosCollatz.OddIteratesIn012",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "OuroborosCollatz.T10",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "OuroborosCollatz.T10",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "OuroborosCollatz.T10_mod15_eq_mod30",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "OuroborosCollatz.T10_mod5_exact_index",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "OuroborosCollatz.T10_shift_five_mul_two_pow",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "OuroborosCollatz.T10_sibling_parity_flip",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "OuroborosCollatz.T10c",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "OuroborosCollatz.T10c",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "OuroborosCollatz.T3c",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "OuroborosCollatz.T3c",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "OuroborosCollatz.T3m1",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "OuroborosCollatz.T3m1",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "OuroborosCollatz.T3m1",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "OuroborosCollatz.Tc_scale_conjugacy",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "OuroborosCollatz.base10_infinite_odd_in_B1",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "OuroborosCollatz.base10_infinite_odd_in_B1",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "OuroborosCollatz.chartReturnF",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "OuroborosCollatz.chartReturnF",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "OuroborosCollatz.chartReturnF_is_T10_first_return",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "OuroborosCollatz.chartReturnF_is_T10_first_return",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "OuroborosCollatz.chartReturnF_mod3_sterile",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "OuroborosCollatz.collatzShortcut",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "OuroborosCollatz.collatzShortcut",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "OuroborosCollatz.cwVec",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "OuroborosCollatz.cycle_linear_balance_exact",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "OuroborosCollatz.decimal_charts_strongly_connected",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "OuroborosCollatz.decimal_coding_bijective_mod_5_pow2",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "OuroborosCollatz.decimal_gap_ge_7",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "OuroborosCollatz.decimal_two_odd_product_nonunique",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "OuroborosCollatz.decimal_unit_gap_classification",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "OuroborosCollatz.digit9_landing_and_exit_door_195",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "OuroborosCollatz.digit9_landing_and_exit_door_195",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "OuroborosCollatz.even_base_uniform_drift_positive",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "OuroborosCollatz.fBase",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "OuroborosCollatz.fBase",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "OuroborosCollatz.inBipartiteSkeleton",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "OuroborosCollatz.isActiveMod15",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "OuroborosCollatz.mod4_single_halving",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "OuroborosCollatz.oddDig5",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "OuroborosCollatz.odd_base_trapdoor",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "OuroborosCollatz.periodic_orbit_gap_dichotomy",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "OuroborosCollatz.perron_symmetry_exact",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "OuroborosCollatz.pi15Num",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "OuroborosCollatz.pi5Num",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "OuroborosCollatz.stage1H",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "OuroborosCollatz.stage1Step",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "OuroborosCollatz.stage1Vec",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "OuroborosCollatz.stationary_laws_exact",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "OuroborosCollatz.syracMod15",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "OuroborosCollatz.unified_moment_contraction_certs",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "OuroborosCollatz.unique_minimal_exit_door_195",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "OuroborosCollatz.unique_minimal_exit_door_195",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "OuroborosCollatz.wall1_shared_escaping_spine",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "OuroborosCollatz.wall3_fourier_parseval_barrier",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "OuroborosCollatz.wall4_period86_witness",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "OuroborosCollatz.witnessC",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OuroborosCollatz.chartReturnF"
+        ],
+        "name": "OuroborosCollatz.Sanity.neg_chartReturnF",
+        "statement": "OuroborosCollatz.chartReturnF 13 ≠ none"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.collatzCycleB"
+        ],
+        "name": "OuroborosCollatz.Sanity.pos_collatzCycleB",
+        "statement": "OuroborosCollatz.collatzCycleB 2 1 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.T10CycleD",
+          "OuroborosCollatz.T10CycleB"
+        ],
+        "name": "OuroborosCollatz.Sanity.inst_cycle_linear_balance",
+        "statement": "OuroborosCollatz.T10CycleD 4 5 ≤ 2 ^ 4 ∧ (2 ^ 4 - OuroborosCollatz.T10CycleD 4 5) * 5 = OuroborosCollatz.T10CycleB 4 5"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.ReachesOneT10"
+        ],
+        "name": "OuroborosCollatz.Sanity.pos_ReachesOneT10",
+        "statement": "OuroborosCollatz.ReachesOneT10 195"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "OuroborosCollatz.Sanity.decimal_unit_gap_classification_nonvacuous",
+        "statement": "∃ (S : Nat), ∃ (n3 : Nat), ∃ (n7 : Nat), ∃ (n9 : Nat), ∃ (x : S ≥ 1), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.T10CycleD"
+        ],
+        "name": "OuroborosCollatz.Sanity.pos_T10CycleD",
+        "statement": "OuroborosCollatz.T10CycleD 4 5 = 15"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OuroborosCollatz.sumInt"
+        ],
+        "name": "OuroborosCollatz.Sanity.neg_sumInt",
+        "statement": "(OuroborosCollatz.sumInt 3 fun (i : Nat) => ↑i - 1) ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.T10cIter",
+          "OuroborosCollatz.witnessC",
+          "OuroborosCollatz.witnessX0"
+        ],
+        "name": "OuroborosCollatz.Sanity.inst_wall4_period86",
+        "statement": "OuroborosCollatz.T10cIter OuroborosCollatz.witnessC 86 OuroborosCollatz.witnessX0 = OuroborosCollatz.witnessX0 ∧ OuroborosCollatz.T10cIter OuroborosCollatz.witnessC 1 OuroborosCollatz.witnessX0 ≠ OuroborosCollatz.witnessX0"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.fBase"
+        ],
+        "name": "OuroborosCollatz.Sanity.pos_fBase",
+        "statement": "OuroborosCollatz.fBase 10 7 = 50"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OuroborosCollatz.T10cIter"
+        ],
+        "name": "OuroborosCollatz.Sanity.neg_T10cIter",
+        "statement": "OuroborosCollatz.T10cIter 21 1 1 ≠ 1"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.syracRow15",
+          "OuroborosCollatz.cwVec"
+        ],
+        "name": "OuroborosCollatz.Sanity.pos_syracRow15",
+        "statement": "OuroborosCollatz.syracRow15 0 < 56 * 15 * OuroborosCollatz.cwVec 0 / 100"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "OuroborosCollatz.Sanity.chartReturnF_mod3_sterile_nonvacuous",
+        "statement": "∃ (k : Nat), ∃ (w : Nat), ∃ (x : w % 3 ≠ 1), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.prodRange"
+        ],
+        "name": "OuroborosCollatz.Sanity.pos_prodRange",
+        "statement": "(OuroborosCollatz.prodRange 3 fun (j : Nat) => 2 * j + 1) = 15"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.HasCountAtLeast",
+          "OuroborosCollatz.ReachesOneT10"
+        ],
+        "name": "OuroborosCollatz.Sanity.pos_HasCountAtLeast",
+        "statement": "OuroborosCollatz.HasCountAtLeast OuroborosCollatz.ReachesOneT10 1 1"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.isActiveMod15"
+        ],
+        "name": "OuroborosCollatz.Sanity.collatz_wielandt_inactive_spectral_radius_lt_56_100_nonvacuous",
+        "statement": "∃ (r : Fin 15), ∃ (x : OuroborosCollatz.isActiveMod15 ↑r = false), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OuroborosCollatz.T10CycleD"
+        ],
+        "name": "OuroborosCollatz.Sanity.neg_T10CycleD",
+        "statement": "OuroborosCollatz.T10CycleD 4 5 ≠ 16"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.T10Iter"
+        ],
+        "name": "OuroborosCollatz.Sanity.pos_T10Iter",
+        "statement": "OuroborosCollatz.T10Iter 10 195 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.orbitDigitCount"
+        ],
+        "name": "OuroborosCollatz.Sanity.inst_periodic_K5",
+        "statement": "OuroborosCollatz.orbitDigitCount 5 4 5 = OuroborosCollatz.orbitDigitCount 3 4 5 + OuroborosCollatz.orbitDigitCount 7 4 5"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.HasDensityZero",
+          "OuroborosCollatz.ConfinedMod15",
+          "OuroborosCollatz.ReachesOneT10"
+        ],
+        "name": "OuroborosCollatz.Sanity.inst_density_zero_p1",
+        "statement": "OuroborosCollatz.HasDensityZero OuroborosCollatz.ConfinedMod15 ∧ OuroborosCollatz.HasDensityZero OuroborosCollatz.ReachesOneT10"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OuroborosCollatz.T10c"
+        ],
+        "name": "OuroborosCollatz.Sanity.neg_T10c",
+        "statement": "OuroborosCollatz.T10c 11 77 ≠ 77"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.chartReturnF"
+        ],
+        "name": "OuroborosCollatz.Sanity.pos_chartReturnF",
+        "statement": "OuroborosCollatz.chartReturnF 13 = some 7"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.ConfinedMod15"
+        ],
+        "name": "OuroborosCollatz.Sanity.pos_ConfinedMod15",
+        "statement": "OuroborosCollatz.ConfinedMod15 1"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.T3cIter"
+        ],
+        "name": "OuroborosCollatz.Sanity.pos_T3cIter",
+        "statement": "OuroborosCollatz.T3cIter 5 5 23 = 23"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OuroborosCollatz.stage1Vec"
+        ],
+        "name": "OuroborosCollatz.Sanity.neg_stage1Vec",
+        "statement": "OuroborosCollatz.stage1Vec 1 ≠ 1000000"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OuroborosCollatz.collatzIter"
+        ],
+        "name": "OuroborosCollatz.Sanity.neg_collatzIter",
+        "statement": "OuroborosCollatz.collatzIter 2 3 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.InW1",
+          "OuroborosCollatz.T10Iter"
+        ],
+        "name": "OuroborosCollatz.Sanity.inst_exit_door_195",
+        "statement": "OuroborosCollatz.InW1 13 ∧ OuroborosCollatz.T10Iter 4 195 = 61 ∧ OuroborosCollatz.T10Iter 10 195 = 1"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.inBipartiteSkeleton"
+        ],
+        "name": "OuroborosCollatz.Sanity.pos_inBipartiteSkeleton",
+        "statement": "OuroborosCollatz.inBipartiteSkeleton 195 = true"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OuroborosCollatz.oddProd"
+        ],
+        "name": "OuroborosCollatz.Sanity.neg_oddProd",
+        "statement": "OuroborosCollatz.oddProd 4 ≠ 16"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.collatzCycleD"
+        ],
+        "name": "OuroborosCollatz.Sanity.pos_collatzCycleD",
+        "statement": "OuroborosCollatz.collatzCycleD 2 1 = 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.T10CycleD"
+        ],
+        "name": "OuroborosCollatz.Sanity.inst_periodic_gap_dichotomy",
+        "statement": "4 = 4 ∧ (5 = 5 ∨ 5 = 13 ∨ 5 = 20 ∨ 5 = 10) ∧ 2 ^ 4 - OuroborosCollatz.T10CycleD 4 5 = 1 ∨ OuroborosCollatz.T10CycleD 4 5 < 2 ^ 4 ∧ 7 ≤ 2 ^ 4 - OuroborosCollatz.T10CycleD 4 5"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OuroborosCollatz.pi5Num"
+        ],
+        "name": "OuroborosCollatz.Sanity.neg_pi5Num",
+        "statement": "OuroborosCollatz.pi5Num 0 ≠ 0"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OuroborosCollatz.witnessC"
+        ],
+        "name": "OuroborosCollatz.Sanity.neg_witnessC",
+        "statement": "OuroborosCollatz.witnessC ≠ 0"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.oddProd"
+        ],
+        "name": "OuroborosCollatz.Sanity.pos_oddProd",
+        "statement": "OuroborosCollatz.oddProd 4 = 105"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OuroborosCollatz.collatzCycleD"
+        ],
+        "name": "OuroborosCollatz.Sanity.neg_collatzCycleD",
+        "statement": "OuroborosCollatz.collatzCycleD 2 1 ≠ 2"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.T10Iter"
+        ],
+        "name": "OuroborosCollatz.Sanity.active_never_reaches_one_nonvacuous",
+        "statement": "∃ (k : Nat), ∃ (x : Nat), ∃ (x : OuroborosCollatz.T10Iter k x = 1), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.OuroborosConjecture",
+          "OuroborosCollatz.T10Iter"
+        ],
+        "name": "OuroborosCollatz.Sanity.inst_ouroboros_conjecture_iff",
+        "statement": "OuroborosCollatz.OuroborosConjecture ↔ ∀ (n : Nat), n ≥ 1 → ∃ (k : Nat), OuroborosCollatz.T10Iter k n = 1 ∨ OuroborosCollatz.T10Iter k n = 5"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.balD"
+        ],
+        "name": "OuroborosCollatz.Sanity.decimal_gap_ge_7_nonvacuous",
+        "statement": "∃ (S : Nat), ∃ (n3 : Nat), ∃ (n7 : Nat), ∃ (n9 : Nat), ∃ (x : OuroborosCollatz.balD n3 n7 n9 > 1), ∃ (x : 2 ^ S - OuroborosCollatz.balD n3 n7 n9 > 1), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.pi5Num"
+        ],
+        "name": "OuroborosCollatz.Sanity.pos_pi5Num",
+        "statement": "OuroborosCollatz.pi5Num 0 = 5"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OuroborosCollatz.pi15Num"
+        ],
+        "name": "OuroborosCollatz.Sanity.neg_pi15Num",
+        "statement": "OuroborosCollatz.pi15Num 1 ≠ 25"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.cwVec"
+        ],
+        "name": "OuroborosCollatz.Sanity.pos_cwVec",
+        "statement": "OuroborosCollatz.cwVec 1 = 10000"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.OddIteratesIn012"
+        ],
+        "name": "OuroborosCollatz.Sanity.pos_OddIteratesIn012",
+        "statement": "OuroborosCollatz.OddIteratesIn012 1"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.syracRow15",
+          "OuroborosCollatz.cwVec"
+        ],
+        "name": "OuroborosCollatz.Sanity.inst_cw_inactive_56",
+        "statement": "100 * OuroborosCollatz.syracRow15 0 < 56 * 15 * OuroborosCollatz.cwVec 0"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "OuroborosCollatz.Sanity.wall1_shared_escaping_spine_nonvacuous",
+        "statement": "∃ (t0 : Nat), ∃ (j : Nat), ∃ (x : t0 ≥ 2), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.isActiveMod15"
+        ],
+        "name": "OuroborosCollatz.Sanity.T10_active_invariant_nonvacuous",
+        "statement": "∃ (x : Nat), ∃ (x : OuroborosCollatz.isActiveMod15 x = true), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.InW1"
+        ],
+        "name": "OuroborosCollatz.Sanity.pos_InW1",
+        "statement": "OuroborosCollatz.InW1 13"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.stage1Iter",
+          "OuroborosCollatz.Sanity.pos_stage1Step._proof_1",
+          "OuroborosCollatz.stage1Vec"
+        ],
+        "name": "OuroborosCollatz.Sanity.inst_moment_certs",
+        "statement": "837748 * OuroborosCollatz.stage1Iter 2 (fun (x : Fin 5) => 1) ⟨0, OuroborosCollatz.Sanity.pos_stage1Step._proof_1⟩ * 1000000 ^ 2 ≤ (2 * 100000000 * 996423) ^ 2 * OuroborosCollatz.stage1Vec 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.fBaseIter",
+          "OuroborosCollatz.collatzIter"
+        ],
+        "name": "OuroborosCollatz.Sanity.inst_base4_iter",
+        "statement": "OuroborosCollatz.fBaseIter 4 (2 * 5) (2 * 3 + 1) = 2 * OuroborosCollatz.collatzIter 5 3 + 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.T10",
+          "OuroborosCollatz.oddDig5",
+          "OuroborosCollatz.T10cIter",
+          "OuroborosCollatz.T10Iter"
+        ],
+        "name": "OuroborosCollatz.Sanity.inst_perron_sym",
+        "statement": "OuroborosCollatz.T10 (10 * 3 + 7) % 5 = 0 ∧ OuroborosCollatz.oddDig5 1 = 1 ∧ OuroborosCollatz.T10cIter 11 2 (11 * 3) = 11 * OuroborosCollatz.T10Iter 2 3 ∧ 2 * 1 = 1 * 2"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.stage1Iter",
+          "OuroborosCollatz.Sanity.pos_stage1Step._proof_1",
+          "OuroborosCollatz.stage1H"
+        ],
+        "name": "OuroborosCollatz.Sanity.pos_stage1Iter",
+        "statement": "OuroborosCollatz.stage1Iter 1 (fun (x : Fin 5) => 1) ⟨0, OuroborosCollatz.Sanity.pos_stage1Step._proof_1⟩ = OuroborosCollatz.stage1H 1 + OuroborosCollatz.stage1H 0"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OuroborosCollatz.orbitDigitCount"
+        ],
+        "name": "OuroborosCollatz.Sanity.neg_orbitDigitCount",
+        "statement": "OuroborosCollatz.orbitDigitCount 5 4 5 ≠ 0"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.fBaseIter"
+        ],
+        "name": "OuroborosCollatz.Sanity.pos_fBaseIter",
+        "statement": "OuroborosCollatz.fBaseIter 10 2 1 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.spineS",
+          "OuroborosCollatz.collatzShortcut",
+          "OuroborosCollatz.T10"
+        ],
+        "name": "OuroborosCollatz.Sanity.inst_wall1_spine",
+        "statement": "OuroborosCollatz.spineS 2 0 % 105 = 0 ∧ (∀ (n : Nat), n % 2 = 1 → OuroborosCollatz.collatzShortcut n ≠ OuroborosCollatz.spineS 2 0 ∧ OuroborosCollatz.T10 n ≠ OuroborosCollatz.spineS 2 0) ∧ 6 * OuroborosCollatz.spineS 2 0 ≤ 5 * OuroborosCollatz.spineS 2 1"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "OuroborosCollatz.Sanity.base2_universal_nonvacuous",
+        "statement": "∃ (n : Nat), ∃ (x : n ≥ 1), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.T10"
+        ],
+        "name": "OuroborosCollatz.Sanity.pos_T10",
+        "statement": "OuroborosCollatz.T10 3 = 5"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OuroborosCollatz.inBipartiteSkeleton"
+        ],
+        "name": "OuroborosCollatz.Sanity.neg_inBipartiteSkeleton",
+        "statement": "OuroborosCollatz.inBipartiteSkeleton 7 ≠ true"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OuroborosCollatz.oddDig5"
+        ],
+        "name": "OuroborosCollatz.Sanity.neg_oddDig5",
+        "statement": "OuroborosCollatz.oddDig5 2 ≠ 3"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OuroborosCollatz.HasCountAtLeast"
+        ],
+        "name": "OuroborosCollatz.Sanity.neg_HasCountAtLeast",
+        "statement": "¬OuroborosCollatz.HasCountAtLeast (fun (x : Nat) => False) 1 1"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OuroborosCollatz.fBaseIter"
+        ],
+        "name": "OuroborosCollatz.Sanity.neg_fBaseIter",
+        "statement": "OuroborosCollatz.fBaseIter 4 6 7 ≠ 1"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OuroborosCollatz.T10CycleB"
+        ],
+        "name": "OuroborosCollatz.Sanity.neg_T10CycleB",
+        "statement": "OuroborosCollatz.T10CycleB 4 5 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.T10",
+          "OuroborosCollatz.T10Iter"
+        ],
+        "name": "OuroborosCollatz.Sanity.inst_digit9_landing",
+        "statement": "OuroborosCollatz.T10 (10 * 2 + 9) = 5 * (9 * (2 + 1)) - 4 ∧ 195 % 5 = 0 ∧ OuroborosCollatz.T10Iter 10 195 = 1"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.isActiveMod15"
+        ],
+        "name": "OuroborosCollatz.Sanity.pos_isActiveMod15",
+        "statement": "OuroborosCollatz.isActiveMod15 5 = true"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "OuroborosCollatz.Sanity.inW1_iff_reaches_one_nonvacuous",
+        "statement": "∃ (w : Nat), ∃ (x : 1 ≤ w), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.syracMod15"
+        ],
+        "name": "OuroborosCollatz.Sanity.pos_syracMod15",
+        "statement": "OuroborosCollatz.syracMod15 0 1 = 8"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.chartReturnFIter"
+        ],
+        "name": "OuroborosCollatz.Sanity.pos_chartReturnFIter",
+        "statement": "OuroborosCollatz.chartReturnFIter 3 13 = some 1"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.spineS"
+        ],
+        "name": "OuroborosCollatz.Sanity.pos_spineS",
+        "statement": "OuroborosCollatz.spineS 2 0 = 4725"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "OuroborosCollatz.Sanity.odd_base_trapdoor_nonvacuous",
+        "statement": "∃ (b : Nat), ∃ (m : Nat), ∃ (x : b % 2 = 1), ∃ (x : m % 2 = 1), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OuroborosCollatz.HasDensityZero"
+        ],
+        "name": "OuroborosCollatz.Sanity.neg_HasDensityZero",
+        "statement": "¬OuroborosCollatz.HasDensityZero fun (x : Nat) => True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.sumInt"
+        ],
+        "name": "OuroborosCollatz.Sanity.pos_sumInt",
+        "statement": "(OuroborosCollatz.sumInt 3 fun (i : Nat) => ↑i - 1) = 0"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "OuroborosCollatz.Sanity.base10_infinite_odd_in_B1_nonvacuous",
+        "statement": "∃ (k : Nat), ∃ (x : k ≥ 1), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.T10Iter"
+        ],
+        "name": "OuroborosCollatz.Sanity.inst_charts_strongly_connected",
+        "statement": "∃ (n : Fin 40), ↑n % 5 = 0 ∧ ∃ (k : Fin 4), OuroborosCollatz.T10Iter ↑k ↑n % 5 = 4"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OuroborosCollatz.prodRange"
+        ],
+        "name": "OuroborosCollatz.Sanity.neg_prodRange",
+        "statement": "(OuroborosCollatz.prodRange 3 fun (j : Nat) => 2 * j + 1) ≠ 14"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OuroborosCollatz.collatzCycleB"
+        ],
+        "name": "OuroborosCollatz.Sanity.neg_collatzCycleB",
+        "statement": "OuroborosCollatz.collatzCycleB 2 1 ≠ 0"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OuroborosCollatz.stage1Iter",
+          "OuroborosCollatz.Sanity.pos_stage1Step._proof_1"
+        ],
+        "name": "OuroborosCollatz.Sanity.neg_stage1Iter",
+        "statement": "OuroborosCollatz.stage1Iter 1 (fun (x : Fin 5) => 1) ⟨0, OuroborosCollatz.Sanity.pos_stage1Step._proof_1⟩ ≠ 0"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.T10CycleB"
+        ],
+        "name": "OuroborosCollatz.Sanity.pos_T10CycleB",
+        "statement": "OuroborosCollatz.T10CycleB 4 5 = 5"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "OuroborosCollatz.Sanity.base4_no_odd_gt1_reaches_one_nonvacuous",
+        "statement": "∃ (k : Nat), ∃ (y : Nat), ∃ (x : y ≥ 1), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.T10",
+          "OuroborosCollatz.oddDig5"
+        ],
+        "name": "OuroborosCollatz.Sanity.inst_T10_mod5_exact_index",
+        "statement": "(7 % 2 = 0 → OuroborosCollatz.T10 7 % 5 = 7 % 5 * 3 % 5) ∧ (7 % 2 = 1 → 7 % 10 = OuroborosCollatz.oddDig5 (7 % 5) ∧ OuroborosCollatz.T10 7 % 5 = (OuroborosCollatz.oddDig5 (7 % 5) * (7 % 5) + 1) * 3 % 5)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OuroborosCollatz.T10Iter"
+        ],
+        "name": "OuroborosCollatz.Sanity.inst_sibling_parity_flip",
+        "statement": "OuroborosCollatz.T10Iter 2 (3 + 5 * 2 ^ 2) % 2 ≠ OuroborosCollatz.T10Iter 2 3 % 2"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OuroborosCollatz.spineS"
+        ],
+        "name": "OuroborosCollatz.Sanity.neg_spineS",
+        "statement": "OuroborosCollatz.spineS 2 0 ≠ 0"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OuroborosCollatz.bucketCount"
+        ],
+        "name": "OuroborosCollatz.Sanity.neg_bucketCount",
+        "statement": "OuroborosCollatz.bucketCount 4 (fun (x : Nat) => x % 2) 0 ≠ 3"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OuroborosCollatz.T3cIter"
+        ],
+        "name": "OuroborosCollatz.Sanity.neg_T3cIter",
+        "statement": "OuroborosCollatz.T3cIter 5 1 23 ≠ 23"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.inBipartiteSkeleton",
+          "OuroborosCollatz.T10Iter"
+        ],
+        "name": "OuroborosCollatz.Sanity.inst_bipartite_entry",
+        "statement": "∃ (k : Nat), k ≤ 3 ∧ OuroborosCollatz.inBipartiteSkeleton (OuroborosCollatz.T10Iter k 7) = true"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.bucketCount"
+        ],
+        "name": "OuroborosCollatz.Sanity.pos_bucketCount",
+        "statement": "OuroborosCollatz.bucketCount 4 (fun (x : Nat) => x % 2) 0 = 2"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OuroborosCollatz.T3m1"
+        ],
+        "name": "OuroborosCollatz.Sanity.neg_T3m1",
+        "statement": "OuroborosCollatz.T3m1 5 ≠ 5"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OuroborosCollatz.InW1"
+        ],
+        "name": "OuroborosCollatz.Sanity.neg_InW1",
+        "statement": "¬OuroborosCollatz.InW1 9"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.stage1Step",
+          "OuroborosCollatz.Sanity.pos_stage1Step._proof_1",
+          "OuroborosCollatz.stage1H"
+        ],
+        "name": "OuroborosCollatz.Sanity.pos_stage1Step",
+        "statement": "OuroborosCollatz.stage1Step (fun (x : Fin 5) => 1) ⟨0, OuroborosCollatz.Sanity.pos_stage1Step._proof_1⟩ = OuroborosCollatz.stage1H 1 + OuroborosCollatz.stage1H 0"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OuroborosCollatz.isActiveMod15"
+        ],
+        "name": "OuroborosCollatz.Sanity.neg_isActiveMod15",
+        "statement": "OuroborosCollatz.isActiveMod15 1 ≠ true"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OuroborosCollatz.OddIteratesIn012"
+        ],
+        "name": "OuroborosCollatz.Sanity.neg_OddIteratesIn012",
+        "statement": "¬OuroborosCollatz.OddIteratesIn012 5"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.witnessX0"
+        ],
+        "name": "OuroborosCollatz.Sanity.pos_witnessX0",
+        "statement": "OuroborosCollatz.witnessX0 = 5928721731147894631481128205"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OuroborosCollatz.fBase"
+        ],
+        "name": "OuroborosCollatz.Sanity.neg_fBase",
+        "statement": "OuroborosCollatz.fBase 10 7 ≠ 7"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "OuroborosCollatz.Sanity.mod4_single_halving_nonvacuous",
+        "statement": "∃ (b : Nat), ∃ (n : Nat), ∃ (x : b % 4 = 0), ∃ (x : n % 2 = 1), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.T10cIter"
+        ],
+        "name": "OuroborosCollatz.Sanity.pos_T10cIter",
+        "statement": "OuroborosCollatz.T10cIter 21 6 1 = 1"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.T3m1Iter"
+        ],
+        "name": "OuroborosCollatz.Sanity.pos_T3m1Iter",
+        "statement": "OuroborosCollatz.T3m1Iter 3 5 = 5"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OuroborosCollatz.T3c"
+        ],
+        "name": "OuroborosCollatz.Sanity.neg_T3c",
+        "statement": "OuroborosCollatz.T3c 5 23 ≠ 23"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.balD"
+        ],
+        "name": "OuroborosCollatz.Sanity.pos_balD",
+        "statement": "OuroborosCollatz.balD 1 0 0 = 15"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.stage1H"
+        ],
+        "name": "OuroborosCollatz.Sanity.pos_stage1H",
+        "statement": "OuroborosCollatz.stage1H 1 = 92658807"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OuroborosCollatz.collatzShortcut"
+        ],
+        "name": "OuroborosCollatz.Sanity.neg_collatzShortcut",
+        "statement": "OuroborosCollatz.collatzShortcut 3 ≠ 3"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OuroborosCollatz.sumNat",
+          "OuroborosCollatz.pi5Num"
+        ],
+        "name": "OuroborosCollatz.Sanity.neg_sumNat",
+        "statement": "OuroborosCollatz.sumNat 5 OuroborosCollatz.pi5Num ≠ 0"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.pi15Num"
+        ],
+        "name": "OuroborosCollatz.Sanity.pos_pi15Num",
+        "statement": "OuroborosCollatz.pi15Num 5 = 25"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.witnessU0"
+        ],
+        "name": "OuroborosCollatz.Sanity.pos_witnessU0",
+        "statement": "OuroborosCollatz.witnessU0 = 19 * 4 * 15 ^ 21"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.T10Iter"
+        ],
+        "name": "OuroborosCollatz.Sanity.periodic_K5_eq_nonvacuous",
+        "statement": "∃ (x : Nat), ∃ (S : Nat), ∃ (x : OuroborosCollatz.T10Iter S x = x), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OuroborosCollatz.balD"
+        ],
+        "name": "OuroborosCollatz.Sanity.neg_balD",
+        "statement": "OuroborosCollatz.balD 1 0 0 ≠ 16"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.oddDig5"
+        ],
+        "name": "OuroborosCollatz.Sanity.pos_oddDig5",
+        "statement": "OuroborosCollatz.oddDig5 2 = 7"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.HasDensityZero",
+          "OuroborosCollatz.ReachesOneT10"
+        ],
+        "name": "OuroborosCollatz.Sanity.pos_HasDensityZero",
+        "statement": "OuroborosCollatz.HasDensityZero OuroborosCollatz.ReachesOneT10"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.collatzIter"
+        ],
+        "name": "OuroborosCollatz.Sanity.pos_collatzIter",
+        "statement": "OuroborosCollatz.collatzIter 5 3 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.balD"
+        ],
+        "name": "OuroborosCollatz.Sanity.inst_unit_gap",
+        "statement": "OuroborosCollatz.balD 1 0 0 < 2 ^ 4 ∧ 2 ^ 4 - OuroborosCollatz.balD 1 0 0 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.T10Iter",
+          "OuroborosCollatz.T10CycleD"
+        ],
+        "name": "OuroborosCollatz.Sanity.inst_shift_five_two_pow",
+        "statement": "OuroborosCollatz.T10Iter 2 (3 + 5 * 2 ^ 2 * 1) = OuroborosCollatz.T10Iter 2 3 + 5 * OuroborosCollatz.T10CycleD 2 3 * 1"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "OuroborosCollatz.Sanity.confinedMod15_iff_oddIteratesIn012_nonvacuous",
+        "statement": "∃ (x : Nat), ∃ (x : 0 < x), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OuroborosCollatz.stage1Step",
+          "OuroborosCollatz.Sanity.pos_stage1Step._proof_1"
+        ],
+        "name": "OuroborosCollatz.Sanity.neg_stage1Step",
+        "statement": "OuroborosCollatz.stage1Step (fun (x : Fin 5) => 1) ⟨0, OuroborosCollatz.Sanity.pos_stage1Step._proof_1⟩ ≠ 0"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.witnessC"
+        ],
+        "name": "OuroborosCollatz.Sanity.pos_witnessC",
+        "statement": "OuroborosCollatz.witnessC % 10 = 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.T10Iter"
+        ],
+        "name": "OuroborosCollatz.Sanity.inst_decimal_coding_bijective",
+        "statement": "∃ (n : Nat), n < 5 * 2 ^ 2 ∧ n % 5 = 1 ∧ ∀ (j : Nat), j < 2 → (OuroborosCollatz.T10Iter j n % 2 == 1) = true"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OuroborosCollatz.chartReturnFIter"
+        ],
+        "name": "OuroborosCollatz.Sanity.neg_chartReturnFIter",
+        "statement": "OuroborosCollatz.chartReturnFIter 3 9 ≠ some 1"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.T3m1"
+        ],
+        "name": "OuroborosCollatz.Sanity.pos_T3m1",
+        "statement": "OuroborosCollatz.T3m1 5 = 7"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.inBipartiteSkeleton",
+          "OuroborosCollatz.T10Iter"
+        ],
+        "name": "OuroborosCollatz.Sanity.inst_chartReturnF_first_return",
+        "statement": "∃ (k : Nat), 1 ≤ k ∧ k ≤ 4 ∧ (∀ (j : Nat), 1 ≤ j → j < k → OuroborosCollatz.inBipartiteSkeleton (OuroborosCollatz.T10Iter j (5 * 4 - 4)) = false) ∧ OuroborosCollatz.T10Iter k (5 * 4 - 4) = 5 * 1 - 4"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.fBaseIter"
+        ],
+        "name": "OuroborosCollatz.Sanity.inst_base10_infinite_odd",
+        "statement": "(2 ^ (4 * 1 + 1) - 1) % 2 = 1 ∧ 2 ^ (4 * 1 + 1) - 1 > 1 ∧ OuroborosCollatz.fBaseIter 10 (4 * 1 + 2) (2 ^ (4 * 1 + 1) - 1) = 1"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "OuroborosCollatz.Sanity.Tc_scale_conjugacy_nonvacuous",
+        "statement": "∃ (c : Nat), ∃ (n : Nat), ∃ (x : c % 10 = 1), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.sumNat",
+          "OuroborosCollatz.pi5Num"
+        ],
+        "name": "OuroborosCollatz.Sanity.pos_sumNat",
+        "statement": "OuroborosCollatz.sumNat 5 OuroborosCollatz.pi5Num = 15"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.T10CycleD"
+        ],
+        "name": "OuroborosCollatz.Sanity.inst_two_odd_nonunique",
+        "statement": "OuroborosCollatz.T10CycleD 3 10 = 15 ∧ OuroborosCollatz.T10CycleD 3 55 = 45"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.collatzShortcut"
+        ],
+        "name": "OuroborosCollatz.Sanity.pos_collatzShortcut",
+        "statement": "OuroborosCollatz.collatzShortcut 3 = 5"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.T10Iter"
+        ],
+        "name": "OuroborosCollatz.Sanity.periodic_orbit_gap_dichotomy_nonvacuous",
+        "statement": "∃ (x : Nat), ∃ (S : Nat), ∃ (x_1 : 2 ≤ x), ∃ (x_2 : 1 ≤ S), ∃ (x : OuroborosCollatz.T10Iter S x = x), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OuroborosCollatz.syracRow15"
+        ],
+        "name": "OuroborosCollatz.Sanity.neg_syracRow15",
+        "statement": "OuroborosCollatz.syracRow15 0 ≠ 0"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OuroborosCollatz.syracMod15"
+        ],
+        "name": "OuroborosCollatz.Sanity.neg_syracMod15",
+        "statement": "OuroborosCollatz.syracMod15 0 1 ≠ 0"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "OuroborosCollatz.Sanity.base5_universal_nonvacuous",
+        "statement": "∃ (n : Nat), ∃ (x : n ≥ 1), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OuroborosCollatz.ReachesOneT10"
+        ],
+        "name": "OuroborosCollatz.Sanity.neg_ReachesOneT10",
+        "statement": "¬OuroborosCollatz.ReachesOneT10 5"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OuroborosCollatz.T10"
+        ],
+        "name": "OuroborosCollatz.Sanity.neg_T10",
+        "statement": "OuroborosCollatz.T10 3 ≠ 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.oddProd",
+          "OuroborosCollatz.prodRange",
+          "OuroborosCollatz.fBaseIter",
+          "OuroborosCollatz.fBase"
+        ],
+        "name": "OuroborosCollatz.Sanity.inst_even_base_uniform_drift",
+        "statement": "OuroborosCollatz.oddProd (2 * 3) > 2 ^ (2 * 3) ∧ ((OuroborosCollatz.prodRange (2 * 3) fun (j : Nat) => OuroborosCollatz.fBaseIter (4 * 3) 2 (2 * j + 1)) > OuroborosCollatz.prodRange (2 * 3) fun (j : Nat) => 2 * j + 1) ∧ OuroborosCollatz.oddProd (2 * 3 + 1) > 4 ^ (2 * 3 + 1) ∧ (OuroborosCollatz.prodRange (2 * 3 + 1) fun (j : Nat) => OuroborosCollatz.fBase (4 * 3 + 2) (2 * j + 1)) > 4 ^ (2 * 3 + 1) * OuroborosCollatz.prodRange (2 * 3 + 1) fun (j : Nat) => 2 * j + 1"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.sumNat"
+        ],
+        "name": "OuroborosCollatz.Sanity.wall3_fourier_parseval_barrier_nonvacuous",
+        "statement": "∃ (q : Nat), ∃ (ind : Nat → Nat), ∃ (x : ∀ (r : Nat), r < q → ind r = 0 ∨ ind r = 1), ∃ (x : 0 < OuroborosCollatz.sumNat q ind), ∃ (x : OuroborosCollatz.sumNat q ind < q), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OuroborosCollatz.witnessU0"
+        ],
+        "name": "OuroborosCollatz.Sanity.neg_witnessU0",
+        "statement": "OuroborosCollatz.witnessU0 ≠ 0"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.T10c",
+          "OuroborosCollatz.T10"
+        ],
+        "name": "OuroborosCollatz.Sanity.pos_T10c",
+        "statement": "OuroborosCollatz.T10c 11 77 = 11 * OuroborosCollatz.T10 7"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.orbitDigitCount"
+        ],
+        "name": "OuroborosCollatz.Sanity.pos_orbitDigitCount",
+        "statement": "OuroborosCollatz.orbitDigitCount 5 4 5 = 1"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OuroborosCollatz.stage1H"
+        ],
+        "name": "OuroborosCollatz.Sanity.neg_stage1H",
+        "statement": "OuroborosCollatz.stage1H 0 ≠ 92658807"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.T3c"
+        ],
+        "name": "OuroborosCollatz.Sanity.pos_T3c",
+        "statement": "OuroborosCollatz.T3c 5 23 = 37"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.stage1Vec"
+        ],
+        "name": "OuroborosCollatz.Sanity.pos_stage1Vec",
+        "statement": "OuroborosCollatz.stage1Vec 0 = 1000000"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OuroborosCollatz.cwVec"
+        ],
+        "name": "OuroborosCollatz.Sanity.neg_cwVec",
+        "statement": "OuroborosCollatz.cwVec 3 ≠ 10000"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OuroborosCollatz.spineT"
+        ],
+        "name": "OuroborosCollatz.Sanity.neg_spineT",
+        "statement": "OuroborosCollatz.spineT 2 1 ≠ 2"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OuroborosCollatz.T10Iter"
+        ],
+        "name": "OuroborosCollatz.Sanity.neg_T10Iter",
+        "statement": "OuroborosCollatz.T10Iter 4 5 ≠ 1"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "OuroborosCollatz.Sanity.wall4_padic_blindness_nonvacuous",
+        "statement": "∃ (c : Nat), ∃ (p : Nat), ∃ (k : Nat), ∃ (C : Nat), ∃ (x : c.Coprime p), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "OuroborosCollatz.Sanity.perron_symmetry_exact_nonvacuous",
+        "statement": "∃ (v0 : Int), ∃ (v1 : Int), ∃ (v3 : Int), ∃ (rho : Int), ∃ (wEven : Int), ∃ (wOdd0 : Int), ∃ (x : wEven * v0 + wOdd0 * v3 = rho * v0), ∃ (x : wEven * v3 + wEven * v1 = rho * v1), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OuroborosCollatz.ConfinedMod15"
+        ],
+        "name": "OuroborosCollatz.Sanity.neg_ConfinedMod15",
+        "statement": "¬OuroborosCollatz.ConfinedMod15 5"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.spineT"
+        ],
+        "name": "OuroborosCollatz.Sanity.pos_spineT",
+        "statement": "OuroborosCollatz.spineT 2 1 = 3"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OuroborosCollatz.T3m1Iter"
+        ],
+        "name": "OuroborosCollatz.Sanity.neg_T3m1Iter",
+        "statement": "OuroborosCollatz.T3m1Iter 1 5 ≠ 5"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OuroborosCollatz.witnessX0"
+        ],
+        "name": "OuroborosCollatz.Sanity.neg_witnessX0",
+        "statement": "OuroborosCollatz.witnessX0 ≠ 0"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OuroborosCollatz.isActiveMod15"
+        ],
+        "name": "OuroborosCollatz.Sanity.T10Iter_active_invariant_nonvacuous",
+        "statement": "∃ (k : Nat), ∃ (x : Nat), ∃ (x : OuroborosCollatz.isActiveMod15 x = true), True"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "OuroborosCollatz.Sanity.inst_T10_mod5_exact_index",
+        "OuroborosCollatz.Sanity.inst_base10_infinite_odd",
+        "OuroborosCollatz.Sanity.inst_base4_iter",
+        "OuroborosCollatz.Sanity.inst_bipartite_entry",
+        "OuroborosCollatz.Sanity.inst_chartReturnF_first_return",
+        "OuroborosCollatz.Sanity.inst_charts_strongly_connected",
+        "OuroborosCollatz.Sanity.inst_cw_inactive_56",
+        "OuroborosCollatz.Sanity.inst_cycle_linear_balance",
+        "OuroborosCollatz.Sanity.inst_decimal_coding_bijective",
+        "OuroborosCollatz.Sanity.inst_density_zero_p1",
+        "OuroborosCollatz.Sanity.inst_digit9_landing",
+        "OuroborosCollatz.Sanity.inst_even_base_uniform_drift",
+        "OuroborosCollatz.Sanity.inst_exit_door_195",
+        "OuroborosCollatz.Sanity.inst_moment_certs",
+        "OuroborosCollatz.Sanity.inst_ouroboros_conjecture_iff",
+        "OuroborosCollatz.Sanity.inst_periodic_K5",
+        "OuroborosCollatz.Sanity.inst_periodic_gap_dichotomy",
+        "OuroborosCollatz.Sanity.inst_perron_sym",
+        "OuroborosCollatz.Sanity.inst_shift_five_two_pow",
+        "OuroborosCollatz.Sanity.inst_two_odd_nonunique",
+        "OuroborosCollatz.Sanity.inst_unit_gap",
+        "OuroborosCollatz.Sanity.inst_wall1_spine",
+        "OuroborosCollatz.Sanity.inst_wall4_period86",
+        "OuroborosCollatz.Sanity.pos_ConfinedMod15",
+        "OuroborosCollatz.Sanity.pos_HasCountAtLeast",
+        "OuroborosCollatz.Sanity.pos_HasDensityZero",
+        "OuroborosCollatz.Sanity.pos_InW1",
+        "OuroborosCollatz.Sanity.pos_OddIteratesIn012",
+        "OuroborosCollatz.Sanity.pos_ReachesOneT10",
+        "OuroborosCollatz.Sanity.pos_T10",
+        "OuroborosCollatz.Sanity.pos_T10CycleB",
+        "OuroborosCollatz.Sanity.pos_T10CycleD",
+        "OuroborosCollatz.Sanity.pos_T10Iter",
+        "OuroborosCollatz.Sanity.pos_T10c",
+        "OuroborosCollatz.Sanity.pos_T10cIter",
+        "OuroborosCollatz.Sanity.pos_T3c",
+        "OuroborosCollatz.Sanity.pos_T3cIter",
+        "OuroborosCollatz.Sanity.pos_T3m1",
+        "OuroborosCollatz.Sanity.pos_T3m1Iter",
+        "OuroborosCollatz.Sanity.pos_balD",
+        "OuroborosCollatz.Sanity.pos_bucketCount",
+        "OuroborosCollatz.Sanity.pos_chartReturnF",
+        "OuroborosCollatz.Sanity.pos_chartReturnFIter",
+        "OuroborosCollatz.Sanity.pos_collatzCycleB",
+        "OuroborosCollatz.Sanity.pos_collatzCycleD",
+        "OuroborosCollatz.Sanity.pos_collatzIter",
+        "OuroborosCollatz.Sanity.pos_collatzShortcut",
+        "OuroborosCollatz.Sanity.pos_cwVec",
+        "OuroborosCollatz.Sanity.pos_fBase",
+        "OuroborosCollatz.Sanity.pos_fBaseIter",
+        "OuroborosCollatz.Sanity.pos_inBipartiteSkeleton",
+        "OuroborosCollatz.Sanity.pos_isActiveMod15",
+        "OuroborosCollatz.Sanity.pos_oddDig5",
+        "OuroborosCollatz.Sanity.pos_oddProd",
+        "OuroborosCollatz.Sanity.pos_orbitDigitCount",
+        "OuroborosCollatz.Sanity.pos_pi15Num",
+        "OuroborosCollatz.Sanity.pos_pi5Num",
+        "OuroborosCollatz.Sanity.pos_prodRange",
+        "OuroborosCollatz.Sanity.pos_spineS",
+        "OuroborosCollatz.Sanity.pos_spineT",
+        "OuroborosCollatz.Sanity.pos_stage1H",
+        "OuroborosCollatz.Sanity.pos_stage1Iter",
+        "OuroborosCollatz.Sanity.pos_stage1Step",
+        "OuroborosCollatz.Sanity.pos_stage1Vec",
+        "OuroborosCollatz.Sanity.pos_sumInt",
+        "OuroborosCollatz.Sanity.pos_sumNat",
+        "OuroborosCollatz.Sanity.pos_syracMod15",
+        "OuroborosCollatz.Sanity.pos_syracRow15",
+        "OuroborosCollatz.Sanity.pos_witnessC",
+        "OuroborosCollatz.Sanity.pos_witnessU0",
+        "OuroborosCollatz.Sanity.pos_witnessX0"
+      ],
+      "negative": [
+        "OuroborosCollatz.Sanity.inst_sibling_parity_flip",
+        "OuroborosCollatz.Sanity.neg_ConfinedMod15",
+        "OuroborosCollatz.Sanity.neg_HasCountAtLeast",
+        "OuroborosCollatz.Sanity.neg_HasDensityZero",
+        "OuroborosCollatz.Sanity.neg_InW1",
+        "OuroborosCollatz.Sanity.neg_OddIteratesIn012",
+        "OuroborosCollatz.Sanity.neg_ReachesOneT10",
+        "OuroborosCollatz.Sanity.neg_T10",
+        "OuroborosCollatz.Sanity.neg_T10CycleB",
+        "OuroborosCollatz.Sanity.neg_T10CycleD",
+        "OuroborosCollatz.Sanity.neg_T10Iter",
+        "OuroborosCollatz.Sanity.neg_T10c",
+        "OuroborosCollatz.Sanity.neg_T10cIter",
+        "OuroborosCollatz.Sanity.neg_T3c",
+        "OuroborosCollatz.Sanity.neg_T3cIter",
+        "OuroborosCollatz.Sanity.neg_T3m1",
+        "OuroborosCollatz.Sanity.neg_T3m1Iter",
+        "OuroborosCollatz.Sanity.neg_balD",
+        "OuroborosCollatz.Sanity.neg_bucketCount",
+        "OuroborosCollatz.Sanity.neg_chartReturnF",
+        "OuroborosCollatz.Sanity.neg_chartReturnFIter",
+        "OuroborosCollatz.Sanity.neg_collatzCycleB",
+        "OuroborosCollatz.Sanity.neg_collatzCycleD",
+        "OuroborosCollatz.Sanity.neg_collatzIter",
+        "OuroborosCollatz.Sanity.neg_collatzShortcut",
+        "OuroborosCollatz.Sanity.neg_cwVec",
+        "OuroborosCollatz.Sanity.neg_fBase",
+        "OuroborosCollatz.Sanity.neg_fBaseIter",
+        "OuroborosCollatz.Sanity.neg_inBipartiteSkeleton",
+        "OuroborosCollatz.Sanity.neg_isActiveMod15",
+        "OuroborosCollatz.Sanity.neg_oddDig5",
+        "OuroborosCollatz.Sanity.neg_oddProd",
+        "OuroborosCollatz.Sanity.neg_orbitDigitCount",
+        "OuroborosCollatz.Sanity.neg_pi15Num",
+        "OuroborosCollatz.Sanity.neg_pi5Num",
+        "OuroborosCollatz.Sanity.neg_prodRange",
+        "OuroborosCollatz.Sanity.neg_spineS",
+        "OuroborosCollatz.Sanity.neg_spineT",
+        "OuroborosCollatz.Sanity.neg_stage1H",
+        "OuroborosCollatz.Sanity.neg_stage1Iter",
+        "OuroborosCollatz.Sanity.neg_stage1Step",
+        "OuroborosCollatz.Sanity.neg_stage1Vec",
+        "OuroborosCollatz.Sanity.neg_sumInt",
+        "OuroborosCollatz.Sanity.neg_sumNat",
+        "OuroborosCollatz.Sanity.neg_syracMod15",
+        "OuroborosCollatz.Sanity.neg_syracRow15",
+        "OuroborosCollatz.Sanity.neg_witnessC",
+        "OuroborosCollatz.Sanity.neg_witnessU0",
+        "OuroborosCollatz.Sanity.neg_witnessX0"
+      ]
+    }
+  }
+}

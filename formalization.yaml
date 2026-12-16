@@ -1,0 +1,306 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Ouroboros and Collatz: Unified Structural Theorems, Contraction Certificates, and Four Structural Walls"
+  description: >-
+    Unifying the base-b last-digit (Ouroboros) map f_b(n) and classical 3x+1 Collatz T_C,
+    this zero-Mathlib Lean 4 package proves 46 comparator-spec theorems across nine modules
+    (1-to-1 with Verify.lean, zero sorry in proofs, zero native_decide, axioms propext and
+    Quot.sound only). It proves base-4/Collatz conjugacy f_4^(2k)(2y+1) = 2 T_C^k(y)+1,
+    base-4 odd-basin exclusion, uniform odd-digit product drift for even b >= 12 and b = 8,
+    bases 2 and 5 universality, 4|b halving, odd-base trapdoors, decimal odd B_1 family,
+    unconditional natural density zero of ConfinedMod15 and P(1), mod-15 invariance, inactive
+    Collatz-Wielandt row bound, bipartite entry <= 3, partial C_1 first-return soundness,
+    mod-3 sterility, unique minimal m = 7 (mod 16) last-five exit door 195 into W_1,
+    raw/shortcut equivalence, stationary laws, all-k Stage-1 envelope contraction,
+    constructive mod 5*2^k decimal Terras coding bijection, carry multiplier non-uniqueness,
+    5-chart strong connectivity, Perron swap symmetry, T_c conjugacy and extra cycles, cycle
+    balance, decimal shortcut mod-5 flow conservation, unit-gap classification, decimal
+    shortcut periodic-orbit Q >= 7 dichotomy, five controls, and four walls (spine
+    1680t+1365, collision floor, Parseval identity, coprime p-adic blindness, offset
+    period-86 witness). Both conjectures remain open.
+    https://mathdiscoveries.org/results/ouroboros-and-collatz
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.NT", "math.DS", "math.PR"]
+  msc2020: ["11B83", "11B37", "37P99"]
+
+sources:
+  - title: "Ouroboros and Collatz: One Rule, Bases 4 and 10, and the Structural Limits of Descent and Cycle Exclusion"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/ouroboros-and-collatz"
+    type: paper
+    location: "https://mathdiscoveries.org/results/ouroboros-and-collatz"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Unified synthesis preprint and interactive archive combining the 46 pure-kernel Lean 4 structural theorems in this package with results from nine companion external archives (3,783 companion Lean 4 declarations across the broader corpus). Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "The Ouroboros Conjecture: Last-Digit Collatz Dynamics Across Bases"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://doi.org/10.5281/zenodo.24673248"
+    type: paper
+    location: "https://doi.org/10.5281/zenodo.24673248"
+    relationship: background
+    author_endorsement: participated
+    note: "Companion paper covering the base-b family, even-base drift reversal, competing decimal basins, and 2-adic/Archimedean separation."
+  - title: "Natural Density One for Almost Bounded Decimal Last-Digit Orbits, with a Lean 4 Formalization of the Collatz Case"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://doi.org/10.5281/zenodo.25102049"
+    type: paper
+    location: "https://doi.org/10.5281/zenodo.25102049"
+    relationship: background
+    author_endorsement: participated
+    note: "Companion paper proving unconditional natural density one for almost bounded orbits of decimal Ouroboros and classical Collatz, with a pure-kernel Lean 4 formalization of the Collatz case and supporting decimal theorems."
+  - title: "Breaking the One-Window Barrier for Classical Collatz Infinite Stopping Times"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://doi.org/10.5281/zenodo.24758732"
+    type: paper
+    location: "https://doi.org/10.5281/zenodo.24758732"
+    relationship: background
+    author_endorsement: participated
+    note: "Companion paper establishing the conditional two-window non-descent exponent 0.94476 for 3x+1."
+  - title: "Almost all orbits of the Collatz map attain almost bounded values"
+    authors:
+      - "T. Tao"
+    id: "https://doi.org/10.1017/fmp.2022.8"
+    type: paper
+    location: "Forum Math. Pi 10 (2022), e12 (arXiv:1909.03562)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Logarithmic density one for almost bounded 3x+1 orbits; cited as background."
+  - title: "The 3x + 1 problem and its generalizations"
+    authors:
+      - "J. C. Lagarias"
+    id: "https://doi.org/10.1080/00029890.1985.11971528"
+    type: paper
+    location: "Amer. Math. Monthly 92 (1985), 3-23"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Classical Collatz survey and one-window non-descent benchmark."
+  - title: "A stopping time problem on the positive integers"
+    authors:
+      - "R. Terras"
+    id: "https://doi.org/10.4064/aa-30-3-241-252"
+    type: paper
+    location: "Acta Arith. 30 (1976), 241-252"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Classical parity-vector equidistribution and natural density one stopping time bound."
+  - title: "A further improvement of the quantitative Subspace Theorem"
+    authors:
+      - "J.-H. Evertse"
+      - "R. G. Ferretti"
+    id: "https://doi.org/10.4007/annals.2013.177.2.4"
+    type: paper
+    location: "Ann. of Math. 177 (2013), no. 2, 513-590"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Quantitative S-unit Subspace Theorem supplying the external Diophantine hypothesis for conditional two-window bounds."
+  - title: "Improved verification limit for the convergence of the Collatz conjecture"
+    authors:
+      - "D. Barina"
+    id: "https://doi.org/10.1007/s11227-025-07337-0"
+    type: paper
+    location: "The Journal of Supercomputing 81 (2025), 810"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Classical 3x+1 verification horizon up to 2^71 cited in super-circuit comparison."
+  - title: "An introduction to p-adic systems: A new kind of number systems inspired by the Collatz 3n+1 conjecture"
+    authors:
+      - "Mario Weitzer"
+    id: "https://arxiv.org/abs/1911.09624"
+    type: paper
+    location: "arXiv:1911.09624 (2019)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Related p-adic Collatz background logged in synthesis prior-work search."
+  - title: "A p-adic Approach To Piecewise Polynomial Dynamical Systems"
+    authors:
+      - "Vinny Pagano"
+    id: "https://arxiv.org/abs/2103.12251"
+    type: paper
+    location: "arXiv:2103.12251 (2021)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Related p-adic piecewise polynomial cycle background logged in synthesis prior-work search."
+  - title: "On integer linear combinations of terms of rational cycles for the generalized 3x+1 problem"
+    authors:
+      - "Yagub N. Aliyev"
+    id: "https://arxiv.org/abs/2307.11990"
+    type: paper
+    location: "arXiv:2307.11990 (2023)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Related generalized 3x+1 rational-cycle background logged in synthesis prior-work search."
+  - title: "A Finite-State Symbolic Automaton Model for the Collatz Map and Its Convergence Properties"
+    authors:
+      - "Leonard Ben Aurel Brauer"
+    id: "https://arxiv.org/abs/2506.21728"
+    type: paper
+    location: "arXiv:2506.21728 (2025)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Related base-10 symbolic automaton background for classical 3x+1 logged in synthesis prior-work search."
+  - title: "An Extension of the Collatz Conjecture modulo 2^p+2^q"
+    authors:
+      - "Abderrahman Bouhamidi"
+    id: "https://arxiv.org/abs/2601.06208"
+    type: paper
+    location: "arXiv:2601.06208 (2026)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Related modular Collatz extension background logged in synthesis prior-work search."
+  - title: "Exploring Collatz Dynamics with Human-LLM Collaboration"
+    authors:
+      - "Edward Y. Chang"
+    id: "https://arxiv.org/abs/2603.11066"
+    type: paper
+    location: "arXiv:2603.11066 (2026)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Related classical 3x+1 exploration background logged in synthesis prior-work search."
+  - title: "A Structural Reduction of the Collatz Conjecture to One-Bit Orbit Mixing"
+    authors:
+      - "Edward Y. Chang"
+    id: "https://arxiv.org/abs/2603.25753"
+    type: paper
+    location: "arXiv:2603.25753 (2026)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Related classical 3x+1 orbit-mixing background logged in synthesis prior-work search."
+
+related_formalizations: []
+
+status:
+  scope: "Zero-Mathlib pure-kernel Lean 4.35.0 package proving 46 comparator-spec structural theorems across 9 modules (7 core proof modules plus Sanity and Verify; 1-to-1 with Verify.lean + 142 sanity checks, zero sorry outside Challenge.lean, zero native_decide, standard axioms propext and Quot.sound only without Classical.choice; Challenge.lean/Solution.lean pp.all-matched in receipt.json, Palomar submission pending). Analytic measure-theoretic, Fourier, and Subspace-Theorem-conditional synthesis results referenced in the companion paper reside in nine external companion archives or written proofs, as separated in the formalization-boundary scope of OuroborosCollatz/fidelity.json and the companion archive at https://mathdiscoveries.org/results/ouroboros-and-collatz."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems"
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems (specific AI model identities and versions are unrecorded) paired with deterministic mechanical verification via the Lean 4.35.0 kernel (lake build, Verify.lean #print axioms audit) and local Challenge.lean/Solution.lean pp.all specification comparison recorded in OuroborosCollatz/receipt.json (external Palomar submission pending via .github/workflows/palomar-preflight.yml)."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "local workstation"
+      prompting_notes: "The human author directed the synthesis scope, standards, and verification criteria across discovery, formalization, and checking; automated AI systems (specific model identities and versions unrecorded) drafted proofs, formalized the Lean 4 modules, and ran automated statement-fidelity checks, while the Lean 4.35.0 kernel and local specification comparison recorded in receipt.json performed mechanical verification."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems; specific AI model identities and versions are unrecorded. Mechanical verification recorded in OuroborosCollatz/receipt.json (Lean 4.35.0 kernel plus local Challenge.lean/Solution.lean pp.all comparison; external Palomar submission pending). No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "All 46 comparator-spec theorems in Challenge.lean match their corresponding theorem statements in the unified synthesis paper with zero weakening. Paper-level analytic deductions and companion results from the nine companion papers are itemized in OuroborosCollatz/fidelity.json and the separate companion archive at https://mathdiscoveries.org/results/ouroboros-and-collatz."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI systems (automated statement-fidelity assessment)"
+  notes: "Automated statement-fidelity assessment examined all 46 compared theorem statements in Challenge.lean, all 50 explicit comparator.json definition_names plus the transitive inductive InW1 (51 total specification declarations), 142 non-vacuity and sanity witnesses in OuroborosCollatz/Sanity.lean, and semantic domain guards by mapping and comparing formal Lean 4 signatures clause-by-clause against the informal mathematical statements in the companion paper, documented in OuroborosCollatz/fidelity.json (full companion archive at https://mathdiscoveries.org/results/ouroboros-and-collatz), alongside fresh Lean 4.35.0 kernel checking of OuroborosCollatz/Verify.lean (0 sorry outside Challenge.lean, 0 native_decide, axioms propext and Quot.sound only). No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "OuroborosCollatz"
+  theorems:
+    - name: "base4_iter_eq_collatz"
+      informal: "Exact base-4 / Collatz conjugacy: f_4^(2k)(2y+1) = 2 T_C^k(y) + 1 for all k, y."
+    - name: "base4_no_odd_gt1_reaches_one"
+      informal: "No odd integer 2y+1 > 1 ever reaches 1 under base-4 iteration f_4."
+    - name: "base4_attracts_1_3_iff_collatz"
+      informal: "Every positive integer enters {1, 3} under f_4 if and only if the classical Collatz conjecture holds."
+    - name: "base2_universal"
+      informal: "Every positive integer reaches 1 under f_2."
+    - name: "base5_universal"
+      informal: "Every positive integer reaches 1 under f_5."
+    - name: "mod4_single_halving"
+      informal: "When 4 | b and n is odd, f_b(n) = 2 mod 4, forcing a single halving."
+    - name: "odd_base_trapdoor"
+      informal: "For every odd base b >= 3 and odd m >= 1, f_b(b*m) = 1."
+    - name: "even_base_uniform_drift_positive"
+      informal: "Uniform odd-digit one-step product drift bound for even bases: for all k >= 2, oddProd(2k) > 2^(2k) and prod_{j<2k} f_{4k}^2(x_j) > prod x_j over one positive representative per odd class mod 4k; for all k >= 3, oddProd(2k+1) > 4^(2k+1) and prod_{j<2k+1} f_{4k+2}(x_j) > 4^(2k+1) * prod x_j (uniform-weight step model, not an orbit divergence theorem)."
+    - name: "loops_close_exact"
+      informal: "Exact finite closure of the base-4 (1, 3) and base-10 (1, 5) closed loops."
+    - name: "base10_infinite_odd_in_B1"
+      informal: "For every k >= 1, the odd integer 2^(4k+1)-1 > 1 reaches 1 in 4k+2 steps under f_10."
+    - name: "T10_mod15_eq_mod30"
+      informal: "For every natural number x, T_10(x) mod 15 depends only on x mod 30."
+    - name: "T10_active_invariant"
+      informal: "The active mod-15 set G is forward-invariant under T_10."
+    - name: "T10Iter_active_invariant"
+      informal: "Every k-fold iterate T_10^k preserves membership in the active mod-15 set G."
+    - name: "active_never_reaches_one"
+      informal: "No orbit starting in the active mod-15 basin G ever reaches 1."
+    - name: "bipartite_entry_le3"
+      informal: "Every natural number enters the bipartite skeleton C_1 union 5Z within at most 3 steps of T_10."
+    - name: "digit9_landing_and_exit_door_195"
+      informal: "Every digit-9 odd step lands on 5(9(q+1)) - 4, and 195 is a multiple of 5 reaching 1 in 10 steps of T_10."
+    - name: "chartReturnF_mod3_sterile"
+      informal: "If w != 1 mod 3, no iterate of the avoid-five first-return map chartReturnF on C_1 ever reaches 1."
+    - name: "chartReturnF_is_T10_first_return"
+      informal: "For every w >= 1, starting at 5*w - 4 in C_1, chartReturnF w is the partial C_1 first-return map of T_10 within 1 to 4 steps (all intermediate iterates strictly outside C_1 union 5Z): some w' supplies the exact C_1 return coordinate 5*w' - 4, while none certifies that the first skeleton hit lies in 5Z within 1 to 4 steps (leaving the specific landing multiple of 5 unspecified)."
+    - name: "inW1_iff_reaches_one"
+      informal: "For w >= 1, w belongs to the pure shrinking tree W_1 iff some iterate of chartReturnF reaches 1."
+    - name: "unique_minimal_exit_door_195"
+      informal: "13 lies in W_1, m = 39 (5m = 195) exits to w = 13 and reaches 1 in 10 shortcut steps, and every m = 7 mod 16 exiting into W_1 satisfies m >= 39 (5m >= 195)."
+    - name: "ouroboros_conjecture_iff_T10_attracts_1_5"
+      informal: "The raw base-10 Ouroboros conjecture (f_10 attraction to {1, 5}) holds if and only if every positive integer reaches {1, 5} under the decimal shortcut map T_10."
+    - name: "confinedMod15_iff_oddIteratesIn012"
+      informal: "A positive orbit avoids the active mod-15 basin G iff every odd iterate lies in {0, 1, 2} mod 15."
+    - name: "decimal_density_zero_P1_and_confined"
+      informal: "Unconditional natural density zero of both ConfinedMod15 and the full predecessor basin P(1) of target 1 under T_10."
+    - name: "T10_mod5_exact_index"
+      informal: "For every natural number n, T_10(n) mod 5 equals the exact mod-5 transition target of stage1Step ((n % 5 * 3) % 5 when n is even, and ((oddDig5 (n % 5) * (n % 5) + 1) * 3) % 5 with n % 10 = oddDig5 (n % 5) when n is odd)."
+    - name: "stationary_laws_exact"
+      informal: "Exact stationary balance equations for pi_5 mod 5 and pi_G mod 15."
+    - name: "unified_moment_contraction_certs"
+      informal: "All-k exponential contraction of the (2*10^8)^k-normalized rounded-up integer envelope stage1Iter k / (2*10^8)^k (decay factor 996423/1000000 for all k and s, backing the paper's 5-state decimal tilted transfer operator) together with cleared classical tilt-1/2 (966/1000) and stationary Syracuse drift ((3^8*5^5*7)^20 < 2^543) integer certificates."
+    - name: "perron_symmetry_exact"
+      informal: "Full 10-residue mod-5 transition classification of T_10 (T_10(10m+r) mod 5 = 0,1,1,0,2,3,3,0,4,1 for r=0..9 and oddDig5 1 = 1), all-k parametric scale conjugacy T_c^k(c*n) = c*T_10^k(n) for every c = 1 mod 10, and row-balance-conditional Perron swap (wOdd0*v3)*v1 = (wEven*v3)*v0 and ratio lock v3 != 0 -> wOdd0*v1 = wEven*v0."
+    - name: "Tc_scale_conjugacy"
+      informal: "For c = 1 mod 10, T_c(c*n) = c * T_10(n)."
+    - name: "Tc_extra_cycles"
+      informal: "Exact kernel-proved minimal-period positive cycles for T_21 (periods 6 at 1 and 4 at 9) and T_31 (periods 5 at 1 and 7 at 5)."
+    - name: "collatz_wielandt_inactive_spectral_radius_lt_56_100"
+      informal: "Five-row integer Collatz-Wielandt super-eigenvector bound on inactive mod-15 residues (implying Syracuse spectral radius < 56/100 on paper)."
+    - name: "T10_shift_five_mul_two_pow"
+      informal: "Exact 5*2^k shift law: T_10^k(n + 5*2^k*q) = T_10^k(n) + 5*T10CycleD(k,n)*q preserving all first k step parities."
+    - name: "T10_sibling_parity_flip"
+      informal: "Shifting n by 5*2^j preserves chart and first j parity bits while flipping the j-th parity bit of T_10."
+    - name: "decimal_coding_bijective_mod_5_pow2"
+      informal: "Complete constructive mod 5*2^k decimal Terras coding bijection: chart plus k-step parity vector determines n mod 5*2^k uniquely and realizes every (c < 5, w : Nat -> Bool)."
+    - name: "decimal_two_odd_product_nonunique"
+      informal: "Carry-induced multiplier non-uniqueness: from chart 0, inputs 10 and 55 both take two odd steps in three iterates yet give distinct multipliers 15 != 45."
+    - name: "decimal_charts_strongly_connected"
+      informal: "Every mod-5 chart reaches every other mod-5 chart in at most 3 steps of T_10."
+    - name: "decimal_unit_gap_classification"
+      informal: "For S >= 1 and balanced decimal multipliers D = 15^n3 * 35^n7 * 9^n9, D < 2^S and 2^S - D = 1 hold iff (S, n3, n7, n9) = (1, 0, 0, 0) or (4, 1, 0, 0)."
+    - name: "decimal_gap_ge_7"
+      informal: "Every non-unit positive gap 2^S - D for D = 15^n3 * 35^n7 * 9^n9 > 1 satisfies 2^S - D >= 7."
+    - name: "five_test_a_controls"
+      informal: "All five Test (a) positive cycle controls with kernel-proved minimal periods (3x-1 at 5 period 3, 3x+5 at 23 period 5, T_391 at 119 period 5, T_11 at 95 period 17, T_161 at 5299 period 11)."
+    - name: "cycle_linear_balance_exact"
+      informal: "For every k and x, 2^k T_C^k(x) = D_k(x) x + B_k(x) and 2^k T_10^k(x) = D_k(x) x + B_k(x), so every positive periodic orbit T^k(x) = x obeys D_k(x) <= 2^k and the exact Diophantine cycle balance (2^k - D_k(x)) x = B_k(x)."
+    - name: "periodic_K5_eq"
+      informal: "Exact mod-5 flow conservation on every periodic decimal shortcut orbit T_10^S(x) = x: n_5 = n_3 + n_7 and T10CycleD S x = balD(n_3, n_7, n_9)."
+    - name: "periodic_orbit_gap_dichotomy"
+      informal: "Complete unconditional decimal shortcut periodic-orbit gap dichotomy: every periodic T_10 orbit with x >= 2 and S >= 1 is either a single 4-step traversal of {5, 13, 20, 10} with 2^S - D = 1 or satisfies 2^S - D >= 7."
+    - name: "wall1_shared_escaping_spine"
+      informal: "For every t_0 >= 2 and j >= 0, every element s_j = 1680 t_j + 1365 of the shared odd-predecessor-free growing spine is divisible by 105, has no odd predecessor under T_C or T_10, and grows geometrically along the index sequence by at least 6/5 (not an orbit escape claim)."
+    - name: "wall2_self_collision_floor"
+      informal: "Cauchy–Schwarz self-collision floor and finite-map fiber collision-energy lower bound: for any g : {0..N-1} -> {0..B-1}, sum_b bucketCount(N,g,b) = N and N^2 <= B * sum_b bucketCount(N,g,b)^2."
+    - name: "wall3_fourier_parseval_barrier"
+      informal: "Exact centered discrete Parseval variance identity over Z/qZ: for every proper nonempty 0/1 indicator ind of weight w, sum_{r<q} (q*ind(r) - w)^2 = q*w*(q - w) > 0."
+    - name: "wall4_padic_blindness"
+      informal: "Scaling by a scalar c coprime to p preserves p-adic divisibility p^k | c*C iff p^k | C."
+    - name: "wall4_period86_witness"
+      informal: "Wall 4 dynamical all-k conjugacy T_c^k(c*n) = c*T_10^k(n), dynamical p-adic orbit blindness (for every p with gcd(c, p) = 1, p^e | T_c^k(c*n) iff p^e | T_10^k(n)), and exact coprime minimal-period-86 witness T_c^86(x_0) = x_0 (with T_c^k(x_0) != x_0 for all 0 < k < 86) for c = 19(2^86 - 15^22), gcd(c, 30) = 1, at x_0 = 5,928,721,731,147,894,631,481,128,205."

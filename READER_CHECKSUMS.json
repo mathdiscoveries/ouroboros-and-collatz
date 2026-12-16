@@ -1,0 +1,30 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, the dossier-era `dossier_code_sha256` equals the shipped `per_file_code_signatures[path].code_sha256`.",
+  "files": [
+    {
+      "path": "OuroborosCollatz/fidelity.json",
+      "source_sha256": "79b9041274fff7f6f00fe9fcd2e85f8693abbd62203528adfdb9dc6ad453de19",
+      "source_lines": 1219,
+      "reader_sha256": "04fece5df8114374175a670c5d10b019d1d30992b990c52e64b8c9f2b7ee7389",
+      "reader_lines": 813,
+      "summary": "standalone reader metadata export; shipped source digests recomputed; reader prose normalized"
+    },
+    {
+      "path": "OuroborosCollatz/receipt.json",
+      "source_sha256": "852b6b610d9525561ea3cd626d0e9f6d4ad20816148d56b949fe2916891964ea",
+      "source_lines": 5079,
+      "reader_sha256": "40d985ac40c9e2523058518528ae8339e8bba741a9479a301fe03b74979abab7",
+      "reader_lines": 4801,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "7cabdbbfccc84051b6a6269d63f7d01cda3020976eeeb468499c27cc2d9bbcc2",
+      "source_lines": 47,
+      "reader_sha256": "ebefe4b74d5f42e53208b06a6a57588ba3a5635841d8f109c47c660c8ba6ce0a",
+      "reader_lines": 49,
+      "summary": "reader checksum note added"
+    }
+  ]
+}

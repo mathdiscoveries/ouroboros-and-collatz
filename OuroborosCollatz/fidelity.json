@@ -1,0 +1,813 @@
+{
+  "schema_version": 2,
+  "target": "OuroborosCollatz",
+  "spec_module": "Challenge",
+  "sources_sha256": "283fe7bc36b62cacbbd02ada8997407d57fdd8af9896b208cd66c3c36d54087e",
+  "scope": "All 46 comparator-spec theorems of Challenge.lean (C01-C46 in the informal mathematical report order, 10 headline theorems marked main), equal 1-to-1 to the 46 public theorems of the library audited in Verify.lean / axioms.out (every other library lemma is private), over 51 comparator-spec definitions, and 142 closed checks in Sanity.lean (22 non-vacuity, 96 definitional, 24 instantiations, at least one for each of the 10 main theorems, one instantiation for each of the 8 theorems C30-C35, C40, C41, and a non-vacuity witness for each of the 3 with hypothesis binders, C30, C40, C41); zero Mathlib, zero sorry outside Challenge.lean, zero native_decide, axioms propext and Quot.sound only, zero Classical.choice. Not formalized here: that the stage1Step envelope bounds the 0.11-moment of actual T_10 orbits (C24 proves only that its mod-5 transition targets are the actual T_10 transitions, and C26 that its weights are cleared upper bounds), so the bits-per-odd-step gloss, the transfer to the paper's M_{11/100} and the T_C 966/1000 rate stay certificate-level; the spectral-radius reading of C30 (Lean proves the five integer Collatz-Wielandt row inequalities; the passage to the inactive Syracuse spectral radius < 56/100, including the 16/15 tail for v >= 5 halvings, is paper-level); the every-base orbit reading of the even-base one-step product drift; the Perron/Hellinger reading of perron_symmetry_exact (unit Hellinger affinity and zero chart-only separation on positive eigenpairs, credited to companion OuroborosTwoWindow; Lean proves only the cleared integer equalities); and either side of C21, which proves only the equivalence of the raw and shortcut forms of the open decimal attraction conjecture.",
+  "external_hypotheses": [],
+  "claims": [
+    {
+      "claim_id": "C01",
+      "is_main": true,
+      "informal_statement": "Exact base-4 / Collatz conjugacy: f_4^(2k)(2y+1) = 2 T_C^k(y) + 1 for all k, y.",
+      "lean_theorem": "OuroborosCollatz.base4_iter_eq_collatz",
+      "lean_statement_sha256": "c63ba794a1b7d3caeeac879dfd95ed676782cc8bda573d69c5a3263c0827cc58",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C02",
+      "is_main": false,
+      "informal_statement": "No odd integer 2y+1 > 1 ever reaches 1 under base-4 iteration f_4.",
+      "lean_theorem": "OuroborosCollatz.base4_no_odd_gt1_reaches_one",
+      "lean_statement_sha256": "1fb8bc7eadefd3ee06bca1ea7fa49b274dce7518117df89c8654cbe6d41fe6fc",
+      "nonvacuous_witness": "OuroborosCollatz.Sanity.base4_no_odd_gt1_reaches_one_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C03",
+      "is_main": false,
+      "informal_statement": "Base-4 universal attraction to $\\{1, 3\\}$ holds if and only if the classical Collatz conjecture holds.",
+      "lean_theorem": "OuroborosCollatz.base4_attracts_1_3_iff_collatz",
+      "lean_statement_sha256": "9782222618a1eebb7336ce5448d1c9429ff0b2ff47bc258fbbc5f88ce4f6f38e",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C04",
+      "is_main": false,
+      "informal_statement": "Every positive integer reaches 1 under f_2.",
+      "lean_theorem": "OuroborosCollatz.base2_universal",
+      "lean_statement_sha256": "794b727ebd335b7fba04ba74a83cdbb3097696187ee27643873d91a0b1f586d1",
+      "nonvacuous_witness": "OuroborosCollatz.Sanity.base2_universal_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C05",
+      "is_main": false,
+      "informal_statement": "Every positive integer reaches 1 under f_5.",
+      "lean_theorem": "OuroborosCollatz.base5_universal",
+      "lean_statement_sha256": "6e9551d70a24ae0d2d7e062404d6649395121b22929b77351703c02ff17f8ead",
+      "nonvacuous_witness": "OuroborosCollatz.Sanity.base5_universal_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C06",
+      "is_main": false,
+      "informal_statement": "When 4 | b and n is odd, f_b(n) = 2 mod 4, forcing a single halving.",
+      "lean_theorem": "OuroborosCollatz.mod4_single_halving",
+      "lean_statement_sha256": "c4f86ddd894aa64e34ad933ab1e5aa0c852099fa9e94125bd5a3899f0c40a7d1",
+      "nonvacuous_witness": "OuroborosCollatz.Sanity.mod4_single_halving_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C07",
+      "is_main": false,
+      "informal_statement": "For every odd base b >= 3 and odd m >= 1, f_b(b*m) = 1.",
+      "lean_theorem": "OuroborosCollatz.odd_base_trapdoor",
+      "lean_statement_sha256": "6eb573f130ffc503da9b739b8dda4b2b0658f9f0b1d6b157f50adf472d69deaa",
+      "nonvacuous_witness": "OuroborosCollatz.Sanity.odd_base_trapdoor_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C08",
+      "is_main": true,
+      "informal_statement": "Uniform odd-digit one-step product drift bound for even bases: for all k >= 2, oddProd(2k) > 2^(2k) and prod_{j<2k} f_{4k}^2(x_j) > prod x_j over one positive representative per odd class mod 4k; for all k >= 3, oddProd(2k+1) > 4^(2k+1) and prod_{j<2k+1} f_{4k+2}(x_j) > 4^(2k+1) * prod x_j (uniform-weight step model, not an orbit divergence theorem).",
+      "lean_theorem": "OuroborosCollatz.even_base_uniform_drift_positive",
+      "lean_statement_sha256": "3df055268145450b3a8ae749fac63ec93bf9d40dda8361eb6adb960ca03c5136",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C09",
+      "is_main": false,
+      "informal_statement": "Exact finite closure of the base-4 (1, 3) and base-10 (1, 5) closed loops.",
+      "lean_theorem": "OuroborosCollatz.loops_close_exact",
+      "lean_statement_sha256": "7683294e320ed35551492e6b0893baa83ac64d6c03f86f726f9e5d3a5430e438",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C10",
+      "is_main": true,
+      "informal_statement": "For every k >= 1, the odd integer 2^(4k+1)-1 > 1 reaches 1 in 4k+2 steps under f_10.",
+      "lean_theorem": "OuroborosCollatz.base10_infinite_odd_in_B1",
+      "lean_statement_sha256": "17f6cfbd7dcfd460a6692b6e80e70fb8a12898005e8cd17d302745ee053b6fc1",
+      "nonvacuous_witness": "OuroborosCollatz.Sanity.base10_infinite_odd_in_B1_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C11",
+      "is_main": false,
+      "informal_statement": "For every natural number x, T_10(x) mod 15 depends only on x mod 30.",
+      "lean_theorem": "OuroborosCollatz.T10_mod15_eq_mod30",
+      "lean_statement_sha256": "dcbf48fb9850a4cbe8dfd51102f7f93b8d2e26145566916adb6297a21f286906",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C12",
+      "is_main": false,
+      "informal_statement": "The active mod-15 set G is forward-invariant under T_10.",
+      "lean_theorem": "OuroborosCollatz.T10_active_invariant",
+      "lean_statement_sha256": "d8cd29aecccad3f80dc46142eb1268d7041967cc961675df1a74913455050f03",
+      "nonvacuous_witness": "OuroborosCollatz.Sanity.T10_active_invariant_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C13",
+      "is_main": false,
+      "informal_statement": "Every k-fold iterate T_10^k preserves membership in the active mod-15 set G.",
+      "lean_theorem": "OuroborosCollatz.T10Iter_active_invariant",
+      "lean_statement_sha256": "b055a3066625c5ca75054c171ef2ed6f4bd6a9909c594235ff4de81ce01267cd",
+      "nonvacuous_witness": "OuroborosCollatz.Sanity.T10Iter_active_invariant_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C14",
+      "is_main": false,
+      "informal_statement": "No orbit starting in the active mod-15 basin G ever reaches 1.",
+      "lean_theorem": "OuroborosCollatz.active_never_reaches_one",
+      "lean_statement_sha256": "f8ee66fb89e2a4866615ef25c18ce42dd61fb1d5c0f8c393d0e9f8b96fd8708b",
+      "nonvacuous_witness": "OuroborosCollatz.Sanity.active_never_reaches_one_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C15",
+      "is_main": false,
+      "informal_statement": "Every natural number enters the bipartite skeleton C_1 union 5Z within at most 3 steps of T_10.",
+      "lean_theorem": "OuroborosCollatz.bipartite_entry_le3",
+      "lean_statement_sha256": "d747727db6b0bcf5c9ffb930982644113db7194af58b2ad2ab1bfeb2dc0060a1",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C16",
+      "is_main": false,
+      "informal_statement": "Every digit-9 odd step lands on 5(9(q+1)) - 4, and 195 is a multiple of 5 reaching 1 in 10 steps of T_10.",
+      "lean_theorem": "OuroborosCollatz.digit9_landing_and_exit_door_195",
+      "lean_statement_sha256": "81343b0c0e9bb4b8523682295bdf21d8129fe2d02a74d9989c2de9d594fd5b41",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C17",
+      "is_main": false,
+      "informal_statement": "For all $k, w \\in \\mathbb{N}$, if $w \\not\\equiv 1 \\pmod 3$, then no $k$-fold iterate of the $C_1$ return map `chartReturnF` reaches $1$.",
+      "lean_theorem": "OuroborosCollatz.chartReturnF_mod3_sterile",
+      "lean_statement_sha256": "3a780f8bfb69f6fa39670a1424f9ff8354e366754ade1a21a9f0dc9b913ce0ee",
+      "nonvacuous_witness": "OuroborosCollatz.Sanity.chartReturnF_mod3_sterile_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C18",
+      "is_main": false,
+      "informal_statement": "For every $w \\ge 1$, `chartReturnF w` equals the exact first-return map of $T_{10}$ from $5w-4 \\in \\mathcal{C}_1$ to $\\mathcal{C}_1 \\sqcup 5\\mathbb{Z}$ within $1 \\le k \\le 4$ steps (all intermediate steps strictly outside $\\mathcal{C}_1 \\sqcup 5\\mathbb{Z}$, landing on $5w'-4$ when `some w'` and on $5\\mathbb{Z}$ when `none`).",
+      "lean_theorem": "OuroborosCollatz.chartReturnF_is_T10_first_return",
+      "lean_statement_sha256": "b0cc3ad0d6bbbbcac4a1e318fa3e750f908a86d8b869f0db6faea63f282d6454",
+      "nonvacuous_witness": "OuroborosCollatz.Sanity.inW1_iff_reaches_one_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C19",
+      "is_main": false,
+      "informal_statement": "For every $w \\ge 1$, $w$ belongs to the pure shrinking tree $W_1$ if and only if some iterate of `chartReturnF` from $w$ reaches $1$.",
+      "lean_theorem": "OuroborosCollatz.inW1_iff_reaches_one",
+      "lean_statement_sha256": "4ea2982c60dd6baa7ee9b6068078bfc4eca91a497cc3379b6cfa2fca7fdd22b6",
+      "nonvacuous_witness": "OuroborosCollatz.Sanity.inW1_iff_reaches_one_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C20",
+      "is_main": true,
+      "informal_statement": "13 lies in W_1, m = 39 (5m = 195) exits to w = 13 and reaches 1 in 10 shortcut steps, and every m = 7 mod 16 exiting into W_1 satisfies m >= 39 (5m >= 195).",
+      "lean_theorem": "OuroborosCollatz.unique_minimal_exit_door_195",
+      "lean_statement_sha256": "51ff1ac5254879f444fb7453cc3a78286ea8b3b047e1dec1df61b4ff121d0bd1",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C21",
+      "is_main": false,
+      "informal_statement": "The raw base-10 Ouroboros conjecture (f_10 attraction to {1, 5}) holds if and only if every positive integer reaches {1, 5} under the decimal shortcut map T_10.",
+      "lean_theorem": "OuroborosCollatz.ouroboros_conjecture_iff_T10_attracts_1_5",
+      "lean_statement_sha256": "277ac92e8ca8d7dbca7b492f687554853f9cfa8464057ee47dad597935cc864a",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C22",
+      "is_main": false,
+      "informal_statement": "A positive orbit avoids the active mod-15 basin G iff every odd iterate lies in {0, 1, 2} mod 15.",
+      "lean_theorem": "OuroborosCollatz.confinedMod15_iff_oddIteratesIn012",
+      "lean_statement_sha256": "c06d6d788f6fcf20e7ae3b3bf33b23b3c2d219f2752bfc79e29b32bc90444787",
+      "nonvacuous_witness": "OuroborosCollatz.Sanity.confinedMod15_iff_oddIteratesIn012_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C23",
+      "is_main": true,
+      "informal_statement": "Both the inactive-confined set `ConfinedMod15` and the full predecessor basin $P(1) = \\{x : \\exists k, T_{10}^k(x) = 1\\}$ have unconditional natural density $0$.",
+      "lean_theorem": "OuroborosCollatz.decimal_density_zero_P1_and_confined",
+      "lean_statement_sha256": "b50008f5da02326770f263110257010c34a5e14747e81e6c3ab12d606314e144",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C24",
+      "is_main": false,
+      "informal_statement": "For every $n \\in \\mathbb{N}$, even $n$ obeys $T_{10}(n) \\bmod 5 = (3(n \\bmod 5)) \\bmod 5$, and odd $n$ obeys $n \\bmod 10 = \\mathrm{oddDig}_5(n \\bmod 5)$ and $T_{10}(n) \\bmod 5 = (3(\\mathrm{oddDig}_5(n \\bmod 5)(n \\bmod 5) + 1)) \\bmod 5$ (proving `stage1Step`'s mod-5 transition targets match actual $T_{10}$ orbits for all $n$).",
+      "lean_theorem": "OuroborosCollatz.T10_mod5_exact_index",
+      "lean_statement_sha256": "d25ca234ae79c349834fde3b6eee69aa9153f90f1aa8502778b724b650ff4147",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C25",
+      "is_main": false,
+      "informal_statement": "Exact stationary balance equations for pi_5 mod 5 and pi_G mod 15.",
+      "lean_theorem": "OuroborosCollatz.stationary_laws_exact",
+      "lean_statement_sha256": "8a2e1df6d38f424564cc78edb811af5dd726edd1035133a3a27a895e2bb11f36",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C26",
+      "is_main": true,
+      "informal_statement": "Exact cleared integer Stage-1 fractional-moment contraction certificates for both $T_C$ (rate $< 966/1000$) and the certified rounded-up $2\\cdot 10^8$-scaled 5-state envelope `stage1Step`/`stage1Iter` for $T_{10}$ (all-$k$ decay rate $996423/10^6$, $2 \\cdot 3^8 \\cdot 5^5 \\cdot 7 < 2^{30}$, and Syracuse drift $(3^8 \\cdot 5^5 \\cdot 7)^{20} < 2^{543}$, i.e. $< -19/100$ bits/odd-step).",
+      "lean_theorem": "OuroborosCollatz.unified_moment_contraction_certs",
+      "lean_statement_sha256": "54356f9844d1b3bc978fdb8c36c1cab2ddf2496a6798db239bd0bc7dce16c3c9",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C27",
+      "is_main": true,
+      "informal_statement": "Full 10-residue mod-5 transition classification of T_10 (T_10(10m+r) mod 5 = 0,1,1,0,2,3,3,0,4,1 for r=0..9 and oddDig5 1 = 1), all-k parametric scale conjugacy T_c^k(c*n) = c*T_10^k(n) for every c = 1 mod 10, and row-balance-conditional Perron swap (wOdd0*v3)*v1 = (wEven*v3)*v0 and ratio lock v3 != 0 -> wOdd0*v1 = wEven*v0.",
+      "lean_theorem": "OuroborosCollatz.perron_symmetry_exact",
+      "lean_statement_sha256": "1bb77878c7d01f5703dc8876cebb764e7a691986c6695ed7dc7a270ef20dd243",
+      "nonvacuous_witness": "OuroborosCollatz.Sanity.perron_symmetry_exact_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C28",
+      "is_main": false,
+      "informal_statement": "For c = 1 mod 10, T_c(c*n) = c * T_10(n).",
+      "lean_theorem": "OuroborosCollatz.Tc_scale_conjugacy",
+      "lean_statement_sha256": "d11f01c16d13d818788d09298ef450933299b8daf9004939882ee6adfcf939b2",
+      "nonvacuous_witness": "OuroborosCollatz.Sanity.Tc_scale_conjugacy_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C29",
+      "is_main": false,
+      "informal_statement": "Exact kernel-proved minimal-period positive cycles for T_21 (periods 6 at 1 and 4 at 9) and T_31 (periods 5 at 1 and 7 at 5).",
+      "lean_theorem": "OuroborosCollatz.Tc_extra_cycles",
+      "lean_statement_sha256": "b652278a9efc9f025d39c64a47ccf0aa4cbc9c1e233153836e50107b4c8b75ac",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C30",
+      "is_main": false,
+      "informal_statement": "For every inactive residue $r \\in \\{0, 1, 2, 4, 8\\} \\pmod{15}$, the positive Collatz–Wielandt vector `cwVec` satisfies $100 \\cdot \\mathrm{syracRow}_{15}(r) < 56 \\cdot 15 \\cdot \\mathrm{cwVec}(r)$ (certifying inactive Syracuse spectral radius $< 56/100$).",
+      "lean_theorem": "OuroborosCollatz.collatz_wielandt_inactive_spectral_radius_lt_56_100",
+      "lean_statement_sha256": "87960d2063b934ebc502eff2da7a2a4afe9a43a8464bf719725575e165977ead",
+      "nonvacuous_witness": "OuroborosCollatz.Sanity.collatz_wielandt_inactive_spectral_radius_lt_56_100_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C31",
+      "is_main": false,
+      "informal_statement": "Exact 5*2^k shift law: T_10^k(n + 5*2^k*q) = T_10^k(n) + 5*T10CycleD(k,n)*q preserving all first k step parities.",
+      "lean_theorem": "OuroborosCollatz.T10_shift_five_mul_two_pow",
+      "lean_statement_sha256": "4de16233e19394fd461cf737e02487389cafa426079bf2505f18400b0bb35b86",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C32",
+      "is_main": false,
+      "informal_statement": "Shifting n by 5*2^j preserves chart and first j parity bits while flipping the j-th parity bit of T_10.",
+      "lean_theorem": "OuroborosCollatz.T10_sibling_parity_flip",
+      "lean_statement_sha256": "9f6fd4c257f120d89897e945e84409f81454a6af5389e21465f1626bcb6b7029",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C33",
+      "is_main": false,
+      "informal_statement": "Complete constructive mod 5*2^k decimal Terras coding bijection: chart plus k-step parity vector determines n mod 5*2^k uniquely and realizes every (c < 5, w : Nat -> Bool).",
+      "lean_theorem": "OuroborosCollatz.decimal_coding_bijective_mod_5_pow2",
+      "lean_statement_sha256": "f350c45adf7ab79f968af9b40120000638c23f1aa8cde06f1fe29a573fad1805",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C34",
+      "is_main": false,
+      "informal_statement": "Carry-induced multiplier non-uniqueness: from chart 0, inputs 10 and 55 both take two odd steps in three iterates yet give distinct multipliers 15 != 45.",
+      "lean_theorem": "OuroborosCollatz.decimal_two_odd_product_nonunique",
+      "lean_statement_sha256": "07353f1018d686fb4ba2254d41e7125bf293fb91f10a974db903fb63a19ef3ec",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C35",
+      "is_main": false,
+      "informal_statement": "Every mod-5 chart reaches every other mod-5 chart in at most 3 steps of T_10.",
+      "lean_theorem": "OuroborosCollatz.decimal_charts_strongly_connected",
+      "lean_statement_sha256": "e357f3a6604ff2b51a3bb5d669c43f367b6181d7985ee394fa72791a5debac86",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C36",
+      "is_main": true,
+      "informal_statement": "For S >= 1 and balanced decimal multipliers D = 15^n3 * 35^n7 * 9^n9, D < 2^S and 2^S - D = 1 hold iff (S, n3, n7, n9) = (1, 0, 0, 0) or (4, 1, 0, 0).",
+      "lean_theorem": "OuroborosCollatz.decimal_unit_gap_classification",
+      "lean_statement_sha256": "f0f5341984da371c1d4e70fd9faeb5e801fc95f9c0319208863e82426950bb6f",
+      "nonvacuous_witness": "OuroborosCollatz.Sanity.decimal_unit_gap_classification_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C37",
+      "is_main": false,
+      "informal_statement": "Every non-unit positive gap 2^S - D for D = 15^n3 * 35^n7 * 9^n9 > 1 satisfies 2^S - D >= 7.",
+      "lean_theorem": "OuroborosCollatz.decimal_gap_ge_7",
+      "lean_statement_sha256": "c9f60b9ec31a926fbbe1a531aa7dedf246e80928b243576fc42f2fb33ce95f03",
+      "nonvacuous_witness": "OuroborosCollatz.Sanity.decimal_gap_ge_7_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C38",
+      "is_main": false,
+      "informal_statement": "All five Test (a) positive cycle controls with kernel-proved minimal periods (3x-1 at 5 period 3, 3x+5 at 23 period 5, T_391 at 119 period 5, T_11 at 95 period 17, T_161 at 5299 period 11).",
+      "lean_theorem": "OuroborosCollatz.five_test_a_controls",
+      "lean_statement_sha256": "54e5584eb6f0336288bb1c597586bbe2003fe0eb80a849e74984fbc3539672bd",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C39",
+      "is_main": false,
+      "informal_statement": "For every k and x, 2^k T_C^k(x) = D_k(x) x + B_k(x) and 2^k T_10^k(x) = D_k(x) x + B_k(x), so every positive periodic orbit T^k(x) = x obeys D_k(x) <= 2^k and the exact Diophantine cycle balance (2^k - D_k(x)) x = B_k(x).",
+      "lean_theorem": "OuroborosCollatz.cycle_linear_balance_exact",
+      "lean_statement_sha256": "ca76ec408f59b2c2f783ed991b47c7f33e4b258c64a938d8c687f9aa13fbcc74",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C40",
+      "is_main": false,
+      "informal_statement": "Exact mod-5 flow conservation on every periodic decimal shortcut orbit T_10^S(x) = x: n_5 = n_3 + n_7 and T10CycleD S x = balD(n_3, n_7, n_9).",
+      "lean_theorem": "OuroborosCollatz.periodic_K5_eq",
+      "lean_statement_sha256": "be3a71b8037eba93574925e51aaa11a242b7182e8a886d252b625f3599183344",
+      "nonvacuous_witness": "OuroborosCollatz.Sanity.periodic_K5_eq_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C41",
+      "is_main": false,
+      "informal_statement": "Complete unconditional decimal shortcut periodic-orbit gap dichotomy: every periodic T_10 orbit with x >= 2 and S >= 1 is either a single 4-step traversal of {5, 13, 20, 10} with 2^S - D = 1 or satisfies 2^S - D >= 7.",
+      "lean_theorem": "OuroborosCollatz.periodic_orbit_gap_dichotomy",
+      "lean_statement_sha256": "5cb73c8aed827b781d656e198e07b663a8bf3e0a7d10949f5253e5d69c43f1fd",
+      "nonvacuous_witness": "OuroborosCollatz.Sanity.periodic_orbit_gap_dichotomy_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C42",
+      "is_main": true,
+      "informal_statement": "For every t_0 >= 2 and j >= 0, every element s_j = 1680 t_j + 1365 of the shared odd-predecessor-free growing spine is divisible by 105, has no odd predecessor under T_C or T_10, and grows geometrically along the index sequence by at least 6/5 (not an orbit escape claim).",
+      "lean_theorem": "OuroborosCollatz.wall1_shared_escaping_spine",
+      "lean_statement_sha256": "d8376ef2e898f8d247653cec0c3c7c6121d7585e995fc7ebfff8e29101c92b86",
+      "nonvacuous_witness": "OuroborosCollatz.Sanity.wall1_shared_escaping_spine_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C43",
+      "is_main": false,
+      "informal_statement": "Cauchy–Schwarz self-collision floor and finite-map fiber collision-energy lower bound: for any g : {0..N-1} -> {0..B-1}, sum_b bucketCount(N,g,b) = N and N^2 <= B * sum_b bucketCount(N,g,b)^2.",
+      "lean_theorem": "OuroborosCollatz.wall2_self_collision_floor",
+      "lean_statement_sha256": "21e21490c2781f6e10a756186c75726f9c3fe14c9d4092c43153b07719275c4f",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C44",
+      "is_main": false,
+      "informal_statement": "Exact centered discrete Parseval variance identity over Z/qZ: for every proper nonempty 0/1 indicator ind of weight w, sum_{r<q} (q*ind(r) - w)^2 = q*w*(q - w) > 0.",
+      "lean_theorem": "OuroborosCollatz.wall3_fourier_parseval_barrier",
+      "lean_statement_sha256": "d9da772dd0cbe4457011c117b950b5be7ec811df618faccb7900e7afd2c20f73",
+      "nonvacuous_witness": "OuroborosCollatz.Sanity.wall3_fourier_parseval_barrier_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C45",
+      "is_main": false,
+      "informal_statement": "Scaling by a scalar c coprime to p preserves p-adic divisibility p^k | c*C iff p^k | C.",
+      "lean_theorem": "OuroborosCollatz.wall4_padic_blindness",
+      "lean_statement_sha256": "18c83f0ca83e7fd1ed893277820662cc61924da83404cb69d2cd1b31dba22751",
+      "nonvacuous_witness": "OuroborosCollatz.Sanity.wall4_padic_blindness_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    },
+    {
+      "claim_id": "C46",
+      "is_main": true,
+      "informal_statement": "Wall 4 dynamical all-k conjugacy T_c^k(c*n) = c*T_10^k(n), dynamical p-adic orbit blindness (for every p with gcd(c, p) = 1, p^e | T_c^k(c*n) iff p^e | T_10^k(n)), and exact coprime minimal-period-86 witness T_c^86(x_0) = x_0 (with T_c^k(x_0) != x_0 for all 0 < k < 86) for c = 19(2^86 - 15^22), gcd(c, 30) = 1, at x_0 = 5,928,721,731,147,894,631,481,128,205.",
+      "lean_theorem": "OuroborosCollatz.wall4_period86_witness",
+      "lean_statement_sha256": "c00d6bf9869d078d5c57d8fc1f98d97a44ae4ffbd4de121c77a28040ca77c344",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "kind": "division_operator",
+      "declaration": "OuroborosCollatz.T10",
+      "justification": "n / 2 only on the even branch (exact); odd branch halves d n + 1 with d = n % 10 odd, which is even, so the floor is exact."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "OuroborosCollatz.T10c",
+      "justification": "Even branch exact; odd branch halves d n + c, exact for odd c, and every compared use has odd c (c % 10 = 1, 21, 31, 391, 11, 161, witnessC)."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "OuroborosCollatz.T3c",
+      "justification": "Even branch exact; odd branch halves 3 n + c, exact for the only compared value c = 5."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "OuroborosCollatz.T3m1",
+      "justification": "Even branch exact; odd branch halves 3 n - 1, even for odd n, exact."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "OuroborosCollatz.chartReturnF",
+      "justification": "Every division is exact under its branch guard: w % 2 = 1 gives (w+1)/2 exact; w % 8 = 0 gives 9w/8 exact; w % 16 = 4 gives (w+12)/16 exact. No floor is ever taken."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "OuroborosCollatz.collatzShortcut",
+      "justification": "Even branch exact; odd branch halves 3 n + 1, even for odd n, exact."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "OuroborosCollatz.fBase",
+      "justification": "n / 2 only on the even branch, exact; the odd branch has no division."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "OuroborosCollatz.spineT",
+      "justification": "floor(3 t / 2) is the intended spine recursion (prose t_j); the compared claim holds for the floored sequence as defined, replayed in Python. Challenge.lean line 104: (3 * spineT t0 j) / 2 intentionally computes floor(3 t_j / 2)."
+    },
+    {
+      "kind": "division_operator",
+      "declaration": "OuroborosCollatz.unique_minimal_exit_door_195",
+      "justification": "(5*39+13)/16 = 208/16 = 13 is exact. In the last conjunct, m % 16 = 7 gives 5m+13 = 16(5q+3) for m = 16q+7, so (5m+13)/16 is exact under the explicit hypothesis."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.OddIteratesIn012",
+      "justification": "% 2 = 1 is the oddness test and % 15 in {0, 1, 2} is the intended mod-15 residue condition."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.T10",
+      "justification": "n % 2 is the parity test and n % 10 the last decimal digit, exactly as intended; Nat has no negative residues."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.T10_mod5_exact_index",
+      "justification": "n % 2 is the parity test, n % 10 the last decimal digit and every % 5 the residue class mod 5 (the stage1Step state index); all moduli are nonzero literals and Nat has no negative residues. Python checks every n < 10^6."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.T10c",
+      "justification": "n % 2 parity and n % 10 last digit, as intended."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.T3c",
+      "justification": "n % 2 is the parity test, as intended."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.T3m1",
+      "justification": "n % 2 is the parity test, as intended."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.Tc_scale_conjugacy",
+      "justification": "c % 10 = 1 is the intended congruence c = 1 mod 10."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.base10_infinite_odd_in_B1",
+      "justification": "(2^(4k+1) - 1) % 2 = 1 is the intended oddness assertion."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.chartReturnF",
+      "justification": "w % 2, w % 8 and w % 16 are the intended residue tests selecting the odd, 8 | w and 16k+4 branches of the C_1 return map."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.chartReturnF_is_T10_first_return",
+      "justification": "T10Iter k (5 * w - 4) % 5 = 0 is the intended \"lands in 5Z\" test, and the % 5 inside inBipartiteSkeleton is the intended C_1 u 5Z membership test; the modulus is the nonzero literal 5."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.chartReturnF_mod3_sterile",
+      "justification": "w % 3 != 1 is the intended congruence hypothesis w not = 1 mod 3."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.collatzShortcut",
+      "justification": "Parity test, as intended."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.digit9_landing_and_exit_door_195",
+      "justification": "195 % 5 = 0 is the intended divisibility 5 | 195."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.even_base_uniform_drift_positive",
+      "justification": "x j % (4*k) = 2*j+1 and x j % (4*k+2) = 2*j+1 state the congruence x_j = 2j+1 (mod b) with nonzero modulus (b >= 8, b >= 14 under the guards) and residue 2j+1 < b for j in range, so the condition is the intended odd leading-digit class, never degenerate; satisfiable by x_j = 2j+1 (Sanity inst_even_base_uniform_drift)."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.fBase",
+      "justification": "n % 2 parity and n % b base digit. b = 0 gives n % 0 = n, but every compared use has b in {2, 4, 5, 10}, b % 4 = 0 (b = 0 allowed: n n + 1 = 2 mod 4 still holds for odd n), or b odd."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.inBipartiteSkeleton",
+      "justification": "n % 5 in {0, 1} is the intended residue test."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.isActiveMod15",
+      "justification": "n % 15 selects the intended class set G."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.mod4_single_halving",
+      "justification": "b % 4 = 0, n % 2 = 1 and f_b(n) % 4 = 2 are the intended congruences."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.oddDig5",
+      "justification": "s % 5 indexes the odd digit with that residue, as intended."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.odd_base_trapdoor",
+      "justification": "b % 2 = 1 and m % 2 = 1 are the intended oddness hypotheses."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.perron_symmetry_exact",
+      "justification": "T10 (10*m + r) % 5 with modulus 5 reads off the chart digit class of the image, the intended transition law, for all ten residues r = 0..9 (T10(10m) = 5m, T10(10m+1) = 5m+1, T10(10m+2) = 5m+1, T10(10m+3) = 15m+5, T10(10m+4) = 5m+2, T10(10m+5) = 25m+13, T10(10m+6) = 5m+3, T10(10m+7) = 35m+25, T10(10m+8) = 5m+4, T10(10m+9) = 45m+41); the modulus is a nonzero literal and Python checks every law for m < 200000."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.pi15Num",
+      "justification": "r % 15 indexes the stationary weights, total on all Nat inputs."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.pi5Num",
+      "justification": "s % 5 indexes the stationary weights, total on all Nat inputs."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.stage1H",
+      "justification": "s % 5 indexes the certificate table, as intended."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.stage1Step",
+      "justification": "Indices s*3 % 5 and (oddDig5 s * s + 1)*3 % 5 reduce the digit transition into Fin 5 (modulus 5 is nonzero); they are the same residue maps the earlier one-step certificate stated inline, and Python reproduces stage1Step with them."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.stage1Vec",
+      "justification": "s % 5 indexes the certificate vector, as intended."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.stationary_laws_exact",
+      "justification": "s * 3 % 5 and r * 8 % 15 are the residue images under 2^-1 mod 5 / 15; all inputs are < 5 or < 15."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.unique_minimal_exit_door_195",
+      "justification": "39 % 16 = 7, w % 5 = 3 and m % 16 = 7 are the intended residue conditions of the report."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.wall1_shared_escaping_spine",
+      "justification": "s_j % 105 = 0 and n % 2 = 1 are the intended divisibility and oddness."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.wall4_period86_witness",
+      "justification": "witnessC % 10 = 1 is the intended congruence."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OuroborosCollatz.InW1",
+      "justification": "Challenge.lean line 169: InW1 constructors use 2 * u - 1 and 16 * u - 12 on Nat. Every member satisfies InW1 u -> 1 <= u (base case 1, and both lifts preserve >= 1), so 2u - 1 >= 1 and 16u - 12 >= 4: neither subtraction truncates."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OuroborosCollatz.InW1.below.evenLift",
+      "justification": "InW1 constructors use 2*u - 1 and 16*u - 12 on Nat. Starting from InW1 1 every member satisfies 1 <= u, so 2u - 1 >= 1 and 16u - 12 >= 4 never truncate; the generated tree is exactly the report's W_1. This entry covers the auto-generated recursor/below form of the same constructor terms."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OuroborosCollatz.InW1.below.oddLift",
+      "justification": "InW1 constructors use 2*u - 1 and 16*u - 12 on Nat. Starting from InW1 1 every member satisfies 1 <= u, so 2u - 1 >= 1 and 16u - 12 >= 4 never truncate; the generated tree is exactly the report's W_1. This entry covers the auto-generated recursor/below form of the same constructor terms."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OuroborosCollatz.InW1.below.rec",
+      "justification": "InW1 constructors use 2*u - 1 and 16*u - 12 on Nat. Starting from InW1 1 every member satisfies 1 <= u, so 2u - 1 >= 1 and 16u - 12 >= 4 never truncate; the generated tree is exactly the report's W_1. This entry covers the auto-generated recursor/below form of the same constructor terms."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OuroborosCollatz.InW1.evenLift",
+      "justification": "InW1 constructors use 2*u - 1 and 16*u - 12 on Nat. Starting from InW1 1 every member satisfies 1 <= u, so 2u - 1 >= 1 and 16u - 12 >= 4 never truncate; the generated tree is exactly the report's W_1. This entry covers the auto-generated recursor/below form of the same constructor terms."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OuroborosCollatz.InW1.oddLift",
+      "justification": "InW1 constructors use 2*u - 1 and 16*u - 12 on Nat. Starting from InW1 1 every member satisfies 1 <= u, so 2u - 1 >= 1 and 16u - 12 >= 4 never truncate; the generated tree is exactly the report's W_1. This entry covers the auto-generated recursor/below form of the same constructor terms."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OuroborosCollatz.InW1.rec",
+      "justification": "InW1 constructors use 2*u - 1 and 16*u - 12 on Nat. Starting from InW1 1 every member satisfies 1 <= u, so 2u - 1 >= 1 and 16u - 12 >= 4 never truncate; the generated tree is exactly the report's W_1. This entry covers the auto-generated recursor/below form of the same constructor terms."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OuroborosCollatz.T3m1",
+      "justification": "3 n - 1 is evaluated only for odd n >= 1, where 3 n >= 3, so no clamp."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OuroborosCollatz.base10_infinite_odd_in_B1",
+      "justification": "2^(4k+1) >= 32 for k >= 1, so 2^(4k+1) - 1 never clamps."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OuroborosCollatz.chartReturnF_is_T10_first_return",
+      "justification": "Challenge.lean line 299: 5 * w - 4 is inert under the hypothesis 1 <= w (5w >= 5), and 5 * w' - 4 is inert because chartReturnF returns w' >= 1 on every some branch for w >= 1 ((w+1)/2 >= 1, 9w/8 >= 9, (w+12)/16 >= 1). Python checks every w < 200000."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OuroborosCollatz.cycle_linear_balance_exact",
+      "justification": "Challenge.lean lines 413 and 415: 2 ^ k - collatzCycleD k x and 2 ^ k - T10CycleD k x appear only in the right conjunct of a conjunction whose left conjunct is D_k(x) <= 2^k under the same hypotheses (x >= 1, T^k(x) = x), so the subtraction is the true nonnegative gap and the identity (2^k - D) x = B is the intended Diophantine cycle balance. Python replays it on every periodic point x < 10^5, k <= 120."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OuroborosCollatz.decimal_gap_ge_7",
+      "justification": "Hypothesis 2^S - D > 1 is false whenever the subtraction clamps (D >= 2^S), so it forces 2^S > D + 1 and the conclusion is about the true gap."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OuroborosCollatz.decimal_unit_gap_classification",
+      "justification": "The left side conjoins D < 2^S, so 2^S - D is the true positive gap."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OuroborosCollatz.digit9_landing_and_exit_door_195",
+      "justification": "5 (9 (k + 1)) >= 45 > 4, so - 4 never clamps."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OuroborosCollatz.unified_moment_contraction_certs",
+      "justification": "Closed literal 8 * 966 * 966 - 4 * 1000000 = 3465248 > 0, no clamp."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OuroborosCollatz.wall3_fourier_parseval_barrier",
+      "justification": "With sum ind^2 = W and 0 < W < q, q W >= W^2 and q - W > 0, so neither subtraction clamps."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OuroborosCollatz.witnessC",
+      "justification": "2^86 = 77371252455336267181195264 > 15^22 = 74818276426792144775390625, checked exactly, so the difference is the true positive integer."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.T10_mod15_eq_mod30",
+      "justification": "x % 30 reduces the input to its class mod 30 and every % 15 is the residue mod 15 of the image; both moduli are nonzero literals and Nat has no negative residues, so the statement is the intended \"T_10 mod 15 depends only on x mod 30\". Python checks every residue symbolically and x < 300000."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.T10Iter_active_invariant",
+      "justification": "The statement has no % of its own; the residue test is the % 15 inside isActiveMod15 (signed under isActiveMod15), the intended membership x mod 15 in G. Recorded so both promoted comparator theorems carry a sign-off."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "OuroborosCollatz.periodic_orbit_gap_dichotomy",
+      "justification": "2 ^ S - T10CycleD S x (Challenge.lean:478-479) is never read truncated. In the first disjunct, 2 ^ S - D = 1 in Nat forces 2 ^ S = D + 1, because a truncated subtraction would give 0, not 1 (on the cycle D_4 = 15 < 16). In the second disjunct D < 2 ^ S is conjoined, so 2 ^ S - D is the true positive integer gap and 7 <= gap is the intended Q >= 7. Python replay x < 20000, S < 25 agrees."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.collatz_wielandt_inactive_spectral_radius_lt_56_100",
+      "justification": "No % of its own beyond those inside cwVec, syracMod15 and isActiveMod15 (each signed); r ranges over Fin 15, so r.val is its own residue. Recorded so the new comparator theorem carries a sign-off."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.T10_shift_five_mul_two_pow",
+      "justification": "Only % 2 parity tests on T10 iterates (nonzero literal modulus, Nat residues 0/1), the intended parity agreement."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.T10_sibling_parity_flip",
+      "justification": "Only % 2 parity tests; the flip is T10Iter j (n + 5 * 2^j) % 2 != T10Iter j n % 2, the intended parity flip."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.decimal_coding_bijective_mod_5_pow2",
+      "justification": "n % 5 is the chart, % 2 the parity bit, and % (5 * 2 ^ k) has modulus >= 5, never zero; the intended residue-class coding."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.decimal_two_odd_product_nonunique",
+      "justification": "Closed numerals: 10 % 5 = 55 % 5 = 0 and % 2 parity bits of concrete iterates, all decided by the kernel."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.decimal_charts_strongly_connected",
+      "justification": "n % 5 and T10Iter k n % 5 are mod-5 charts with a nonzero literal modulus; the intended chart index."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.cwVec",
+      "justification": "match r % 15 selects the residue class mod 15 (nonzero literal), the intended dependence on r mod 15 only."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.syracMod15",
+      "justification": "% 15 with nonzero literal modulus; 8 is the inverse of 2 mod 15, so (d r + 1) 8^v % 15 is the residue of (d r + 1) / 2^v whenever 2^v divides d r + 1, which is the intended next-odd residue."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "OuroborosCollatz.orbitDigitCount",
+      "justification": "Beyond the packet (static scan of Challenge.lean:66): x % 10 = d is the last decimal digit test, nonzero literal modulus."
+    }
+  ],
+  "shipped_source_files": 10
+}
