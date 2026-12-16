@@ -26,14 +26,51 @@
     "MSC 2020: 37P99"
   ],
   "related_identifiers": [
-    {"identifier": "https://doi.org/10.5281/zenodo.24673248", "relation": "references", "scheme": "doi"},
-    {"identifier": "https://doi.org/10.5281/zenodo.25102049", "relation": "references", "scheme": "doi"},
-    {"identifier": "https://doi.org/10.5281/zenodo.24758732", "relation": "references", "scheme": "doi"},
-    {"identifier": "https://doi.org/10.1017/fmp.2022.8", "relation": "references", "scheme": "doi"},
-    {"identifier": "https://doi.org/10.1080/00029890.1985.11971528", "relation": "references", "scheme": "doi"},
-    {"identifier": "https://doi.org/10.4064/aa-30-3-241-252", "relation": "references", "scheme": "doi"},
-    {"identifier": "https://doi.org/10.4007/annals.2013.177.2.4", "relation": "references", "scheme": "doi"},
-    {"identifier": "https://doi.org/10.1007/s11227-025-07337-0", "relation": "references", "scheme": "doi"}
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.25275581",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.24673248",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.25102049",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.24758732",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://doi.org/10.1017/fmp.2022.8",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://doi.org/10.1080/00029890.1985.11971528",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://doi.org/10.4064/aa-30-3-241-252",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://doi.org/10.4007/annals.2013.177.2.4",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/s11227-025-07337-0",
+      "relation": "references",
+      "scheme": "doi"
+    }
   ],
   "notes": "Unrefereed. Generated and checked by AI systems."
 }

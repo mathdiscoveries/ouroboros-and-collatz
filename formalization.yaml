@@ -35,12 +35,12 @@ sources:
   - title: "Ouroboros and Collatz: One Rule, Bases 4 and 10, and the Structural Limits of Descent and Cycle Exclusion"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/ouroboros-and-collatz"
+    id: "https://doi.org/10.5281/zenodo.25275581"
     type: paper
-    location: "https://mathdiscoveries.org/results/ouroboros-and-collatz"
+    location: "https://doi.org/10.5281/zenodo.25275581"
     relationship: formalizes
     author_endorsement: participated
-    note: "Unified synthesis preprint and interactive archive combining the 46 pure-kernel Lean 4 structural theorems in this package with results from nine companion external archives (3,783 companion Lean 4 declarations across the broader corpus). Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+    note: "Unified synthesis preprint and interactive archive combining the 46 pure-kernel Lean 4 structural theorems in this package with results from nine companion external archives (3,783 companion Lean 4 declarations across the broader corpus). Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/ouroboros-and-collatz."
   - title: "The Ouroboros Conjecture: Last-Digit Collatz Dynamics Across Bases"
     authors:
       - "Tyler B. Hughes"
