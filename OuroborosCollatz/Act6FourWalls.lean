@@ -290,9 +290,10 @@ private theorem sumInt_parseval_aux (m q w : Nat) (ind : Nat → Nat)
     For any modulus `q ≥ 2` and 0/1 indicator `ind : Nat → Nat` (`ind r ∈ {0, 1}`)
     with `w = sumNat q ind` satisfying `0 < w < q`:
     1. `∑_{r < q} (ind r)^2 = w` and `q * w - w^2 = w * (q - w) > 0`;
-    2. Exact centered discrete Parseval identity over `ℤ/qℤ`:
-       `∑_{r < q} (q * ind r - w)^2 = q * w * (q - w) > 0`, proving strictly
-       positive non-DC Fourier energy for every proper nonempty residue set. -/
+    2. Exact centered integer variance identity over `ℤ/qℤ`:
+       `∑_{r < q} (q * ind r - w)^2 = q * w * (q - w) > 0` (interpreted at the paper level
+       via discrete Parseval as strictly positive non-DC Fourier energy for every proper
+       nonempty residue set). -/
 public theorem wall3_fourier_parseval_barrier (q : Nat) (ind : Nat → Nat)
     (hind : ∀ r, r < q → ind r = 0 ∨ ind r = 1)
     (hw_pos : 0 < sumNat q ind) (hw_lt : sumNat q ind < q) :

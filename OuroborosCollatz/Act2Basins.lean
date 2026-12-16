@@ -361,12 +361,13 @@ private theorem reaches_one_imp_inW1 (k : Nat) {w : Nat} (hw : 1 ≤ w)
           · simp only [h1, h2, h3, ↓reduceIte] at hF
             simp at hF
 
-/-- Act II companion result: `chartReturnF` is the exact first-return map of `T_10` on
-    the bipartite skeleton `C_1 ⊔ 5ℤ`: for every `w ≥ 1`, starting at `5 * w - 4 ∈ C_1`,
-    if `chartReturnF w = some w'` then `T10Iter k (5 * w - 4) = 5 * w' - 4` for an exact
-    first-return time `1 ≤ k ≤ 4` (with all intermediate iterates strictly outside `C_1 ⊔ 5ℤ`),
-    and if `chartReturnF w = none` then `T10Iter k (5 * w - 4) % 5 = 0` at the exact first
-    hitting time `1 ≤ k ≤ 4` of `5ℤ`. -/
+/-- Act II companion result: `chartReturnF` is the partial `C_1` first-return map of `T_10`
+    with respect to the bipartite skeleton `C_1 ⊔ 5ℤ`: for every `w ≥ 1`, starting at
+    `5 * w - 4 ∈ C_1`, if `chartReturnF w = some w'` then `T10Iter k (5 * w - 4) = 5 * w' - 4`
+    for an exact first-return time `1 ≤ k ≤ 4` (with all intermediate iterates strictly outside
+    `C_1 ⊔ 5ℤ`), and if `chartReturnF w = none` then `T10Iter k (5 * w - 4) % 5 = 0` at the
+    exact first hitting time `1 ≤ k ≤ 4` of `5ℤ` (leaving the landing multiple of `5`
+    unspecified). -/
 public theorem chartReturnF_is_T10_first_return (w : Nat) (hw : 1 ≤ w) :
     match chartReturnF w with
     | some w' =>

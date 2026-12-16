@@ -214,7 +214,8 @@ public def chartReturnFIter : Nat → Nat → Option Nat
       | none => none
       | some w' => chartReturnFIter k w'
 
-/-- Pure shrinking tree `W_1 ⊂ C_1` generated from `1` by `u ↦ 2u - 1` and `u ↦ 16u - 12`. -/
+/-- Pure shrinking tree `W_1` in `C_1` chart coordinates `w ≥ 1` (corresponding to orbit
+    values `5w - 4 ∈ C_1`), generated from `1` by `u ↦ 2u - 1` and `u ↦ 16u - 12`. -/
 public inductive InW1 : Nat → Prop
   | one : InW1 1
   | oddLift {u : Nat} : InW1 u → InW1 (2 * u - 1)

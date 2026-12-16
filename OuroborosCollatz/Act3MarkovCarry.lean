@@ -452,8 +452,9 @@ private theorem minimal_period_T10c (c p x : Nat) (hp : p ≥ 1)
     exact noHitT10c_sound c x (p - 1) (T10c c x) hmin j (by omega)
 
 /-- Act IV companion result (Explicit extra positive cycles of `T_21` and `T_31` with
-    kernel-proved minimal periods `6, 4, 5, 7`, showing two-window `T_c` bounds cannot
-    distinguish universal attraction from extra cycles). -/
+    kernel-proved minimal periods `6, 4, 5, 7`, all outside the conjugate scaled sublattice
+    `cℕ`; any broader two-window strategy interpretation belongs to the companion paper
+    and its hypotheses rather than this finite witness theorem). -/
 public theorem Tc_extra_cycles :
     (T10cIter 21 6 1 = 1 ∧ ∀ k, 0 < k → k < 6 → T10cIter 21 k 1 ≠ 1) ∧
     (T10cIter 21 4 9 = 9 ∧ ∀ k, 0 < k → k < 4 → T10cIter 21 k 9 ≠ 9) ∧

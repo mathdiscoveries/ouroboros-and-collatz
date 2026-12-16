@@ -3,18 +3,578 @@
   "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, the dossier-era `dossier_code_sha256` equals the shipped `per_file_code_signatures[path].code_sha256`.",
   "files": [
     {
+      "path": "OuroborosCollatz/Act2Basins.lean",
+      "source_sha256": "4f23c4e4228b4ccd2dce195f57cbc50ca7eddcb819a97474180e7a0aab6d346d",
+      "source_lines": 594,
+      "reader_sha256": "4f23c4e4228b4ccd2dce195f57cbc50ca7eddcb819a97474180e7a0aab6d346d",
+      "reader_lines": 594,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "351c8f03e1007d8d1858aeba9187ccd299ff926ea73e8737d1c21abc7ea5efa0",
+      "dossier_code_sha256": "3419337b6f8114b569df15a7bafc52409f06c2750a01ad396fc91c93846e8f1a",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ],
+        [
+          78,
+          false,
+          "decl_doc"
+        ],
+        [
+          88,
+          false,
+          "decl_doc"
+        ],
+        [
+          93,
+          false,
+          "decl_doc"
+        ],
+        [
+          101,
+          false,
+          "decl_doc"
+        ],
+        [
+          171,
+          false,
+          "decl_doc"
+        ],
+        [
+          196,
+          false,
+          "decl_doc"
+        ],
+        [
+          218,
+          false,
+          "decl_doc"
+        ],
+        [
+          294,
+          false,
+          "decl_doc"
+        ],
+        [
+          395,
+          false,
+          "decl_doc"
+        ],
+        [
+          398,
+          false,
+          "decl_doc"
+        ],
+        [
+          489,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "OuroborosCollatz/Act3MarkovCarry.lean",
+      "source_sha256": "ceb3ae1459d3ab018c85b254afdc7882ff238a350e8fc283eacdafa44022a12b",
+      "source_lines": 723,
+      "reader_sha256": "ceb3ae1459d3ab018c85b254afdc7882ff238a350e8fc283eacdafa44022a12b",
+      "reader_lines": 723,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "bfde385e443ca058f1e51d067cbfacc7ad1accc2bd45a7e1604b3fb02a582a76",
+      "dossier_code_sha256": "e1c769906e783274ec6c2c0608a43b4a9ba04a77cb11cd245b6418c2a1594642",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ],
+        [
+          80,
+          false,
+          "decl_doc"
+        ],
+        [
+          87,
+          false,
+          "decl_doc"
+        ],
+        [
+          94,
+          false,
+          "decl_doc"
+        ],
+        [
+          97,
+          false,
+          "decl_doc"
+        ],
+        [
+          100,
+          false,
+          "decl_doc"
+        ],
+        [
+          177,
+          false,
+          "decl_doc"
+        ],
+        [
+          197,
+          false,
+          "decl_doc"
+        ],
+        [
+          227,
+          false,
+          "decl_doc"
+        ],
+        [
+          348,
+          false,
+          "decl_doc"
+        ],
+        [
+          357,
+          false,
+          "decl_doc"
+        ],
+        [
+          365,
+          false,
+          "decl_doc"
+        ],
+        [
+          367,
+          false,
+          "decl_doc"
+        ],
+        [
+          372,
+          false,
+          "decl_doc"
+        ],
+        [
+          412,
+          false,
+          "decl_doc"
+        ],
+        [
+          445,
+          false,
+          "decl_doc"
+        ],
+        [
+          456,
+          false,
+          "decl_doc"
+        ],
+        [
+          564,
+          false,
+          "decl_doc"
+        ],
+        [
+          570,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "OuroborosCollatz/Act6FourWalls.lean",
+      "source_sha256": "0d93937b5051861bdb3df499bed86515ac15fb83d8d1e100eb66a7c89b22dddc",
+      "source_lines": 506,
+      "reader_sha256": "0d93937b5051861bdb3df499bed86515ac15fb83d8d1e100eb66a7c89b22dddc",
+      "reader_lines": 506,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "4c02518b06c4eeaa1e3ade3db75484776e2a6c6865e78880dc5e025de18d89d6",
+      "dossier_code_sha256": "f298039db2e2078cfbf4bf8015452a26370b5eb95c8cf412b21cffa4f6626faf",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ],
+        [
+          140,
+          false,
+          "decl_doc"
+        ],
+        [
+          202,
+          false,
+          "decl_doc"
+        ],
+        [
+          263,
+          false,
+          "decl_doc"
+        ],
+        [
+          271,
+          false,
+          "decl_doc"
+        ],
+        [
+          284,
+          false,
+          "decl_doc"
+        ],
+        [
+          306,
+          false,
+          "decl_doc"
+        ],
+        [
+          344,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "OuroborosCollatz/Defs.lean",
+      "source_sha256": "0b01e23074a77c7b980835be7796869235b316830241d3efcbf1542cda06d40c",
+      "source_lines": 224,
+      "reader_sha256": "0b01e23074a77c7b980835be7796869235b316830241d3efcbf1542cda06d40c",
+      "reader_lines": 224,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "a8fced75c02c8f2bd24decc01e14cac92305fdb1d1fd77f18ce8b90603a227ae",
+      "dossier_code_sha256": "16df4c24849f561059fd4b6809d854044b4b37968ee75d7527d77b6cd4409f1a",
+      "dossier_doc_slots": [
+        [
+          1,
+          false,
+          "mod_doc"
+        ],
+        [
+          3,
+          false,
+          "decl_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          47,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "decl_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ],
+        [
+          64,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ],
+        [
+          71,
+          false,
+          "decl_doc"
+        ],
+        [
+          73,
+          false,
+          "decl_doc"
+        ],
+        [
+          75,
+          false,
+          "decl_doc"
+        ],
+        [
+          78,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ],
+        [
+          83,
+          false,
+          "decl_doc"
+        ],
+        [
+          86,
+          false,
+          "decl_doc"
+        ],
+        [
+          89,
+          false,
+          "decl_doc"
+        ],
+        [
+          91,
+          false,
+          "decl_doc"
+        ],
+        [
+          94,
+          false,
+          "decl_doc"
+        ],
+        [
+          96,
+          false,
+          "decl_doc"
+        ],
+        [
+          98,
+          false,
+          "decl_doc"
+        ],
+        [
+          101,
+          false,
+          "decl_doc"
+        ],
+        [
+          106,
+          false,
+          "decl_doc"
+        ],
+        [
+          112,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "OuroborosCollatz/Sanity.lean",
+      "source_sha256": "de49e1a5701592eb8da19ac1c226b8542a63af22ced656a680ef3a6f0038d3f0",
+      "source_lines": 481,
+      "reader_sha256": "de49e1a5701592eb8da19ac1c226b8542a63af22ced656a680ef3a6f0038d3f0",
+      "reader_lines": 481,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "573348cf8336d91c13f3be4755d4358b0161fec74587fb078f58d21038669846",
+      "dossier_code_sha256": "0f00223c3960aa056b35920eeb27e075309221b976c9d9b951f8870d8a2fb7bf",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          70,
+          false,
+          "mod_doc"
+        ],
+        [
+          231,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
       "path": "OuroborosCollatz/fidelity.json",
       "source_sha256": "79b9041274fff7f6f00fe9fcd2e85f8693abbd62203528adfdb9dc6ad453de19",
       "source_lines": 1219,
-      "reader_sha256": "04fece5df8114374175a670c5d10b019d1d30992b990c52e64b8c9f2b7ee7389",
+      "reader_sha256": "0b9a2b636bf46eac1db5021699d61736d79bdaccec9a7894d50eb004ede01c55",
       "reader_lines": 813,
       "summary": "standalone reader metadata export; shipped source digests recomputed; reader prose normalized"
     },
     {
       "path": "OuroborosCollatz/receipt.json",
-      "source_sha256": "852b6b610d9525561ea3cd626d0e9f6d4ad20816148d56b949fe2916891964ea",
-      "source_lines": 5079,
-      "reader_sha256": "40d985ac40c9e2523058518528ae8339e8bba741a9479a301fe03b74979abab7",
+      "source_sha256": "4ff5a2906e5a0ab1f5967f9fd08f48a12a68228feb9199da88098638d32d9b5a",
+      "source_lines": 5081,
+      "reader_sha256": "7c4cf0841ec39874fd99abd3e2d035a5d0024db41338d45579eb40153a348626",
       "reader_lines": 4801,
       "summary": "standalone reader metadata export"
     },

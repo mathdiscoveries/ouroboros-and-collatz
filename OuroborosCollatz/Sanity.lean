@@ -12,8 +12,11 @@ public import OuroborosCollatz
 
 1. Hypothesis-satisfiability checks (`∃ binders, True`) for every
    hypothesis-bearing compared theorem in `Challenge.lean`.
-2. Affirmative (`=`) and negative (`≠`) concrete tests for every
-   definition on the `Challenge.lean` trusted surface.
+2. Affirmative (`=`) and negative (`≠`) concrete tests (96 paired checks) covering
+   the 48 computational/predicate specification declarations on the `Challenge.lean`
+   surface (the 3 open-conjecture `Prop` definitions `CollatzConjecture`,
+   `Base4AttractionConjecture`, and `OuroborosConjecture` have no such pairs and are
+   covered separately through theorem instantiations and equivalences).
 3. Concrete instantiations of headline theorems.
 
 Generated and checked by AI systems.
