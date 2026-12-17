@@ -6,10 +6,10 @@ project:
   description: >-
     Unifying the base-b last-digit (Ouroboros) map f_b(n) and classical 3x+1 Collatz T_C,
     this zero-Mathlib Lean 4 package proves 46 comparator-spec theorems across nine modules
-    (1-to-1 with Verify.lean, zero sorry in proofs, zero native_decide, axioms propext and
-    Quot.sound only). It proves base-4/Collatz conjugacy f_4^(2k)(2y+1) = 2 T_C^k(y)+1,
-    base-4 odd-basin exclusion, uniform odd-digit product drift for even b >= 12 and b = 8,
-    bases 2 and 5 universality, 4|b halving, odd-base trapdoors, decimal odd B_1 family,
+    (1-to-1 with Verify.lean, zero sorry in proofs, zero native_decide, axioms
+    propext/Quot.sound only). It proves base-4/Collatz conjugacy f_4^(2k)(2y+1) = 2 T_C^k(y)+1,
+    base-4 odd-basin exclusion, uniform odd-digit product drift for even b>=12 and b=8,
+    base-2/5 universality, 4|b halving, odd-base trapdoors, decimal odd B_1 family,
     unconditional natural density zero of ConfinedMod15 and P(1), mod-15 invariance, inactive
     Collatz-Wielandt row bound, bipartite entry <= 3, partial C_1 first-return soundness,
     mod-3 sterility, unique minimal m = 7 (mod 16) last-five exit door 195 into W_1,
@@ -18,8 +18,8 @@ project:
     5-chart strong connectivity, Perron swap symmetry, T_c conjugacy and extra cycles, cycle
     balance, decimal shortcut mod-5 flow conservation, unit-gap classification, decimal
     shortcut periodic-orbit Q >= 7 dichotomy, five controls, and four walls (spine
-    1680t+1365, collision floor, Parseval identity, coprime p-adic blindness, offset
-    period-86 witness). Both conjectures remain open.
+    1680t+1365, collision floor, centered integer variance identity for a 0/1 indicator,
+    coprime p-adic blindness, offset period-86 witness). Both conjectures remain open.
     https://mathdiscoveries.org/results/ouroboros-and-collatz
   authors:
     - "Tyler B. Hughes"
@@ -35,12 +35,12 @@ sources:
   - title: "Ouroboros and Collatz: One Rule, Bases 4 and 10, and the Structural Limits of Descent and Cycle Exclusion"
     authors:
       - "Tyler B. Hughes"
-    id: "https://doi.org/10.5281/zenodo.25275581"
+    id: "https://mathdiscoveries.org/results/ouroboros-and-collatz"
     type: paper
-    location: "https://doi.org/10.5281/zenodo.25275581"
+    location: "https://mathdiscoveries.org/results/ouroboros-and-collatz"
     relationship: formalizes
     author_endorsement: participated
-    note: "Unified synthesis preprint and interactive archive combining the 46 pure-kernel Lean 4 structural theorems in this package with results from nine companion external archives (3,783 companion Lean 4 declarations across the broader corpus). Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/ouroboros-and-collatz."
+    note: "Unified synthesis preprint and interactive archive combining the 46 pure-kernel Lean 4 structural theorems in this package with results from nine companion external archives (3,783 companion Lean 4 declarations across the broader corpus). Generated and checked by AI systems. No human mathematician has yet refereed the proof."
   - title: "The Ouroboros Conjecture: Last-Digit Collatz Dynamics Across Bases"
     authors:
       - "Tyler B. Hughes"
@@ -201,7 +201,7 @@ automation:
   notes: "Generated and checked by AI systems; specific AI model identities and versions are unrecorded. Mechanical verification recorded in OuroborosCollatz/receipt.json (Lean 4.35.0 kernel plus local Challenge.lean/Solution.lean pp.all comparison; external Palomar submission pending). No human mathematician has yet refereed the proof."
 
 fidelity:
-  divergences: "All 46 comparator-spec theorems in Challenge.lean match their corresponding theorem statements in the unified synthesis paper with zero weakening. Paper-level analytic deductions and companion results from the nine companion papers are itemized in OuroborosCollatz/fidelity.json and the separate companion archive at https://mathdiscoveries.org/results/ouroboros-and-collatz."
+  divergences: "All 46 comparator-spec theorems in Challenge.lean match their corresponding theorem statements in the unified synthesis paper with zero weakening. Paper-level analytic deductions (including applying discrete Parseval at the paper level to deduce positive non-DC Fourier energy from the centered integer variance identity wall3_fourier_parseval_barrier) and companion results from the nine companion papers are itemized in OuroborosCollatz/fidelity.json and the separate companion archive at https://mathdiscoveries.org/results/ouroboros-and-collatz."
 
 review:
   status: agent-reviewed
@@ -287,7 +287,7 @@ alignment:
     - name: "decimal_gap_ge_7"
       informal: "Every non-unit positive gap 2^S - D for D = 15^n3 * 35^n7 * 9^n9 > 1 satisfies 2^S - D >= 7."
     - name: "five_test_a_controls"
-      informal: "All five Test (a) positive cycle controls with kernel-proved minimal periods (3x-1 at 5 period 3, 3x+5 at 23 period 5, T_391 at 119 period 5, T_11 at 95 period 17, T_161 at 5299 period 11)."
+      informal: "All five Test (a) positive cycle controls with kernel-proved minimal shortcut periods (3x-1 at 5 shortcut period 3, 3x+5 at 23 shortcut period 5, T_391 at 119 shortcut period 5, T_11 at 95 shortcut period 17, T_161 at 5299 shortcut period 11)."
     - name: "cycle_linear_balance_exact"
       informal: "For every k and x, 2^k T_C^k(x) = D_k(x) x + B_k(x) and 2^k T_10^k(x) = D_k(x) x + B_k(x), so every positive periodic orbit T^k(x) = x obeys D_k(x) <= 2^k and the exact Diophantine cycle balance (2^k - D_k(x)) x = B_k(x)."
     - name: "periodic_K5_eq"
@@ -299,7 +299,7 @@ alignment:
     - name: "wall2_self_collision_floor"
       informal: "Cauchy–Schwarz self-collision floor and finite-map fiber collision-energy lower bound: for any g : {0..N-1} -> {0..B-1}, sum_b bucketCount(N,g,b) = N and N^2 <= B * sum_b bucketCount(N,g,b)^2."
     - name: "wall3_fourier_parseval_barrier"
-      informal: "Exact centered discrete Parseval variance identity over Z/qZ: for every proper nonempty 0/1 indicator ind of weight w, sum_{r<q} (q*ind(r) - w)^2 = q*w*(q - w) > 0."
+      informal: "Centered integer variance identity for a 0/1 indicator over Z/qZ: for every proper nonempty 0/1 indicator ind of weight w, sum_{r<q} (q*ind(r) - w)^2 = q*w*(q - w) > 0 (the non-DC Fourier-energy conclusion applies discrete Parseval at the paper level)."
     - name: "wall4_padic_blindness"
       informal: "Scaling by a scalar c coprime to p preserves p-adic divisibility p^k | c*C iff p^k | C."
     - name: "wall4_period86_witness"

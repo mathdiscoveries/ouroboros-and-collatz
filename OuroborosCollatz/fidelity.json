@@ -2,7 +2,7 @@
   "schema_version": 2,
   "target": "OuroborosCollatz",
   "spec_module": "Challenge",
-  "sources_sha256": "5533f3759da4c8037095a599ba26de8cbe60e8e01651ff0fcf2f6890e7685e2b",
+  "sources_sha256": "46ece46b573d53e4de88eb270c1558e6ed2ccd6a050ac0ab0c5324b1a42924a1",
   "scope": "All 46 comparator-spec theorems of Challenge.lean (C01-C46 in the informal mathematical report order, 10 headline theorems marked main), equal 1-to-1 to the 46 public theorems of the library audited in Verify.lean / axioms.out (every other library lemma is private), over 51 comparator-spec definitions, and 142 closed checks in Sanity.lean (22 non-vacuity, 96 definitional, 24 instantiations, at least one for each of the 10 main theorems, one instantiation for each of the 8 theorems C30-C35, C40, C41, and a non-vacuity witness for each of the 3 with hypothesis binders, C30, C40, C41); zero Mathlib, zero sorry outside Challenge.lean, zero native_decide, axioms propext and Quot.sound only, zero Classical.choice. Not formalized here: that the stage1Step envelope bounds the 0.11-moment of actual T_10 orbits (C24 proves only that its mod-5 transition targets are the actual T_10 transitions, and C26 that its weights are cleared upper bounds), so the bits-per-odd-step gloss, the transfer to the paper's M_{11/100} and the T_C 966/1000 rate stay certificate-level; the spectral-radius reading of C30 (Lean proves the five integer Collatz-Wielandt row inequalities; the passage to the inactive Syracuse spectral radius < 56/100, including the 16/15 tail for v >= 5 halvings, is paper-level); the every-base orbit reading of the even-base one-step product drift; the Perron/Hellinger reading of perron_symmetry_exact (unit Hellinger affinity and zero chart-only separation on positive eigenpairs, credited to companion OuroborosTwoWindow; Lean proves only the cleared integer equalities); and either side of C21, which proves only the equivalence of the raw and shortcut forms of the open decimal attraction conjecture.",
   "external_hypotheses": [],
   "claims": [
@@ -379,7 +379,7 @@
     {
       "claim_id": "C38",
       "is_main": false,
-      "informal_statement": "All five Test (a) positive cycle controls with kernel-proved minimal periods (3x-1 at 5 period 3, 3x+5 at 23 period 5, T_391 at 119 period 5, T_11 at 95 period 17, T_161 at 5299 period 11).",
+      "informal_statement": "All five Test (a) positive cycle controls with kernel-proved minimal shortcut periods (3x-1 at 5 shortcut period 3, 3x+5 at 23 shortcut period 5, T_391 at 119 shortcut period 5, T_11 at 95 shortcut period 17, T_161 at 5299 shortcut period 11).",
       "lean_theorem": "OuroborosCollatz.five_test_a_controls",
       "lean_statement_sha256": "54e5584eb6f0336288bb1c597586bbe2003fe0eb80a849e74984fbc3539672bd",
       "nonvacuous_witness": "",
@@ -439,7 +439,7 @@
     {
       "claim_id": "C44",
       "is_main": false,
-      "informal_statement": "Exact centered discrete Parseval variance identity over Z/qZ: for every proper nonempty 0/1 indicator ind of weight w, sum_{r<q} (q*ind(r) - w)^2 = q*w*(q - w) > 0.",
+      "informal_statement": "Centered integer variance identity for a 0/1 indicator over Z/qZ: for every proper nonempty 0/1 indicator ind of weight w, sum_{r<q} (q*ind(r) - w)^2 = q*w*(q - w) > 0 (the non-DC Fourier-energy conclusion applies discrete Parseval at the paper level).",
       "lean_theorem": "OuroborosCollatz.wall3_fourier_parseval_barrier",
       "lean_statement_sha256": "d9da772dd0cbe4457011c117b950b5be7ec811df618faccb7900e7afd2c20f73",
       "nonvacuous_witness": "OuroborosCollatz.Sanity.wall3_fourier_parseval_barrier_nonvacuous",

@@ -565,9 +565,9 @@ private theorem minimal_period_of_check (f : Nat → Nat) (iter : Nat → Nat �
     rw [hs]
     exact noHitCtrl_sound f iter h0 hs x (p - 1) (f x) hmin j (by omega)
 
-/-- Act V companion result (Five Test (a) Positive Controls with kernel-proved minimal periods):
-    exact minimal periodic orbits on `3x - 1` (`5`, period 3), `3x + 5` (`23`, period 5),
-    `T_391` (`119`, period 5), `T_11` (`95`, period 17), and `T_161` (`5299`, period 11). -/
+/-- Act V companion result (Five Test (a) Positive Controls with kernel-proved minimal shortcut periods):
+    exact minimal shortcut periodic orbits on `3x - 1` (`5`, shortcut period 3), `3x + 5` (`23`, shortcut period 5),
+    `T_391` (`119`, shortcut period 5), `T_11` (`95`, shortcut period 17), and `T_161` (`5299`, shortcut period 11). -/
 public theorem five_test_a_controls :
     (T3m1Iter 3 5 = 5 ∧ ∀ k, 0 < k → k < 3 → T3m1Iter k 5 ≠ 5) ∧
     (T3cIter 5 5 23 = 23 ∧ ∀ k, 0 < k → k < 5 → T3cIter 5 k 23 ≠ 23) ∧

@@ -12,7 +12,7 @@ public import OuroborosCollatz.Defs
 
 Pure-kernel, zero-Mathlib Lean 4.35.0 proofs for Acts III & IV:
 
-1. `pi5_stationary_exact` & `piG_stationary_exact`: exact stationary balance
+1. `stationary_laws_exact`: exact stationary balance
    for the 5-state decimal reverse-kernel chain `π = (5, 3, 1, 4, 2) / 15`
    and the 10-state mod-15 active chain `π_G = (12,25,9,5,6,15,15,3,20,10)/120`.
 2. `unified_moment_contraction_certs`: exact cleared-integer inequalities for

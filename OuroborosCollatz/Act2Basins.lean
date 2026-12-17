@@ -24,7 +24,7 @@ Pure-kernel, zero-Mathlib Lean 4.35.0 proofs for Act II:
 4. `T10_active_invariant` & `active_never_reaches_one`: active mod-15 classes
    `G` are strictly forward-invariant under `T_10`, so no active start ever
    reaches `1`.
-5. `digit9_landing_law` & `exit_door_195`: every `n ≡ 9 (mod 10)` maps under
+5. `digit9_landing_and_exit_door_195` & `unique_minimal_exit_door_195`: every `n ≡ 9 (mod 10)` maps under
    `T_10` to `5(9k + 9) - 4` (`9 ∣ w`), and `195 ∈ 5ℤ` reaches `1` in `10`
    shortcut steps (`T10^10(195) = 1`).
 

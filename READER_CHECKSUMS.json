@@ -3,10 +3,18 @@
   "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, the dossier-era `dossier_code_sha256` equals the shipped `per_file_code_signatures[path].code_sha256`.",
   "files": [
     {
+      "path": "CITATION.cff",
+      "source_sha256": "f820719b2fc826d1093e1d2c634038be16be5ce454194ecd4255d9f6e60db471",
+      "source_lines": 9,
+      "reader_sha256": "b7a0cc3ccfa38db23e7250cda8d7cb386e2a1524c24bcc590b367b3c505f4479",
+      "reader_lines": 10,
+      "summary": "standalone reader metadata export"
+    },
+    {
       "path": "OuroborosCollatz/Act2Basins.lean",
-      "source_sha256": "4f23c4e4228b4ccd2dce195f57cbc50ca7eddcb819a97474180e7a0aab6d346d",
+      "source_sha256": "5526ab9dec8aff4b0c09495e60520751502d52a705d5ace650b461c854aff302",
       "source_lines": 594,
-      "reader_sha256": "4f23c4e4228b4ccd2dce195f57cbc50ca7eddcb819a97474180e7a0aab6d346d",
+      "reader_sha256": "5526ab9dec8aff4b0c09495e60520751502d52a705d5ace650b461c854aff302",
       "reader_lines": 594,
       "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
       "dossier_sha256": "351c8f03e1007d8d1858aeba9187ccd299ff926ea73e8737d1c21abc7ea5efa0",
@@ -101,9 +109,9 @@
     },
     {
       "path": "OuroborosCollatz/Act3MarkovCarry.lean",
-      "source_sha256": "ceb3ae1459d3ab018c85b254afdc7882ff238a350e8fc283eacdafa44022a12b",
+      "source_sha256": "98214adea6a6eff2b012ed67ba35c8f90e45ef335b0e3cfc4b4c8691fa2ddb41",
       "source_lines": 723,
-      "reader_sha256": "ceb3ae1459d3ab018c85b254afdc7882ff238a350e8fc283eacdafa44022a12b",
+      "reader_sha256": "98214adea6a6eff2b012ed67ba35c8f90e45ef335b0e3cfc4b4c8691fa2ddb41",
       "reader_lines": 723,
       "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
       "dossier_sha256": "bfde385e443ca058f1e51d067cbfacc7ad1accc2bd45a7e1604b3fb02a582a76",
@@ -226,6 +234,68 @@
         ],
         [
           570,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "OuroborosCollatz/Act5Cycles.lean",
+      "source_sha256": "3d4325344b74e8eea41ba3ffc7f6545f5ff430a6447ac3fcc888228147e3b63c",
+      "source_lines": 1069,
+      "reader_sha256": "3d4325344b74e8eea41ba3ffc7f6545f5ff430a6447ac3fcc888228147e3b63c",
+      "reader_lines": 1069,
+      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "dossier_sha256": "2986bfa6af69f6e3daf6dc3e8824704d9fccd69fee581e4978bb1c5299f61a9c",
+      "dossier_code_sha256": "1e1b93703a27984097ad68b2279933edcb54c8791619dc159abe3478d5ff5629",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "decl_doc"
+        ],
+        [
+          85,
+          false,
+          "decl_doc"
+        ],
+        [
+          88,
+          false,
+          "decl_doc"
+        ],
+        [
+          247,
+          false,
+          "decl_doc"
+        ],
+        [
+          407,
+          false,
+          "decl_doc"
+        ],
+        [
+          510,
+          false,
+          "decl_doc"
+        ],
+        [
+          608,
+          false,
+          "decl_doc"
+        ],
+        [
+          744,
+          false,
+          "decl_doc"
+        ],
+        [
+          919,
           false,
           "decl_doc"
         ]
@@ -566,32 +636,25 @@
       "path": "OuroborosCollatz/fidelity.json",
       "source_sha256": "79b9041274fff7f6f00fe9fcd2e85f8693abbd62203528adfdb9dc6ad453de19",
       "source_lines": 1219,
-      "reader_sha256": "0b9a2b636bf46eac1db5021699d61736d79bdaccec9a7894d50eb004ede01c55",
+      "reader_sha256": "5983071384d269e5724cebcdf84cf96fa77db009999abba986c7fc13e31d4f6c",
       "reader_lines": 813,
       "summary": "standalone reader metadata export; shipped source digests recomputed; reader prose normalized"
     },
     {
       "path": "OuroborosCollatz/receipt.json",
-      "source_sha256": "4ff5a2906e5a0ab1f5967f9fd08f48a12a68228feb9199da88098638d32d9b5a",
-      "source_lines": 5081,
-      "reader_sha256": "7c4cf0841ec39874fd99abd3e2d035a5d0024db41338d45579eb40153a348626",
+      "source_sha256": "ae910cb54b30e5ec6d941d04bf4710b51ed3809f6328962143e7696adea1061c",
+      "source_lines": 5080,
+      "reader_sha256": "9d78472b79e980f3adc71ac0165475014970661293ec83902571f5f22940939a",
       "reader_lines": 4801,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "README.md",
-      "source_sha256": "7cabdbbfccc84051b6a6269d63f7d01cda3020976eeeb468499c27cc2d9bbcc2",
+      "source_sha256": "f3a2fdecfb9c756ee85d383a05a6ad71a11bd5e838b632f3ecb46d8604e5af51",
       "source_lines": 47,
-      "reader_sha256": "ebefe4b74d5f42e53208b06a6a57588ba3a5635841d8f109c47c660c8ba6ce0a",
+      "reader_sha256": "d03a34101419be50a3b0aab5af924ed432830f7edf66dd38837f28f7f1e1311f",
       "reader_lines": 49,
       "summary": "reader checksum note added"
-    },
-    {
-      "path": "CITATION.cff",
-      "source_sha256": "f820719b2fc826d1093e1d2c634038be16be5ce454194ecd4255d9f6e60db471",
-      "source_lines": 9,
-      "reader_sha256": "b7a0cc3ccfa38db23e7250cda8d7cb386e2a1524c24bcc590b367b3c505f4479",
-      "reader_lines": 10
     }
   ]
 }
