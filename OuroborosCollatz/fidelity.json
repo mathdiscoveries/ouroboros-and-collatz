@@ -506,7 +506,7 @@
     {
       "kind": "division_operator",
       "declaration": "OuroborosCollatz.spineT",
-      "justification": "floor(3 t / 2) is the intended spine recursion (prose t_j); the compared claim holds for the floored sequence as defined, replayed in Python. Challenge.lean line 104: (3 * spineT t0 j) / 2 intentionally computes floor(3 t_j / 2)."
+      "justification": "floor(3 t / 2) is the intended spine recursion (prose t_j). Challenge.lean line 104: (3 * spineT t0 j) / 2 intentionally computes floor(3 t_j / 2)."
     },
     {
       "kind": "division_operator",
@@ -526,7 +526,7 @@
     {
       "kind": "modulo_operator",
       "declaration": "OuroborosCollatz.T10_mod5_exact_index",
-      "justification": "n % 2 is the parity test, n % 10 the last decimal digit and every % 5 the residue class mod 5 (the stage1Step state index); all moduli are nonzero literals and Nat has no negative residues. Python checks every n < 10^6."
+      "justification": "n % 2 is the parity test, n % 10 the last decimal digit and every % 5 the residue class mod 5 (the stage1Step state index); all moduli are nonzero literals and Nat has no negative residues."
     },
     {
       "kind": "modulo_operator",
@@ -616,7 +616,7 @@
     {
       "kind": "modulo_operator",
       "declaration": "OuroborosCollatz.perron_symmetry_exact",
-      "justification": "T10 (10*m + r) % 5 with modulus 5 reads off the chart digit class of the image, the intended transition law, for all ten residues r = 0..9 (T10(10m) = 5m, T10(10m+1) = 5m+1, T10(10m+2) = 5m+1, T10(10m+3) = 15m+5, T10(10m+4) = 5m+2, T10(10m+5) = 25m+13, T10(10m+6) = 5m+3, T10(10m+7) = 35m+25, T10(10m+8) = 5m+4, T10(10m+9) = 45m+41); the modulus is a nonzero literal and Python checks every law for m < 200000."
+      "justification": "T10 (10*m + r) % 5 with modulus 5 reads off the chart digit class of the image, the intended transition law, for all ten residues r = 0..9 (T10(10m) = 5m, T10(10m+1) = 5m+1, T10(10m+2) = 5m+1, T10(10m+3) = 15m+5, T10(10m+4) = 5m+2, T10(10m+5) = 25m+13, T10(10m+6) = 5m+3, T10(10m+7) = 35m+25, T10(10m+8) = 5m+4, T10(10m+9) = 45m+41)."
     },
     {
       "kind": "modulo_operator",
@@ -636,7 +636,7 @@
     {
       "kind": "modulo_operator",
       "declaration": "OuroborosCollatz.stage1Step",
-      "justification": "Indices s*3 % 5 and (oddDig5 s * s + 1)*3 % 5 reduce the digit transition into Fin 5 (modulus 5 is nonzero); they are the same residue maps the earlier one-step certificate stated inline, and Python reproduces stage1Step with them."
+      "justification": "Indices s*3 % 5 and (oddDig5 s * s + 1)*3 % 5 reduce the digit transition into Fin 5 (modulus 5 is nonzero)."
     },
     {
       "kind": "modulo_operator",
@@ -711,12 +711,12 @@
     {
       "kind": "nat_truncating_sub",
       "declaration": "OuroborosCollatz.chartReturnF_is_T10_first_return",
-      "justification": "Challenge.lean line 299: 5 * w - 4 is inert under the hypothesis 1 <= w (5w >= 5), and 5 * w' - 4 is inert because chartReturnF returns w' >= 1 on every some branch for w >= 1 ((w+1)/2 >= 1, 9w/8 >= 9, (w+12)/16 >= 1). Python checks every w < 200000."
+      "justification": "Challenge.lean line 299: 5 * w - 4 is inert under the hypothesis 1 <= w (5w >= 5), and 5 * w' - 4 is inert because chartReturnF returns w' >= 1 on every some branch for w >= 1 ((w+1)/2 >= 1, 9w/8 >= 9, (w+12)/16 >= 1)."
     },
     {
       "kind": "nat_truncating_sub",
       "declaration": "OuroborosCollatz.cycle_linear_balance_exact",
-      "justification": "Challenge.lean lines 413 and 415: 2 ^ k - collatzCycleD k x and 2 ^ k - T10CycleD k x appear only in the right conjunct of a conjunction whose left conjunct is D_k(x) <= 2^k under the same hypotheses (x >= 1, T^k(x) = x), so the subtraction is the true nonnegative gap and the identity (2^k - D) x = B is the intended Diophantine cycle balance. Python replays it on every periodic point x < 10^5, k <= 120."
+      "justification": "Challenge.lean lines 413 and 415: 2 ^ k - collatzCycleD k x and 2 ^ k - T10CycleD k x appear only in the right conjunct of a conjunction whose left conjunct is D_k(x) <= 2^k under the same hypotheses (x >= 1, T^k(x) = x), so the subtraction is the true nonnegative gap and the identity (2^k - D) x = B is the intended Diophantine cycle balance."
     },
     {
       "kind": "nat_truncating_sub",
@@ -751,7 +751,7 @@
     {
       "kind": "modulo_operator",
       "declaration": "OuroborosCollatz.T10_mod15_eq_mod30",
-      "justification": "x % 30 reduces the input to its class mod 30 and every % 15 is the residue mod 15 of the image; both moduli are nonzero literals and Nat has no negative residues, so the statement is the intended \"T_10 mod 15 depends only on x mod 30\". Python checks every residue symbolically and x < 300000."
+      "justification": "x % 30 reduces the input to its class mod 30 and every % 15 is the residue mod 15 of the image; both moduli are nonzero literals and Nat has no negative residues, so the statement is the intended \"T_10 mod 15 depends only on x mod 30\"."
     },
     {
       "kind": "modulo_operator",
@@ -761,7 +761,7 @@
     {
       "kind": "nat_truncating_sub",
       "declaration": "OuroborosCollatz.periodic_orbit_gap_dichotomy",
-      "justification": "2 ^ S - T10CycleD S x (Challenge.lean:478-479) is never read truncated. In the first disjunct, 2 ^ S - D = 1 in Nat forces 2 ^ S = D + 1, because a truncated subtraction would give 0, not 1 (on the cycle D_4 = 15 < 16). In the second disjunct D < 2 ^ S is conjoined, so 2 ^ S - D is the true positive integer gap and 7 <= gap is the intended Q >= 7. Python replay x < 20000, S < 25 agrees."
+      "justification": "2 ^ S - T10CycleD S x (Challenge.lean:478-479) is never read truncated. In the first disjunct, 2 ^ S - D = 1 in Nat forces 2 ^ S = D + 1, because a truncated subtraction would give 0, not 1 (on the cycle D_4 = 15 < 16). In the second disjunct D < 2 ^ S is conjoined, so 2 ^ S - D is the true positive integer gap and 7 <= gap is the intended Q >= 7."
     },
     {
       "kind": "modulo_operator",
