@@ -179,7 +179,7 @@
     {
       "claim_id": "C18",
       "is_main": false,
-      "informal_statement": "For every $w \\ge 1$, `chartReturnF w` equals the exact first-return map of $T_{10}$ from $5w-4 \\in \\mathcal{C}_1$ to $\\mathcal{C}_1 \\sqcup 5\\mathbb{Z}$ within $1 \\le k \\le 4$ steps (all intermediate steps strictly outside $\\mathcal{C}_1 \\sqcup 5\\mathbb{Z}$, landing on $5w'-4$ when `some w'` and on $5\\mathbb{Z}$ when `none`).",
+      "informal_statement": "For every $w \\ge 1$, `chartReturnF w` is the partial $\\mathcal{C}_1$ first-return map of $T_{10}$ started at $5w-4 \\in \\mathcal{C}_1$: the first hit of $\\mathcal{C}_1 \\sqcup 5\\mathbb{Z}$ after the start occurs at some step $1 \\le k \\le 4$ (all intermediate iterates strictly outside $\\mathcal{C}_1 \\sqcup 5\\mathbb{Z}$); `some w'` supplies the exact $\\mathcal{C}_1$ landing point $T_{10}^k(5w-4) = 5w'-4$, while `none` certifies only that this first hit lies in $5\\mathbb{Z}$, leaving the specific landing multiple of $5$ unspecified.",
       "lean_theorem": "OuroborosCollatz.chartReturnF_is_T10_first_return",
       "lean_statement_sha256": "b0cc3ad0d6bbbbcac4a1e318fa3e750f908a86d8b869f0db6faea63f282d6454",
       "nonvacuous_witness": "OuroborosCollatz.Sanity.inW1_iff_reaches_one_nonvacuous",

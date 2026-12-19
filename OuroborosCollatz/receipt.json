@@ -1859,7 +1859,6 @@
   },
   "declarations_verified": 46,
   "axioms_stdout_sha256": "cad3f9a43999a750894528544bc443687e902217732f46017be56d2b0586cc61",
-  "axioms_out": "OuroborosCollatz/axioms.out",
   "kernel_audit": {
     "ok": true,
     "theorem_types": {
@@ -4797,5 +4796,6 @@
         "OuroborosCollatz.Sanity.neg_witnessX0"
       ]
     }
-  }
+  },
+  "axioms_out": "OuroborosCollatz/axioms.out"
 }

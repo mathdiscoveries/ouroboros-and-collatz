@@ -634,17 +634,17 @@
     },
     {
       "path": "OuroborosCollatz/fidelity.json",
-      "source_sha256": "79b9041274fff7f6f00fe9fcd2e85f8693abbd62203528adfdb9dc6ad453de19",
+      "source_sha256": "33a5206a7cbd7696bcfcd2f137879f2f3e34a7897439845e557295688f438b3a",
       "source_lines": 1219,
-      "reader_sha256": "ab088833b0ed62260467aef19a5ef6db7a6b1bdb295beb808355ddd0c3624832",
+      "reader_sha256": "56587d9f10e959959c682f84409ed811c3100de048ea8a3cca40e4387e5ff688",
       "reader_lines": 813,
       "summary": "standalone reader metadata export; shipped source digests recomputed; reader prose normalized"
     },
     {
       "path": "OuroborosCollatz/receipt.json",
-      "source_sha256": "ae910cb54b30e5ec6d941d04bf4710b51ed3809f6328962143e7696adea1061c",
-      "source_lines": 5080,
-      "reader_sha256": "9d78472b79e980f3adc71ac0165475014970661293ec83902571f5f22940939a",
+      "source_sha256": "29484d950cdbd0c8ca82d5a5e82782b92b50ce2609a1321f392ec37ef8115abc",
+      "source_lines": 5082,
+      "reader_sha256": "addb89b896d17131232ed9485f73705b51a9ba25b9e5b7bc716947397bd39930",
       "reader_lines": 4801,
       "summary": "standalone reader metadata export"
     },
